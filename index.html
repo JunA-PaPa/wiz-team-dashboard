@@ -514,11 +514,12 @@
   .chr:hover .head{box-shadow:0 0 0 3px color-mix(in srgb,var(--agent) 22%,transparent)}
 
   .o-badge{
-    position:absolute;right:calc(var(--cs)*-.72);top:calc(var(--cs)*.5);z-index:4;
+    position:absolute;left:calc(100% - var(--cs)*.26);top:calc(var(--cs)*.24);z-index:4;
     padding:2px 6px;border-radius:999px;background:var(--amber);color:#fff;
     font-size:clamp(7.5px,.7cqw,10px);font-weight:800;letter-spacing:-.01em;white-space:nowrap;
     pointer-events:none;animation:badgePulse 2.1s ease-in-out infinite;
   }
+  .o-badge .sm{display:none}
   @keyframes badgePulse{
     0%,100%{transform:scale(1);box-shadow:0 0 0 2px var(--surface),0 0 0 0 rgba(247,144,9,.5)}
     55%{transform:scale(1.07);box-shadow:0 0 0 2px var(--surface),0 0 0 7px rgba(247,144,9,0)}
@@ -538,7 +539,9 @@
     .station[data-id="golden"]{--x:82%;--y:58%}
     .station[data-id="seller"]{--x:30%;--y:87%}
     .station[data-id="search"]{--x:70%;--y:87%}
-    .o-badge{right:calc(var(--cs)*-.6);top:calc(var(--cs)*.42)}
+    .o-badge{left:calc(100% - var(--cs)*.12);top:calc(var(--cs)*.16);font-size:8px;padding:2px 5px}
+    .o-badge .lg{display:none}
+    .o-badge .sm{display:inline}
   }
 
   /* ── 비서 타임라인 모달 ─────────────────── */
@@ -1187,7 +1190,7 @@
   if (stage) {
     var html = IDS.map(function(id){
       var a = AGENTS[id];
-      var badge = (a.status === "warn") ? '<span class="o-badge">확인 필요</span>' : "";
+      var badge = (a.status === "warn") ? '<span class="o-badge"><span class="lg">확인 필요</span><span class="sm">확인</span></span>' : "";
       return '<div class="station" data-id="' + id + '" style="--agent:' + a.color + '">'
         + '<div class="desk" aria-hidden="true">'
         +   '<span class="mon"><i></i></span><span class="mug"></span>'
