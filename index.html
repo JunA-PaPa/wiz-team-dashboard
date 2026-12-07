@@ -732,7 +732,7 @@
     <div class="stat">
       <span class="lbl"><span class="dot"></span>팀 가동 상태</span>
       <div class="val sm">5인 정상 가동</div>
-      <div class="sub">07:00 브리핑 완료<br>20:00 첫 마무리 레포트 예정</div>
+      <div class="sub">07:00 브리핑 완료<br>20:00 마무리 레포트 완료 (5쪽)</div>
     </div>
     <div class="stat">
       <span class="lbl">결정 대기 진행률</span>
@@ -773,7 +773,7 @@
     <div class="head">
       <h2 id="agents">비서별 가동 현황</h2>
       <span class="count">5명</span>
-      <span class="hint">오늘 11:30 기준 · 카드를 눌러도 타임라인</span>
+      <span class="hint">오늘 20:00 기준 · 카드를 눌러도 타임라인</span>
     </div>
     <div class="grid5">
 
@@ -788,7 +788,8 @@
         <ul>
           <li><span class="b">•</span><span><strong>07:00 통합 브리핑 일원화</strong> — 5인 보고 한 장으로 정리</span></li>
           <li><span class="b">•</span><span>노션 5열 관제판형·외부 웹 대시보드 구축</span></li>
-          <li><span class="b">•</span><span>넷플릭스 17,000원 — 오늘 결제 예정</span></li>
+          <li><span class="b">•</span><span><strong>14:54 후보 5명 PDF</strong> 드라이브 별도 업로드 · 내일 자동 루틴</span></li>
+          <li><span class="b">•</span><span><strong>20:09 마무리 레포트 검수·전달</strong> 완료</span></li>
         </ul>
         <div class="foot"><span>외부 웹 관제판 배포 담당</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
@@ -803,7 +804,7 @@
         </div>
         <ul>
           <li><span class="b">•</span><span><strong>06:04 중복 브리핑 정지</strong> — 아침 보고 일원화 반영</span></li>
-          <li><span class="b">•</span><span><strong>20:00 일일 마무리 레포트</strong> 첫 적용 예정</span></li>
+          <li><span class="b">•</span><span><strong>20:00 일일 마무리 레포트 5쪽</strong> 작성 · 드라이브·노션·슬랙 반영</span></li>
           <li><span class="b">•</span><span>구글맵 150곳 → 10개 통합안 승인 대기</span></li>
         </ul>
         <div class="foot"><span>노션 관제판 최신화 담당</span><span class="more">타임라인 보기 ↗</span></div>
@@ -835,8 +836,9 @@
         </div>
         <ul>
           <li><span class="b">•</span><span><strong>06:44 일일시황 블로그 발행 완료</strong> — 럭셔리 카드뉴스 첫 적용</span></li>
-          <li><span class="b">•</span><span>스토어 <strong>160건</strong> 정상 운영 (판매중 75 · 품절 85)</span></li>
-          <li><span class="b">•</span><span>주문·배송·클레임·문의 0건</span></li>
+          <li><span class="b">•</span><span><strong>17:42 출처 배치 수정 발행</strong> — 글 1건 항목별 출처 정리</span></li>
+          <li><span class="b">•</span><span><strong>17:59 카테고리 2단 레이아웃</strong> 실제 적용 완료</span></li>
+          <li><span class="b">•</span><span>스토어 <strong>160건</strong> 정상 · 주문·클레임 0건</span></li>
         </ul>
         <div class="foot"><span>내일 07시 일일시황 자동 발행</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
@@ -976,7 +978,7 @@
 
   <footer>
     <span><b>외부 웹 읽기 전용 관제판</b> — 실행·상세 제어는 추후 MINI HOME v2 연동</span>
-    <span>기준 2026-12-07 11:30 KST · 갱신 07:00 / 20:00</span>
+    <span>기준 2026-12-07 20:00 KST · 갱신 07:00 / 20:00</span>
     <span>고객 실명·연락처·계좌 정보는 이 페이지에 담지 않습니다</span>
     <span>날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">Apple Weather</a> · 미세먼지 <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a></span>
   </footer>
@@ -1081,7 +1083,7 @@
       el.textContent = "이 관제판은 " + BASE.replace(/-/g, ".") + " 기준 스냅샷입니다 · " + days + "일 지났습니다. 최신 현황은 다음 브리핑(07:00 / 20:00) 반영 후 확인해 주세요.";
       el.classList.add("on");
     } else if (days === 0) {
-      el.textContent = "오늘 기준으로 최신입니다 · 다음 갱신 20:00 마무리 레포트";
+      el.textContent = "오늘 20:00 마무리 레포트 반영 완료 · 다음 갱신 12/08 07:00 아침 브리핑";
       el.style.background = "var(--green-soft)";
       el.style.color = "var(--green)";
       el.style.borderColor = "color-mix(in srgb, var(--green) 30%, transparent)";
@@ -1135,24 +1137,26 @@
   var AGENTS = {
     wiz:{
       em:"🧠", name:"위즈", role:"총괄 · 가계", color:"#3182f6", status:"ok", statusText:"정상",
-      bubbles:["브리핑 일원화","환율 4칸 정렬","구독 점검","관제판 배포"],
+      bubbles:["마무리 레포트 검수","후보 5명 PDF 업로드","관제판 배포","구독 점검"],
       items:[
         {t:"06:50", x:"상도동 날씨·구독(넷플릭스 17,000원) 점검", s:"done"},
         {t:"07:05", x:"통합 아침 브리핑 PDF(7쪽) 발행 · Drive 업로드", s:"done"},
         {t:"07:19", x:"미니앱 대시보드 갱신", s:"done"},
         {t:"10:46", x:"10시 하트비트 보안 알림 포착", s:"check"},
-        {t:"11:34", x:"외부 웹 관제판 배포 · 환율 4칸 정렬", s:"done"}
+        {t:"11:34", x:"외부 웹 관제판 배포 · 환율 4칸 정렬", s:"done"},
+        {t:"14:54", x:"잡코리아 유력 후보 5명 PDF 드라이브 별도 업로드 · 내일 아침 자동 루틴 반영", s:"done"},
+        {t:"20:09", x:"20:00 일일 마무리 레포트 검수·전달 완료", s:"done"}
       ]
     },
     homebi:{
       em:"🏠", name:"홈비", role:"제2총괄 · 자택/PC · SNS 이미지", color:"#12b3a2", status:"ok", statusText:"정상",
-      bubbles:["20시 레포트 준비","노션 관제판 갱신","통합안 정리","중복 브리핑 정지"],
+      bubbles:["마무리 레포트 5쪽","노션 관제판 갱신","통합안 정리","중복 브리핑 정지"],
       items:[
         {t:"00:11", x:"노션 5열 관제판형 레이아웃 유지 반영", s:"done"},
         {t:"06:03", x:"구글맵 150곳 → 10개 통합 구조안 정리", s:"done"},
         {t:"06:04", x:"중복 브리핑 정지", s:"done"},
         {t:"07:17", x:"노션 일일 보고 복구 · 캘린더 DB 갱신", s:"done"},
-        {t:"20:00", x:"일일 마무리 레포트 첫 적용", s:"plan"}
+        {t:"20:09", x:"일일 마무리 레포트 PDF(5쪽) 작성 · 드라이브/노션/슬랙 반영 완료", s:"done"}
       ]
     },
     golden:{
@@ -1168,10 +1172,12 @@
     },
     seller:{
       em:"🛒", name:"셀러", role:"주나Market · 블로그", color:"#f4517b", status:"ok", statusText:"정상",
-      bubbles:["블로그 발행 완료","스토어 160건 점검","세션 갱신","카드뉴스 첫 적용"],
+      bubbles:["카테고리 2단 적용","출처 배치 수정","스토어 160건 점검","카드뉴스 첫 적용"],
       items:[
         {t:"06:08", x:"주나Market 160건(판매중 75·품절 85) · 주문/클레임 0건 점검 & 네이버 세션 갱신", s:"done"},
         {t:"06:44", x:"일일시황 블로그 발행 완료(럭셔리 카드뉴스 첫 적용)", s:"done"},
+        {t:"17:42", x:"오늘 블로그 글(224506705049) 항목별 출처 배치 수정 발행 완료", s:"done"},
+        {t:"17:59", x:"네이버 블로그 좌측 카테고리 메뉴 2단 레이아웃 실제 적용 완료", s:"done"},
         {t:"—", x:"태그스타 6성 확정가 · 실물 사진 반영", s:"wait"}
       ]
     },
@@ -1327,7 +1333,7 @@
     modal.querySelector(".msub").innerHTML =
       '<span>오늘 <b>' + done + '건 완료</b></span><span class="sep"></span>'
       + '<span>진행·대기 <b>' + rest + '건</b></span><span class="sep"></span>'
-      + '<span>2026-12-07 13:20 기준</span>';
+      + '<span>2026-12-07 20:00 기준</span>';
 
     modal.querySelector(".mtl").innerHTML = a.items.map(function(it, i){
       var st = ST[it.s] || ST.done;
