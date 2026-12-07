@@ -345,13 +345,10 @@
     .mq{gap:8px}
     .q{padding:11px 12px}
     .q .v{font-size:16px}
-    .mqf{grid-template-columns:repeat(3,minmax(0,1fr))}
-    .fxbar{margin-top:14px;padding-top:12px}
-  }
-  @media (max-width:420px){
-    .mqf{grid-template-columns:1fr}
-    .mqf .q{flex-direction:row;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+    .mqf{grid-template-columns:1fr;gap:8px}
+    .mqf .q{flex-direction:row;align-items:baseline;justify-content:space-between;column-gap:8px;row-gap:2px;flex-wrap:wrap}
     .mqf .q .n{flex:1 1 auto}
+    .fxbar{margin-top:14px;padding-top:12px}
   }
   @media (max-width:420px){
     .top-right #clock{display:none}
