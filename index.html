@@ -335,8 +335,8 @@
     background:var(--ow-a);box-shadow:var(--shadow);overflow:hidden;isolation:isolate;
     container-type:inline-size;
   }
-  html[data-theme="dark"] .office{--sky1:#0e2139;--sky2:#16304f;--sky3:#2b2334}
-  @media (prefers-color-scheme:dark){html[data-theme="auto"] .office{--sky1:#0e2139;--sky2:#16304f;--sky3:#2b2334}}
+  html[data-theme="dark"] .office{--sky1:#0e2139;--sky2:#16304f;--sky3:#2b2334;--of-a:color-mix(in srgb,#ffb674 16%,#24272c);--of-b:color-mix(in srgb,#c18b4e 30%,#1b1e22)}
+  @media (prefers-color-scheme:dark){html[data-theme="auto"] .office{--sky1:#0e2139;--sky2:#16304f;--sky3:#2b2334;--of-a:color-mix(in srgb,#ffb674 16%,#24272c);--of-b:color-mix(in srgb,#c18b4e 30%,#1b1e22)}}
 
   .o-wall{
     position:absolute;inset:0 0 38% 0;
@@ -1271,13 +1271,13 @@
     if (onDeskLayout) {
       var r = c.getBoundingClientRect(), t = spot.getBoundingClientRect();
       send(id, (t.left + t.width / 2) - (r.left + r.width / 2),
-               (t.top + t.height / 2) - (r.top + r.height / 2), 6000, 0.84);
+               (t.top + t.height / 2) - (r.top + r.height / 2), 5600, 0.84);
     } else {
       var dir = Math.random() < 0.5 ? -1 : 1;
       send(id, dir * (16 + Math.random() * 12), -7 - Math.random() * 6, 3200);
     }
   }
-  if (!reduce) setTimeout(function(){ visit(); setInterval(visit, 5600); }, 2600);
+  if (!reduce) setTimeout(function(){ visit(); setInterval(visit, 10500); }, 3200);
 
   var rt;
   window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(resetHome, 260); });
