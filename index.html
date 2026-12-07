@@ -611,6 +611,7 @@
   .mf{padding:12px 20px 18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:11.5px;color:var(--text-3)}
   .mf .right{margin-left:auto;display:inline-flex;align-items:center;gap:5px}
   .mf .kbd{border:1px solid var(--line-strong);border-radius:5px;padding:1px 5px;font-size:10px;font-weight:700;color:var(--text-2);background:var(--surface-2)}
+  @media (max-width:560px){ .mf .esc{display:none} .mf .right{margin-left:0} }
 
   @media (max-width:560px){
     .modal{padding:0;align-items:flex-end}
@@ -1121,7 +1122,7 @@
     <ol class="mtl"></ol>
     <div class="mf">
       <span>오늘 2026-12-07 · 실명·연락처 등 민감정보 제외</span>
-      <span class="right"><span class="kbd">ESC</span> 또는 배경 클릭으로 닫기</span>
+      <span class="right"><span class="esc"><span class="kbd">ESC</span> 또는 </span>배경 클릭으로 닫기</span>
     </div>
   </div>
 </div>
