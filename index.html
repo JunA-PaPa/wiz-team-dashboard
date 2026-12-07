@@ -317,7 +317,8 @@
   @media (max-width:640px){
     .wrap{padding:0 14px 44px}
     .topbar-in{padding:11px 14px;gap:10px}
-    .brand h1{font-size:14.5px}
+    .brand{flex:1 1 0;min-width:0;overflow:hidden}
+    .brand h1{font-size:14.5px;overflow:hidden;text-overflow:ellipsis}
     .brand p{display:none}
     .chip .k{display:none}
     .chip{padding:0 10px;font-size:12px}
@@ -332,6 +333,10 @@
     .mq{gap:8px}
     .q{padding:11px 12px}
     .q .v{font-size:16px}
+  }
+  @media (max-width:420px){
+    .top-right #clock{display:none}
+    .brand h1{font-size:13.5px}
   }
   @media (max-width:380px){
     .status{grid-template-columns:1fr}
