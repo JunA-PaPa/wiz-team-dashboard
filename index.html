@@ -524,21 +524,21 @@
     55%{transform:scale(1.07);box-shadow:0 0 0 2px var(--surface),0 0 0 7px rgba(247,144,9,0)}
   }
 
-  @media (max-width:860px){
-    .office{aspect-ratio:1/1.25}
-    .o-wall{inset:0 0 74% 0}
-    .o-floor{inset:26% 0 0 0}
-    .o-win{left:6%;top:4%;width:24%;height:16%;border-radius:9px}
+  @media (max-width:640px){
+    .office{aspect-ratio:1/1.05}
+    .o-wall{inset:0 0 72% 0}
+    .o-floor{inset:28% 0 0 0}
+    .o-win{left:6%;top:4%;width:25%;height:17%;border-radius:9px}
     .o-board,.o-clock{display:none}
-    .o-plant.p1{left:64%;top:6%;font-size:calc(var(--cs)*.95)}
+    .o-plant.p1{left:66%;top:7%;font-size:calc(var(--cs)*.95)}
     .o-plant.p2{display:none}
-    .o-meet{top:32%;width:calc(var(--dw)*1.45);height:calc(var(--cs)*2.6)}
-    .station[data-id="wiz"]{--x:27%;--y:60%}
-    .station[data-id="homebi"]{--x:73%;--y:60%}
-    .station[data-id="golden"]{--x:18%;--y:85%}
-    .station[data-id="seller"]{--x:50%;--y:85%}
-    .station[data-id="search"]{--x:82%;--y:85%}
-    .o-badge{right:calc(var(--cs)*-.75)}
+    .o-meet{top:30%;width:calc(var(--dw)*1.45);height:calc(var(--cs)*2.6)}
+    .station[data-id="wiz"]{--x:18%;--y:58%}
+    .station[data-id="homebi"]{--x:50%;--y:58%}
+    .station[data-id="golden"]{--x:82%;--y:58%}
+    .station[data-id="seller"]{--x:30%;--y:87%}
+    .station[data-id="search"]{--x:70%;--y:87%}
+    .o-badge{right:calc(var(--cs)*-.6);top:calc(var(--cs)*.42)}
   }
 
   /* ── 비서 타임라인 모달 ─────────────────── */
@@ -1267,7 +1267,7 @@
     if (!c) return;
     var meet = stage.querySelector(".o-meet");
     var spot = document.getElementById("meetSpot");
-    var onDeskLayout = window.innerWidth > 860 && meet && meet.offsetWidth > 0 && spot;
+    var onDeskLayout = window.innerWidth > 640 && meet && meet.offsetWidth > 0 && spot;
     if (onDeskLayout) {
       var r = c.getBoundingClientRect(), t = spot.getBoundingClientRect();
       send(id, (t.left + t.width / 2) - (r.left + r.width / 2),
