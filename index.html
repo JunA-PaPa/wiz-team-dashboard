@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<title>5인 비서 관제판 · 2026-12-07</title>
+<style>
+  :root{
+    --bg:#f2f4f6;
+    --bg-grad:radial-gradient(1200px 600px at 15% -10%, #e7f0ff 0%, rgba(231,240,255,0) 60%),
+              radial-gradient(900px 500px at 95% 0%, #ffeede 0%, rgba(255,238,222,0) 55%);
+    --surface:#ffffff;
+    --surface-2:#f7f8fa;
+    --line:#e5e8eb;
+    --line-strong:#d7dbe0;
+    --text:#191f28;
+    --text-2:#4e5968;
+    --text-3:#8b95a1;
+    --accent:#3182f6;
+    --accent-soft:#e8f1fe;
+    --green:#12b76a;
+    --green-soft:#e6f7ef;
+    --amber:#f79009;
+    --amber-soft:#fef4e6;
+    --red:#f04452;
+    --red-soft:#fdecee;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px -12px rgba(16,24,40,.12);
+    --shadow-hover:0 2px 4px rgba(16,24,40,.05), 0 18px 40px -18px rgba(16,24,40,.22);
+    --radius:20px;
+    --radius-sm:12px;
+  }
+  html[data-theme="dark"]{
+    --bg:#0e1013;
+    --bg-grad:radial-gradient(1200px 600px at 15% -10%, #12233d 0%, rgba(18,35,61,0) 60%),
+              radial-gradient(900px 500px at 95% 0%, #2a1d10 0%, rgba(42,29,16,0) 55%);
+    --surface:#17191d;
+    --surface-2:#1e2126;
+    --line:#272b31;
+    --line-strong:#333941;
+    --text:#f2f4f6;
+    --text-2:#b8c0cb;
+    --text-3:#7c8794;
+    --accent:#5b9bff;
+    --accent-soft:#16233a;
+    --green:#3ddc97;
+    --green-soft:#12261e;
+    --amber:#ffb547;
+    --amber-soft:#291f10;
+    --red:#ff6b74;
+    --red-soft:#2b1417;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 28px -16px rgba(0,0,0,.7);
+    --shadow-hover:0 2px 6px rgba(0,0,0,.4), 0 22px 44px -20px rgba(0,0,0,.8);
+  }
+  @media (prefers-color-scheme: dark){
+    html[data-theme="auto"]{
+      --bg:#0e1013;
+      --bg-grad:radial-gradient(1200px 600px at 15% -10%, #12233d 0%, rgba(18,35,61,0) 60%),
+                radial-gradient(900px 500px at 95% 0%, #2a1d10 0%, rgba(42,29,16,0) 55%);
+      --surface:#17191d;
+      --surface-2:#1e2126;
+      --line:#272b31;
+      --line-strong:#333941;
+      --text:#f2f4f6;
+      --text-2:#b8c0cb;
+      --text-3:#7c8794;
+      --accent:#5b9bff;
+      --accent-soft:#16233a;
+      --green:#3ddc97;
+      --green-soft:#12261e;
+      --amber:#ffb547;
+      --amber-soft:#291f10;
+      --red:#ff6b74;
+      --red-soft:#2b1417;
+      --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 28px -16px rgba(0,0,0,.7);
+      --shadow-hover:0 2px 6px rgba(0,0,0,.4), 0 22px 44px -20px rgba(0,0,0,.8);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background-color:var(--bg);
+    background-image:var(--bg-grad);
+    background-repeat:no-repeat;
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Pretendard Variable",
+      "Malgun Gothic","Noto Sans KR",Roboto,"Segoe UI",sans-serif;
+    font-size:15px;
+    line-height:1.5;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+    transition:background-color .25s ease,color .25s ease;
+  }
+  .wrap{max-width:1360px;margin:0 auto;padding:0 20px 56px}
+
+  /* ── 상단바 ───────────────────────────── */
+  .topbar{
+    position:sticky;top:0;z-index:20;
+    backdrop-filter:saturate(180%) blur(14px);
+    -webkit-backdrop-filter:saturate(180%) blur(14px);
+    background:var(--bg);
+    background:color-mix(in srgb, var(--bg) 78%, transparent);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{
+    max-width:1360px;margin:0 auto;padding:14px 20px;
+    display:flex;align-items:center;gap:14px;justify-content:space-between;
+  }
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .mark{
+    width:36px;height:36px;flex:none;border-radius:12px;
+    background:linear-gradient(145deg,var(--accent),#6aa8ff 70%,#8ec5ff);
+    display:grid;place-items:center;color:#fff;font-size:17px;
+    box-shadow:0 6px 14px -6px rgba(49,130,246,.7);
+  }
+  .brand h1{margin:0;font-size:16px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap}
+  .brand p{margin:1px 0 0;font-size:12px;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top-right{display:flex;align-items:center;gap:8px;flex:none}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    height:32px;padding:0 12px;border-radius:999px;
+    background:var(--surface);border:1px solid var(--line);
+    font-size:12.5px;font-weight:600;color:var(--text-2);
+    font-variant-numeric:tabular-nums;white-space:nowrap;
+  }
+  .chip .k{color:var(--text-3);font-weight:500}
+  .icon-btn{
+    width:32px;height:32px;flex:none;display:grid;place-items:center;
+    border-radius:999px;border:1px solid var(--line);background:var(--surface);
+    color:var(--text-2);font-size:15px;cursor:pointer;
+    transition:transform .15s ease,background .2s ease;
+  }
+  .icon-btn:hover{transform:translateY(-1px)}
+  .icon-btn:focus-visible,.dec:focus-visible,.reset:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  .stale{
+    display:none;margin-top:14px;padding:12px 16px;border-radius:14px;
+    background:var(--amber-soft);border:1px solid color-mix(in srgb, var(--amber) 30%, transparent);
+    color:var(--amber);font-size:12.5px;font-weight:600;line-height:1.45;
+  }
+  .stale.on{display:block}
+
+  /* ── 상태바 ──────────────────────────── */
+  .status{
+    margin-top:20px;
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
+  }
+  .stat{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 18px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;gap:6px;min-height:96px;
+    justify-content:space-between;
+  }
+  .stat .lbl{
+    font-size:11.5px;font-weight:600;color:var(--text-3);
+    letter-spacing:.02em;display:flex;align-items:center;gap:6px;
+  }
+  .stat .val{font-size:22px;font-weight:700;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;line-height:1.2}
+  .stat .val.sm{font-size:15px;font-weight:700;letter-spacing:-0.02em;line-height:1.45}
+  .stat .sub{font-size:12.5px;color:var(--text-2);line-height:1.45}
+  .stat .attr{font-size:10.5px;color:var(--text-3);line-height:1.3}
+  .stat .attr a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-soft);flex:none}
+  .dot.warn{background:var(--amber);box-shadow:0 0 0 3px var(--amber-soft)}
+  .bar{height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-top:2px}
+  .bar > i{display:block;height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#7db4ff);transition:width .35s cubic-bezier(.22,.61,.36,1)}
+  .rowline{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+  .tiny{font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums}
+
+  /* ── 섹션 ────────────────────────────── */
+  section{margin-top:26px}
+  .head{display:flex;align-items:center;gap:10px;margin:0 4px 12px;flex-wrap:wrap}
+  .head h2{margin:0;font-size:14px;font-weight:700;letter-spacing:-0.01em;color:var(--text)}
+  .head .count{
+    font-size:11.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+    border-radius:999px;padding:2px 8px;font-variant-numeric:tabular-nums;
+  }
+  .head .hint{margin-left:auto;font-size:11.5px;color:var(--text-3)}
+
+  /* ── 5인 그리드 ──────────────────────── */
+  .grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+  .agent{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:18px 16px 16px;
+    display:flex;flex-direction:column;gap:12px;
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .agent:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:var(--line-strong)}
+  .agent-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+  .agent-name{display:flex;align-items:center;gap:8px;min-width:0}
+  .agent-name .em{font-size:18px;line-height:1}
+  .agent-name b{font-size:15.5px;font-weight:700;letter-spacing:-0.02em}
+  .role{font-size:11.5px;font-weight:600;color:var(--text-3);margin-top:2px}
+  .pill{
+    display:inline-flex;align-items:center;gap:5px;flex:none;
+    height:22px;padding:0 8px;border-radius:999px;
+    font-size:10.5px;font-weight:700;letter-spacing:-0.01em;
+    background:var(--green-soft);color:var(--green);
+  }
+  .pill.warn{background:var(--amber-soft);color:var(--amber)}
+  .pill .d{width:5px;height:5px;border-radius:50%;background:currentColor}
+  .agent ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .agent li{
+    display:flex;gap:8px;font-size:12.8px;line-height:1.45;color:var(--text-2);
+    letter-spacing:-0.01em;
+  }
+  .agent li .b{color:var(--accent);font-weight:700;flex:none;line-height:1.45}
+  .agent li strong{color:var(--text);font-weight:600}
+  .agent .foot{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--text-3)}
+
+  /* ── 결정 대기 & 일정 ────────────────── */
+  .cols{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;align-items:start}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:8px;
+  }
+  .dec{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:14px 12px;border-radius:14px;cursor:pointer;
+    transition:background .18s ease;
+  }
+  .dec + .dec{border-top:1px solid var(--line)}
+  .dec:hover{background:var(--surface-2)}
+  .dec input{position:absolute;opacity:0;width:0;height:0}
+  .box{
+    width:20px;height:20px;flex:none;margin-top:1px;border-radius:7px;
+    border:1.6px solid var(--line-strong);background:transparent;
+    display:grid;place-items:center;
+    transition:background .18s ease,border-color .18s ease,transform .12s ease;
+  }
+  .box svg{width:12px;height:12px;opacity:0;transform:scale(.7);transition:opacity .15s ease,transform .15s ease}
+  .dec input:checked + .box{background:var(--accent);border-color:var(--accent)}
+  .dec input:checked + .box svg{opacity:1;transform:scale(1)}
+  .dec input:focus-visible + .box{outline:2px solid var(--accent);outline-offset:2px}
+  .dec-body{min-width:0;flex:1}
+  .dec-title{font-size:13.5px;font-weight:600;letter-spacing:-0.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .dec-sub{ margin:3px 0 0;font-size:12px;color:var(--text-3);line-height:1.45}
+  .tag{
+    font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;
+    background:var(--accent-soft);color:var(--accent);letter-spacing:-0.01em;
+  }
+  .tag.due{background:var(--red-soft);color:var(--red)}
+  .tag.warn{background:var(--amber-soft);color:var(--amber)}
+  .tag.done{background:var(--green-soft);color:var(--green)}
+  .dec input:checked ~ .dec-body .dec-title{color:var(--text-3);text-decoration:line-through;text-decoration-thickness:1px}
+  .dec-foot{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:10px 14px 6px;margin-top:2px;border-top:1px solid var(--line);
+    font-size:11.5px;color:var(--text-3);
+  }
+  .reset{
+    border:1px solid var(--line);background:var(--surface-2);color:var(--text-2);
+    height:28px;padding:0 11px;border-radius:999px;font-size:11.5px;font-weight:600;
+    cursor:pointer;font-family:inherit;
+  }
+  .reset:hover{color:var(--text)}
+
+  .sched{padding:6px 6px 2px}
+  .sched li{
+    display:flex;gap:12px;padding:11px 10px;border-radius:12px;list-style:none;
+  }
+  .sched li + li{border-top:1px solid var(--line)}
+  .when{
+    flex:none;width:56px;font-size:11.5px;font-weight:700;color:var(--text-3);
+    font-variant-numeric:tabular-nums;padding-top:2px;letter-spacing:-0.01em;
+  }
+  .when.on{color:var(--accent)}
+  .sched .what{font-size:12.8px;line-height:1.45;color:var(--text-2)}
+  .sched .what b{color:var(--text);font-weight:600}
+  .sched ul{margin:0;padding:0}
+
+  /* ── 증시 ────────────────────────────── */
+  .market{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:16px;
+  }
+  .mq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  .q{
+    background:var(--surface-2);border-radius:14px;padding:12px 14px;
+    display:flex;flex-direction:column;gap:3px;
+  }
+  .q .n{font-size:11.5px;font-weight:600;color:var(--text-3)}
+  .q .v{font-size:17px;font-weight:700;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+  .q .c{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+  .down{color:var(--red)}
+  .up{color:var(--green)}
+  .flat{color:var(--text-3)}
+  .mk-foot{
+    margin-top:12px;padding-top:12px;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12px;color:var(--text-2);
+  }
+  .mk-foot span b{color:var(--text);font-weight:600}
+  .mk-foot .note{color:var(--text-3)}
+
+  footer{
+    margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;
+    font-size:11.5px;color:var(--text-3);line-height:1.6;
+  }
+  footer b{color:var(--text-2);font-weight:600}
+  footer a{color:inherit}
+
+  /* ── 반응형 ──────────────────────────── */
+  @media (max-width:1180px){
+    .status{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid5{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .cols{grid-template-columns:1fr}
+    .mq{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
+  @media (max-width:860px){
+    .grid5{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .mq{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 14px 44px}
+    .topbar-in{padding:11px 14px;gap:10px}
+    .brand h1{font-size:14.5px}
+    .brand p{display:none}
+    .chip .k{display:none}
+    .chip{padding:0 10px;font-size:12px}
+    .status{grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+    .stat{padding:13px 14px;min-height:88px;border-radius:16px}
+    .stat .val{font-size:19px}
+    .grid5{grid-template-columns:1fr;gap:10px}
+    .agent{border-radius:16px}
+    .cols{gap:10px}
+    section{margin-top:22px}
+    .dec{padding:13px 8px}
+    .mq{gap:8px}
+    .q{padding:11px 12px}
+    .q .v{font-size:16px}
+  }
+  @media (max-width:380px){
+    .status{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">◈</div>
+      <div>
+        <h1>5인 비서 관제판</h1>
+        <p>위즈 · 홈비 · 골든 · 셀러 · 서치 — 오늘의 가동 현황</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="chip"><span class="k">기준</span>2026.12.07 (월)</span>
+      <span class="chip" id="clock" title="한국 표준시">—</span>
+      <button class="icon-btn" id="theme" type="button" aria-label="테마 전환" title="라이트 / 다크">◐</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="stale" id="stale" role="status"></div>
+
+  <!-- 상태바 -->
+  <div class="status">
+    <div class="stat">
+      <span class="lbl"><span class="dot"></span>기준일시</span>
+      <div class="val">12.07 <span style="font-size:13px;font-weight:600;color:var(--text-3)">MON</span></div>
+      <div class="sub">12월 첫째 주 · 슈퍼위크 D-3<br><span class="tiny">갱신 07:00 / 20:00</span></div>
+    </div>
+    <div class="stat">
+      <span class="lbl">상도동 날씨</span>
+      <div class="rowline">
+        <div class="val">12℃</div>
+        <div style="text-align:right">
+          <div style="font-size:12.5px;font-weight:600;color:var(--text-2)">이슬비 → 비</div>
+          <div class="tiny">강수 100%</div>
+        </div>
+      </div>
+      <div class="sub">최저 9℃ / 최고 12℃ · 미세먼지 좋음</div>
+      <div class="attr"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a></div>
+    </div>
+    <div class="stat">
+      <span class="lbl"><span class="dot"></span>팀 가동 상태</span>
+      <div class="val sm">5인 정상 가동</div>
+      <div class="sub">07:00 브리핑 완료<br>20:00 첫 마무리 레포트 예정</div>
+    </div>
+    <div class="stat">
+      <span class="lbl">결정 대기 진행률</span>
+      <div class="rowline">
+        <div class="val" id="prog">0<span style="font-size:14px;font-weight:600;color:var(--text-3)">/5</span></div>
+        <div class="tiny" id="progPct">0%</div>
+      </div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="sub" style="margin-top:2px">체크는 이 브라우저에만 저장됩니다</div>
+    </div>
+  </div>
+
+  <!-- 5인 관제 그리드 -->
+  <section aria-labelledby="agents">
+    <div class="head">
+      <h2 id="agents">비서별 가동 현황</h2>
+      <span class="count">5명</span>
+      <span class="hint">오늘 11:30 기준</span>
+    </div>
+    <div class="grid5">
+
+      <article class="agent">
+        <div class="agent-top">
+          <div>
+            <div class="agent-name"><span class="em">🧠</span><b>위즈</b></div>
+            <div class="role">총괄 · 가계</div>
+          </div>
+          <span class="pill"><span class="d"></span>정상</span>
+        </div>
+        <ul>
+          <li><span class="b">•</span><span><strong>07:00 통합 브리핑 일원화</strong> — 5인 보고 한 장으로 정리</span></li>
+          <li><span class="b">•</span><span>노션 5열 관제판형·외부 웹 대시보드 구축</span></li>
+          <li><span class="b">•</span><span>넷플릭스 17,000원 — 오늘 결제 예정</span></li>
+        </ul>
+        <div class="foot">외부 웹 관제판 배포 담당</div>
+      </article>
+
+      <article class="agent">
+        <div class="agent-top">
+          <div>
+            <div class="agent-name"><span class="em">🏠</span><b>홈비</b></div>
+            <div class="role">제2총괄 · 자택/PC · SNS 이미지</div>
+          </div>
+          <span class="pill"><span class="d"></span>정상</span>
+        </div>
+        <ul>
+          <li><span class="b">•</span><span><strong>06:04 중복 브리핑 정지</strong> — 아침 보고 일원화 반영</span></li>
+          <li><span class="b">•</span><span><strong>20:00 일일 마무리 레포트</strong> 첫 적용 예정</span></li>
+          <li><span class="b">•</span><span>구글맵 150곳 → 10개 통합안 승인 대기</span></li>
+        </ul>
+        <div class="foot">노션 관제판 최신화 담당</div>
+      </article>
+
+      <article class="agent">
+        <div class="agent-top">
+          <div>
+            <div class="agent-name"><span class="em">🛡️</span><b>골든</b></div>
+            <div class="role">외부 총괄 · 보험 · 채용 · SNS</div>
+          </div>
+          <span class="pill warn"><span class="d"></span>확인 필요</span>
+        </div>
+        <ul>
+          <li><span class="b">•</span><span>채용 인재풀 <strong>19명 전수 확인</strong> · 유력 5명 상세 PDF 제작 중</span></li>
+          <li><span class="b">•</span><span>고객 시트 <strong>5탭</strong> 준비 완료</span></li>
+          <li><span class="b">•</span><span>계정 확보 후 SNS 4종 업로드·응대 대기</span></li>
+        </ul>
+        <div class="foot">외부 업무 전체 총괄</div>
+      </article>
+
+      <article class="agent">
+        <div class="agent-top">
+          <div>
+            <div class="agent-name"><span class="em">🛒</span><b>셀러</b></div>
+            <div class="role">주나Market · 블로그</div>
+          </div>
+          <span class="pill"><span class="d"></span>정상</span>
+        </div>
+        <ul>
+          <li><span class="b">•</span><span><strong>06:44 일일시황 블로그 발행 완료</strong> — 럭셔리 카드뉴스 첫 적용</span></li>
+          <li><span class="b">•</span><span>스토어 <strong>160건</strong> 정상 운영 (판매중 75 · 품절 85)</span></li>
+          <li><span class="b">•</span><span>주문·배송·클레임·문의 0건</span></li>
+        </ul>
+        <div class="foot">내일 07시 일일시황 자동 발행</div>
+      </article>
+
+      <article class="agent">
+        <div class="agent-top">
+          <div>
+            <div class="agent-name"><span class="em">🔍</span><b>서치</b></div>
+            <div class="role">증시 · 카드뉴스 · 기획</div>
+          </div>
+          <span class="pill"><span class="d"></span>정상</span>
+        </div>
+        <ul>
+          <li><span class="b">•</span><span>럭셔리 카드뉴스 <strong>2장 제작</strong> · 오늘 첫 적용</span></li>
+          <li><span class="b">•</span><span>12/10 FOMC <strong>25bp 인상 95.6%</strong> 검증 완료</span></li>
+          <li><span class="b">•</span><span>신상품 3종 대기 — 원소 아머 v6 · 하무니기리 · 레트로 6종</span></li>
+        </ul>
+        <div class="foot">06:30 / 21:00 시황 · 카드뉴스</div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 결정 대기 + 일정 -->
+  <section aria-labelledby="decisions">
+    <div class="head">
+      <h2 id="decisions">오늘의 결정 대기</h2>
+      <span class="count">Top 5</span>
+      <span class="hint">눌러서 체크하면 진행률이 올라갑니다</span>
+    </div>
+    <div class="cols">
+
+      <div class="card" id="decList">
+        <label class="dec">
+          <input type="checkbox" data-key="d1">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="dec-body">
+            <span class="dec-title">포켓몬 30th 추첨 응모 <span class="tag due">오늘 23:59 마감</span></span>
+            <span class="dec-sub">에브이·블래키 덱 세트 · 응모 계정 1개로 진행 여부 확인</span>
+          </span>
+        </label>
+
+        <label class="dec">
+          <input type="checkbox" data-key="d2">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="dec-body">
+            <span class="dec-title">보안 알림 본인 확인 <span class="tag warn">확인</span></span>
+            <span class="dec-sub">밤사이·오늘 오전 새 기기 로그인 알림 2건 — 본인 접속이면 그대로 종료</span>
+          </span>
+        </label>
+
+        <label class="dec">
+          <input type="checkbox" data-key="d3">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="dec-body">
+            <span class="dec-title">구글맵 10개 통합안 <span class="tag">승인</span></span>
+            <span class="dec-sub">저장 150곳 → 10곳 통합안 · 오분류 19건 정리 포함</span>
+          </span>
+        </label>
+
+        <label class="dec">
+          <input type="checkbox" data-key="d4">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="dec-body">
+            <span class="dec-title">신상품 3종 진행 방향 <span class="tag">결정</span></span>
+            <span class="dec-sub">원소 아머 v6 1차 샘플 · 하무니기리 방향 · 레트로 6종 실물 치수</span>
+          </span>
+        </label>
+
+        <label class="dec">
+          <input type="checkbox" data-key="d5">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="dec-body">
+            <span class="dec-title">채용 유료공고 · 리조트 선택 <span class="tag">결재</span></span>
+            <span class="dec-sub">잡코리아 유료공고 + 포지션 제안 · 2027-01 가족 리조트</span>
+          </span>
+        </label>
+
+        <div class="dec-foot">
+          <span>체크 상태는 이 브라우저에만 저장 · 실제 업무 반영은 비서가 별도 처리</span>
+          <button class="reset" id="reset" type="button">초기화</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <ul class="sched">
+          <li><span class="when on">12/07 월</span><span class="what"><b>미국 증시 평일 23시간 거래</b> 개시 (11:00) · 인스TV 개강 예정</span></li>
+          <li><span class="when">12/09 수</span><span class="what">브로드컴 실적 · 엔비디아 10-Q 제출 기한</span></li>
+          <li><span class="when on">12/10 목</span><span class="what"><b>04:00 FOMC</b> · 15:30 한국 동시만기 · 22:30 미국 CPI</span></li>
+          <li><span class="when">12/11 금</span><span class="what">지수 리밸런싱</span></li>
+          <li><span class="when">12/13 일</span><span class="what">주간_Start 보고</span></li>
+          <li><span class="when">12/16 수</span><span class="what">기념일</span></li>
+          <li><span class="when">12/20 일</span><span class="what">가족 생일</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 증시 -->
+  <section aria-labelledby="market">
+    <div class="head">
+      <h2 id="market">증시 핵심 · 12/4 마감</h2>
+      <span class="hint">한국·미국 종가</span>
+    </div>
+    <div class="market">
+      <div class="mq">
+        <div class="q"><span class="n">코스피</span><span class="v">5,241.55</span><span class="c down">▼ 5.01%</span></div>
+        <div class="q"><span class="n">코스닥</span><span class="v">711.39</span><span class="c down">▼ 5.92%</span></div>
+        <div class="q"><span class="n">다우</span><span class="v">50,760.79</span><span class="c down">▼ 0.77%</span></div>
+        <div class="q"><span class="n">S&amp;P 500</span><span class="v">7,297.07</span><span class="c down">▼ 1.47%</span></div>
+        <div class="q"><span class="n">나스닥</span><span class="v">24,186.78</span><span class="c down">▼ 2.37%</span></div>
+        <div class="q"><span class="n">필라델피아 반도체</span><span class="v">9,362.48</span><span class="c down">▼ 6.40%</span></div>
+        <div class="q"><span class="n">원/달러 (야간)</span><span class="v">1,318.20</span><span class="c flat">원</span></div>
+        <div class="q"><span class="n">비트코인</span><span class="v">$46,642</span><span class="c up">▲ 8.0%</span></div>
+      </div>
+      <div class="mk-foot">
+        <span>VIX <b>21.67</b></span>
+        <span>상하이 <b>3,618.69</b> (▼1.24%)</span>
+        <span>항셍 <b>22,272.52</b> (▼1.17%)</span>
+        <span class="note">이번 주: 23시간 거래 개시 → 12/9 10-Q → 12/10 FOMC·동시만기·CPI → 12/11 리밸런싱</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span><b>외부 웹 읽기 전용 관제판</b> — 실행·상세 제어는 추후 MINI HOME v2 연동</span>
+    <span>기준 2026-12-07 11:30 KST · 갱신 07:00 / 20:00</span>
+    <span>고객 실명·연락처·계좌 정보는 이 페이지에 담지 않습니다</span>
+    <span>날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">Apple Weather</a> · 미세먼지 <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a></span>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var DEC_KEY = "wiz-dash-decisions-v1";
+  var THEME_KEY = "wiz-dash-theme-v1";
+
+  /* ── 테마 ── */
+  var root = document.documentElement;
+  var stored = null;
+  try { stored = localStorage.getItem(THEME_KEY); } catch (e) {}
+  if (stored === "light" || stored === "dark") root.setAttribute("data-theme", stored);
+
+  var themeBtn = document.getElementById("theme");
+  function sysDark(){ return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function isDark(){
+    var t = root.getAttribute("data-theme");
+    if (t === "dark") return true;
+    if (t === "light") return false;
+    return sysDark();
+  }
+  function syncThemeBtn(){
+    themeBtn.textContent = isDark() ? "☀" : "☾";
+    themeBtn.setAttribute("aria-label", isDark() ? "라이트 모드로 전환" : "다크 모드로 전환");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", isDark() ? "#0e1013" : "#f2f4f6");
+  }
+  syncThemeBtn();
+  themeBtn.addEventListener("click", function(){
+    var next = isDark() ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    syncThemeBtn();
+  });
+  if (window.matchMedia){
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    var onChange = function(){ if (!root.getAttribute("data-theme") || root.getAttribute("data-theme") === "auto") syncThemeBtn(); };
+    if (mq.addEventListener) mq.addEventListener("change", onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+  }
+
+  /* ── 결정 대기 체크 ── */
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('#decList input[type="checkbox"]'));
+  var bar = document.getElementById("bar");
+  var prog = document.getElementById("prog");
+  var progPct = document.getElementById("progPct");
+
+  function load(){
+    var raw = null;
+    try { raw = localStorage.getItem(DEC_KEY); } catch (e) {}
+    if (!raw) return {};
+    try {
+      var parsed = JSON.parse(raw);
+      return (parsed && typeof parsed === "object") ? parsed : {};
+    } catch (e) { return {}; }
+  }
+  function save(state){
+    try { localStorage.setItem(DEC_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+  function render(){
+    var done = boxes.filter(function(b){ return b.checked; }).length;
+    var pct = Math.round(done / boxes.length * 100);
+    bar.style.width = pct + "%";
+    prog.innerHTML = done + '<span style="font-size:14px;font-weight:600;color:var(--text-3)">/' + boxes.length + "</span>";
+    progPct.textContent = pct + "%";
+  }
+  var state = load();
+  boxes.forEach(function(b){
+    if (state[b.dataset.key]) b.checked = true;
+    b.addEventListener("change", function(){
+      state[b.dataset.key] = b.checked;
+      save(state);
+      render();
+    });
+  });
+  document.getElementById("reset").addEventListener("click", function(){
+    state = {};
+    save(state);
+    boxes.forEach(function(b){ b.checked = false; });
+    render();
+  });
+  render();
+
+  /* ── 기준일 경과 알림 (정적 스냅샷) ── */
+  var BASE = "2026-12-07";
+  (function(){
+    var el = document.getElementById("stale");
+    var now, base;
+    try {
+      var d = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Seoul" }); // YYYY-MM-DD
+      now = Date.parse(d + "T00:00:00+09:00");
+      base = Date.parse(BASE + "T00:00:00+09:00");
+    } catch (e) { return; }
+    if (!isFinite(now) || !isFinite(base)) return;
+    var days = Math.round((now - base) / 86400000);
+    if (days > 0) {
+      el.textContent = "이 관제판은 " + BASE.replace(/-/g, ".") + " 기준 스냅샷입니다 · " + days + "일 지났습니다. 최신 현황은 다음 브리핑(07:00 / 20:00) 반영 후 확인해 주세요.";
+      el.classList.add("on");
+    } else if (days === 0) {
+      el.textContent = "오늘 기준으로 최신입니다 · 다음 갱신 20:00 마무리 레포트";
+      el.style.background = "var(--green-soft)";
+      el.style.color = "var(--green)";
+      el.style.borderColor = "color-mix(in srgb, var(--green) 30%, transparent)";
+      el.classList.add("on");
+    }
+  })();
+
+  /* ── KST 시계 ── */
+  var clock = document.getElementById("clock");
+  function tick(){
+    try {
+      var s = new Date().toLocaleTimeString("ko-KR", {
+        timeZone: "Asia/Seoul", hour: "2-digit", minute: "2-digit", hour12: false
+      });
+      clock.textContent = s + " KST";
+      clock.setAttribute("title", new Date().toLocaleString("ko-KR", { timeZone: "Asia/Seoul" }));
+    } catch (e) { clock.textContent = "KST"; }
+  }
+  tick();
+  setInterval(tick, 15000);
+})();
+</script>
+</body>
+</html>
