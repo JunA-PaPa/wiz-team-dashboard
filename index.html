@@ -481,6 +481,10 @@
     cursor:pointer;z-index:2;transform-origin:50% 100%;transition:transform 1.9s cubic-bezier(.32,.86,.3,1);
   }
   .chr:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:14px}
+  .chr::after{
+    content:"";position:absolute;left:6%;right:6%;bottom:-4px;height:8px;border-radius:50%;z-index:0;
+    background:radial-gradient(50% 50% at 50% 50%,rgba(16,24,40,.22),transparent 72%);
+  }
   .chr .fig{position:absolute;inset:0;transform-origin:50% 100%}
   .chr .head{
     position:absolute;left:0;top:0;width:100%;aspect-ratio:1;border-radius:50%;z-index:2;
@@ -514,7 +518,7 @@
   .chr:hover .head{box-shadow:0 0 0 3px color-mix(in srgb,var(--agent) 22%,transparent)}
 
   .o-badge{
-    position:absolute;left:calc(100% - var(--cs)*.26);top:calc(var(--cs)*.24);z-index:4;
+    position:absolute;left:calc(100% + 1px);top:calc(var(--cs)*.2);z-index:4;
     padding:2px 6px;border-radius:999px;background:var(--amber);color:#fff;
     font-size:clamp(7.5px,.7cqw,10px);font-weight:800;letter-spacing:-.01em;white-space:nowrap;
     pointer-events:none;animation:badgePulse 2.1s ease-in-out infinite;
