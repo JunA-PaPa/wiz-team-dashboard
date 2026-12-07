@@ -27,6 +27,15 @@
     --amber-soft:#fef4e6;
     --red:#f04452;
     --red-soft:#fdecee;
+    /* 등락 표시 — 한국식: 상승 빨강 / 하락 파랑 */
+    --rise:#d32f2f;
+    --fall:#1565c0;
+    /* 셀러 원화(₩) 골드 코인 */
+    --gold-hi:#fff2c2;
+    --gold:#f5c453;
+    --gold-deep:#d4af37;
+    --gold-dark:#a9821e;
+    --gold-ink:#4a3200;
     --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px -12px rgba(16,24,40,.12);
     --shadow-hover:0 2px 4px rgba(16,24,40,.05), 0 18px 40px -18px rgba(16,24,40,.22);
     --radius:20px;
@@ -51,6 +60,14 @@
     --amber-soft:#291f10;
     --red:#ff6b74;
     --red-soft:#2b1417;
+    /* 등락 표시 — 다크: 밝은 빨강 / 밝은 파랑 (대비 확보) */
+    --rise:#ff7d86;
+    --fall:#7fb0ff;
+    --gold-hi:#ffe8a3;
+    --gold:#f0c14b;
+    --gold-deep:#d4af37;
+    --gold-dark:#8a6a14;
+    --gold-ink:#3d2800;
     --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 28px -16px rgba(0,0,0,.7);
     --shadow-hover:0 2px 6px rgba(0,0,0,.4), 0 22px 44px -20px rgba(0,0,0,.8);
   }
@@ -74,6 +91,13 @@
       --amber-soft:#291f10;
       --red:#ff6b74;
       --red-soft:#2b1417;
+      --rise:#ff7d86;
+      --fall:#7fb0ff;
+      --gold-hi:#ffe8a3;
+      --gold:#f0c14b;
+      --gold-deep:#d4af37;
+      --gold-dark:#8a6a14;
+      --gold-ink:#3d2800;
       --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 28px -16px rgba(0,0,0,.7);
       --shadow-hover:0 2px 6px rgba(0,0,0,.4), 0 22px 44px -20px rgba(0,0,0,.8);
     }
@@ -192,6 +216,18 @@
   .agent-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
   .agent-name{display:flex;align-items:center;gap:8px;min-width:0}
   .agent-name .em{font-size:18px;line-height:1}
+  /* 셀러 아이콘 — 원화(₩) 골드 코인 배지 */
+  .em-coin{
+    display:inline-grid;place-items:center;flex:none;
+    width:1.16em;height:1.16em;border-radius:50%;
+    font-size:.94em;font-weight:800;line-height:1;letter-spacing:0;
+    color:var(--gold-ink);
+    background:radial-gradient(circle at 34% 27%, var(--gold-hi) 0%, var(--gold) 48%, var(--gold-deep) 80%, var(--gold-dark) 100%);
+    border:1px solid color-mix(in srgb,var(--gold-dark) 60%,transparent);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.8), inset 0 -1px 1px rgba(90,60,0,.32), 0 1px 2px rgba(120,85,0,.35);
+    text-shadow:0 1px 0 rgba(255,255,255,.45);
+    vertical-align:-0.14em;
+  }
   .agent-name b{font-size:15.5px;font-weight:700;letter-spacing:-0.02em}
   .role{font-size:11.5px;font-weight:600;color:var(--text-3);margin-top:2px}
   .pill{
@@ -285,14 +321,17 @@
   .q .n{font-size:11.5px;font-weight:600;color:var(--text-3)}
   .q .v{font-size:17px;font-weight:700;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
   .q .c{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
-  .down{color:var(--red)}
-  .up{color:var(--green)}
+  /* 한국 증시 표기: 오르면 빨강(▲), 내리면 파랑(▼) */
+  .up{color:var(--rise)}
+  .down{color:var(--fall)}
   .flat{color:var(--text-3)}
   .mk-foot{
     margin-top:12px;padding-top:12px;border-top:1px solid var(--line);
     display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12px;color:var(--text-2);
   }
   .mk-foot span b{color:var(--text);font-weight:600}
+  .mk-foot .up,.mk-foot .down{font-weight:700}
+  .mk-foot .up b,.mk-foot .down b{color:inherit}
   .mk-foot .note{color:var(--text-3)}
 
   /* ── 환율 (증시 핵심 하단) ─────────────── */
@@ -492,6 +531,8 @@
     background:linear-gradient(160deg,color-mix(in srgb,var(--agent) 16%,var(--surface)),color-mix(in srgb,var(--agent) 46%,var(--surface)));
     border:2px solid var(--surface);box-shadow:0 6px 12px -8px rgba(16,24,40,.6);
   }
+  .chr .head.coin{background:linear-gradient(160deg,#fffaf0,#f6e3b4)}
+  .chr .head .em-coin{width:1.5em;height:1.5em;font-size:1em;vertical-align:middle}
   .chr .torso{
     position:absolute;left:11%;bottom:0;width:78%;height:46%;
     border-radius:calc(var(--cs)*.26) calc(var(--cs)*.26) calc(var(--cs)*.1) calc(var(--cs)*.1);
@@ -575,6 +616,7 @@
     background:linear-gradient(160deg,color-mix(in srgb,var(--agent) 16%,var(--surface)),color-mix(in srgb,var(--agent) 44%,var(--surface)));
     border:1px solid color-mix(in srgb,var(--agent) 26%,var(--line));
   }
+  .mh .em.coin{background:linear-gradient(160deg,#fffaf0,#f4dfae);border-color:color-mix(in srgb,var(--gold-deep) 45%,var(--line))}
   .mh h3{margin:0;font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
   .mh p{margin:2px 0 0;font-size:12px;color:var(--text-3);font-weight:600}
   .mh .pill{margin-left:auto}
@@ -829,7 +871,7 @@
       <article class="agent" data-open="seller" role="button" tabindex="0" aria-label="셀러 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
-            <div class="agent-name"><span class="em">🛒</span><b>셀러</b></div>
+            <div class="agent-name"><span class="em"><span class="em-coin" aria-hidden="true">₩</span></span><b>셀러</b></div>
             <div class="role">주나Market · 블로그</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
@@ -968,8 +1010,8 @@
         <div class="q"><span class="n">원/유로 (EUR)</span><span class="v">1,428.93</span><span class="c down">▼ 8.30 (-0.58%)</span></div>
       </div>
       <div class="mk-foot">
-        <span>VIX <b>21.67</b> (▲17.39%)</span>
-        <span>상하이 <b>3,618.69</b> (▼1.24%)</span>
+        <span>VIX <b>21.67</b> (<span class="up">▲17.39%</span>)</span>
+        <span>상하이 <b>3,618.69</b> (<span class="down">▼1.24%</span>)</span>
         <span>원/달러 15:30 종가 <b>1,322.70</b></span>
         <span class="note">이번 주: 23시간 거래 개시 → 12/9 10-Q → 12/10 FOMC·동시만기·CPI → 12/11 리밸런싱</span>
       </div>
@@ -1171,7 +1213,7 @@
       ]
     },
     seller:{
-      em:"🛒", name:"셀러", role:"주나Market · 블로그", color:"#f4517b", status:"ok", statusText:"정상",
+      em:'<span class="em-coin" aria-hidden="true">₩</span>', coin:true, name:"셀러", role:"주나Market · 블로그", color:"#f4517b", status:"ok", statusText:"정상",
       bubbles:["카테고리 2단 적용","출처 배치 수정","스토어 160건 점검","카드뉴스 첫 적용"],
       items:[
         {t:"06:08", x:"주나Market 160건(판매중 75·품절 85) · 주문/클레임 0건 점검 & 네이버 세션 갱신", s:"done"},
@@ -1209,7 +1251,7 @@
         + '</div>'
         + '<button class="chr typing" type="button" data-open="' + id + '" aria-label="' + a.name + ' — 오늘 타임라인 보기">'
         +   '<span class="bubble">' + a.bubbles[0] + '</span>' + badge
-        +   '<span class="fig" aria-hidden="true"><span class="torso"></span><span class="head">' + a.em + '</span></span>'
+        +   '<span class="fig" aria-hidden="true"><span class="torso"></span><span class="head' + (a.coin ? ' coin' : '') + '">' + a.em + '</span></span>'
         + '</button>'
         + '</div>';
     }).join("");
@@ -1320,7 +1362,8 @@
     clearTimeout(hideTimer);
 
     var em = modal.querySelector(".mh .em");
-    em.textContent = a.em;
+    em.innerHTML = a.em;
+    em.classList.toggle("coin", !!a.coin);
     em.style.setProperty("--agent", a.color);
     modal.querySelector(".mh h3").textContent = a.name;
     modal.querySelector(".mh p").textContent = a.role;
