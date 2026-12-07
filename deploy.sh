@@ -51,7 +51,7 @@ git remote set-url origin "https://github.com/${OWNER}/${REPO}.git"
 
 GC="git -c user.name=${OWNER} -c user.email=${OWNER}@users.noreply.github.com"
 git add -A
-$GC commit -q -m "5인 비서 관제판 2026-12-07" 2>/dev/null || echo "(변경 없음 — 커밋 생략)"
+$GC commit -q -m "5인 비서 관제판 $(TZ=Asia/Seoul date +%F)" 2>/dev/null || echo "(변경 없음 — 커밋 생략)"
 
 if ! git push -u origin main 2>/tmp/deploy_push.log; then
   echo "(첫 push 거절 — 원격 README 등과 합친 뒤 재시도)"
