@@ -302,6 +302,7 @@
   }
   .fxbar b{font-size:12px;font-weight:700;color:var(--text-2);letter-spacing:.01em}
   .fxbar span{font-size:11.5px;color:var(--text-3)}
+  .fxbar .src::before{content:"· "}
   .mqf{grid-template-columns:repeat(4,minmax(0,1fr))}
   .mqf .q{min-width:0}
   .mqf .q .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -352,6 +353,8 @@
     .mqf .q .v{font-size:15.5px}
     .mqf .q .c{font-size:11.5px}
     .fxbar{margin-top:14px;padding-top:12px}
+    .fxbar .src{flex-basis:100%}
+    .fxbar .src::before{content:"출처 "}
   }
   @media (max-width:420px){
     .top-right #clock{display:none}
@@ -611,7 +614,8 @@
 
       <div class="fxbar">
         <b>환율</b>
-        <span>12/4(금) 15:30 고시 매매기준율 · 전 거래일(12/3) 대비 · 한국은행 ECOS</span>
+        <span>12/4(금) 15:30 매매기준율 · 전 거래일(12/3) 대비</span>
+        <span class="src">한국은행 ECOS</span>
       </div>
       <div class="mq mqf">
         <div class="q"><span class="n">원/달러 (USD)</span><span class="v">1,321.00</span><span class="c down">▼ 5.10 (-0.38%)</span></div>
