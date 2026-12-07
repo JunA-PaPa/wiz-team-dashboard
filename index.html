@@ -295,6 +295,17 @@
   .mk-foot span b{color:var(--text);font-weight:600}
   .mk-foot .note{color:var(--text-3)}
 
+  /* ── 환율 (증시 핵심 하단) ─────────────── */
+  .fxbar{
+    display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+    margin:16px 2px 9px;padding-top:14px;border-top:1px solid var(--line);
+  }
+  .fxbar b{font-size:12px;font-weight:700;color:var(--text-2);letter-spacing:.01em}
+  .fxbar span{font-size:11.5px;color:var(--text-3)}
+  .mqf{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .mqf .q .v{white-space:nowrap}
+  .mqf .q .c{white-space:nowrap;letter-spacing:-0.02em}
+
   footer{
     margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
     display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;
@@ -313,6 +324,7 @@
   @media (max-width:860px){
     .grid5{grid-template-columns:repeat(2,minmax(0,1fr))}
     .mq{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .mqf{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
   @media (max-width:640px){
     .wrap{padding:0 14px 44px}
@@ -333,6 +345,13 @@
     .mq{gap:8px}
     .q{padding:11px 12px}
     .q .v{font-size:16px}
+    .mqf{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .fxbar{margin-top:14px;padding-top:12px}
+  }
+  @media (max-width:420px){
+    .mqf{grid-template-columns:1fr}
+    .mqf .q{flex-direction:row;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+    .mqf .q .n{flex:1 1 auto}
   }
   @media (max-width:420px){
     .top-right #clock{display:none}
@@ -575,8 +594,8 @@
   <!-- 증시 -->
   <section aria-labelledby="market">
     <div class="head">
-      <h2 id="market">증시 핵심 · 12/4 마감</h2>
-      <span class="hint">한국·미국 종가</span>
+      <h2 id="market">증시 · 환율 핵심 · 12/4 마감</h2>
+      <span class="hint">한국·미국 종가 · 환율 15:30 기준</span>
     </div>
     <div class="market">
       <div class="mq">
@@ -588,6 +607,16 @@
         <div class="q"><span class="n">필라델피아 반도체</span><span class="v">9,362.48</span><span class="c down">▼ 6.40%</span></div>
         <div class="q"><span class="n">원/달러 (야간)</span><span class="v">1,318.20</span><span class="c flat">원</span></div>
         <div class="q"><span class="n">비트코인</span><span class="v">$46,642</span><span class="c up">▲ 8.0%</span></div>
+      </div>
+
+      <div class="fxbar">
+        <b>환율</b>
+        <span>12/4 15:30 매매기준율 · 전 거래일 대비 · 한국은행 ECOS</span>
+      </div>
+      <div class="mq mqf">
+        <div class="q"><span class="n">원/100엔 (JPY)</span><span class="v">820.90</span><span class="c down">▼ 3.94 (-0.48%)</span></div>
+        <div class="q"><span class="n">원/위안 (CNY)</span><span class="v">198.31</span><span class="c up">▲ 0.03 (+0.02%)</span></div>
+        <div class="q"><span class="n">원/유로 (EUR)</span><span class="v">1,428.93</span><span class="c down">▼ 8.30 (-0.58%)</span></div>
       </div>
       <div class="mk-foot">
         <span>VIX <b>21.67</b></span>
