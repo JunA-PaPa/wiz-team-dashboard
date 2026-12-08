@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
-<title>5인 비서 관제판 · 2026-12-08</title>
+<title>5인 비서 관제판 · 2026-12-08 21:00 마감</title>
 <style>
   :root{
     --bg:#f2f4f6;
@@ -187,6 +187,26 @@
   .stat .sub{font-size:12.5px;color:var(--text-2);line-height:1.45}
   .stat .attr{font-size:10.5px;color:var(--text-3);line-height:1.3}
   .stat .attr a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+  /* ── 마감 집계 ────────────────────────── */
+  .tally{margin-top:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .tq{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:13px 16px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:12px;min-width:0;
+  }
+  .tq .n{font-size:25px;font-weight:800;letter-spacing:-0.03em;line-height:1;font-variant-numeric:tabular-nums;flex:none}
+  .tq .n.done{color:var(--green)}
+  .tq .n.run{color:var(--accent)}
+  .tq .n.hold{color:var(--text-3)}
+  .tq .n.dec{color:var(--amber)}
+  .tq .t{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .tq .t b{font-size:12.5px;font-weight:700;color:var(--text)}
+  .tq .t span{font-size:11px;color:var(--text-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  @media (max-width:720px){
+    .tally{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .tq .t span{white-space:normal}
+  }
   .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-soft);flex:none}
   .dot.warn{background:var(--amber);box-shadow:0 0 0 3px var(--amber-soft)}
   .bar{height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-top:2px}
@@ -773,7 +793,7 @@
       </div>
     </div>
     <div class="top-right">
-      <span class="chip"><span class="k">기준</span>2026.12.08 (화)</span>
+      <span class="chip"><span class="k">기준</span>2026.12.08 (화) 21:00</span>
       <span class="chip" id="clock" title="한국 표준시">—</span>
       <button class="icon-btn" id="theme" type="button" aria-label="테마 전환" title="라이트 / 다크">◐</button>
     </div>
@@ -788,25 +808,25 @@
   <div class="status">
     <div class="stat">
       <span class="lbl"><span class="dot"></span>기준일시</span>
-      <div class="val">12.08 <span style="font-size:13px;font-weight:600;color:var(--text-3)">TUE</span></div>
-      <div class="sub">12월 둘째 주 · D-7 난지 글램핑<br><span class="tiny">갱신 07:00 / 20:00</span></div>
+      <div class="val">12.08 <span style="font-size:13px;font-weight:600;color:var(--text-3)">TUE 21:00</span></div>
+      <div class="sub">12월 둘째 주 · D-7 난지 글램핑<br><span class="tiny">일일 마감 반영 · 갱신 07:00 / 21:00</span></div>
     </div>
     <div class="stat">
-      <span class="lbl">상도동 날씨</span>
+      <span class="lbl">상도동 날씨 · 21시</span>
       <div class="rowline">
         <div class="val">7℃</div>
         <div style="text-align:right">
-          <div style="font-size:12.5px;font-weight:600;color:var(--text-2)">이슬비</div>
-          <div class="tiny">강수 99%</div>
+          <div style="font-size:12.5px;font-weight:600;color:var(--text-2)">흐림</div>
+          <div class="tiny">밤 강수 12% 이하</div>
         </div>
       </div>
-      <div class="sub">최저 7℃ / 최고 8℃ · PM10 4.0 / PM2.5 1.0 좋음</div>
+      <div class="sub">오늘 최저 7℃ / 최고 8℃ · PM10 3.0 / PM2.5 1.0 좋음</div>
       <div class="attr"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a></div>
     </div>
     <div class="stat">
       <span class="lbl"><span class="dot"></span>팀 가동 상태</span>
-      <div class="val sm">5인 정상 가동</div>
-      <div class="sub">07:00 통합 브리핑 완료 (7쪽)<br>보안 알림 5건 확인 대기</div>
+      <div class="val sm">5인 정상 · 마감 완료</div>
+      <div class="sub">21:00 마무리 레포트 5쪽 · 이미지 10장<br>드라이브 「2026-12-08 / 일마감」 업로드</div>
     </div>
     <div class="stat">
       <span class="lbl">결정 대기 진행률</span>
@@ -819,12 +839,20 @@
     </div>
   </div>
 
+  <!-- 21:00 마감 집계 -->
+  <div class="tally" role="group" aria-label="2026-12-08 21:00 일일 마감 집계">
+    <div class="tq"><span class="n done">29</span><span class="t"><b>완료</b><span>당일 실제 완료 업무</span></span></div>
+    <div class="tq"><span class="n run">3</span><span class="t"><b>진행 · 대기</b><span>승인 · 2단계 대기</span></span></div>
+    <div class="tq"><span class="n hold">3</span><span class="t"><b>보류</b><span>유튜브 · SNS 4종 · 텔레그램 봇</span></span></div>
+    <div class="tq"><span class="n dec">13</span><span class="t"><b>결정 대기</b><span>오늘 갱신 6 · 이어지는 7</span></span></div>
+  </div>
+
   <!-- 🏢 AI 에이전트 사무실 (Live) -->
   <section class="office-sec" aria-labelledby="officetitle">
     <div class="head">
       <h2 id="officetitle">🏢 AI 에이전트 사무실</h2>
       <span class="livechip"><i></i>LIVE</span>
-      <span class="hint">캐릭터를 눌러 오늘 타임라인 보기 ↗</span>
+      <span class="hint">캐릭터를 눌러 오늘 타임라인 보기 ↗ · 21:00 마감</span>
     </div>
     <div class="office" id="officeStage" role="group" aria-label="5인 비서 AI 사무실 — 캐릭터를 누르면 오늘 타임라인이 열립니다">
       <div class="o-wall" aria-hidden="true"></div>
@@ -847,7 +875,7 @@
     <div class="head">
       <h2 id="agents">비서별 가동 현황</h2>
       <span class="count">5명</span>
-      <span class="hint">오늘 07:00 기준 · 카드를 눌러도 타임라인</span>
+      <span class="hint">오늘 21:00 마감 기준 · 카드를 눌러도 타임라인</span>
     </div>
     <div class="grid5">
 
@@ -860,12 +888,12 @@
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>06:48 아침 스캔·GitHub 점검</strong> — youngjun-math-weekly 06:43 정상 · 실패 0건</span></li>
-          <li><span class="b">•</span><span><strong>07:00 통합 아침 브리핑 PDF 7쪽</strong> 제작·전달 (슬랙·노션·드라이브)</span></li>
-          <li><span class="b">•</span><span>상도동 7℃ 이슬비 · 미세먼지 좋음(PM10 4.0) 확인</span></li>
-          <li><span class="b">•</span><span>넷플릭스 <strong>17,000원</strong> 12/7 결제일 경과 — 승인 내역 확인</span></li>
+          <li><span class="b">•</span><span><strong>00:02 호칭 통일 전파</strong> — 5인 전원 「대표님」, 홈비·서치 문서 당일 반영</span></li>
+          <li><span class="b">•</span><span><strong>07:00 아침 브리핑 7쪽</strong> + 외부 웹 관제판 최신화 · 실명 마스킹(<strong>고**</strong>)</span></li>
+          <li><span class="b">•</span><span>출근길 통화 후 <strong>2027 신체손해사정사 시험 관리 → 골든 위임</strong> · 인스TV 자비 결제 정정(약 170만 원대)</span></li>
+          <li><span class="b">•</span><span><strong>21:00 첫 일일 마무리 레포트</strong> · 이미지 10장 취합 · 드라이브 「일마감」 업로드</span></li>
         </ul>
-        <div class="foot"><span>GitHub · 07:00 브리핑 담당</span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>11:27 · 17:27 하트비트 정상 · 21:00 마감</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="homebi" role="button" tabindex="0" aria-label="홈비 — 오늘 타임라인 보기">
@@ -877,12 +905,12 @@
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>06:01 상도동 날씨·강수 99%</strong> 보고 — 외출은 오전으로</span></li>
-          <li><span class="b">•</span><span><strong>06:30 노션 「일일 아침 보고」 취합</strong> 반영 완료</span></li>
-          <li><span class="b">•</span><span><strong>20:00 작업 → 21:00 일괄 보고</strong> 개편 루틴 오늘 첫 가동</span></li>
-          <li><span class="b">•</span><span>구글맵 150곳 → 10개 통합안 · 리조트 5곳 승인 대기</span></li>
+          <li><span class="b">•</span><span><strong>00:02 호칭 통일 스케줄 반영</strong> — 아침·마무리 루틴 2건 당일 수정</span></li>
+          <li><span class="b">•</span><span><strong>05:26 변동 후보 2명 이력서 6쪽 1차 검증</strong> 통과 → 위즈 전달</span></li>
+          <li><span class="b">•</span><span><strong>06:46 일일시황 발행 중계</strong> → 07:04 노션 3곳·슬랙 #아침-보고 반영·재조회</span></li>
+          <li><span class="b">•</span><span><strong>20:00 첫 마무리 루틴</strong> — 3인 보고·이미지 6장 취합 → <strong>PDF 5쪽</strong> 제작</span></li>
         </ul>
-        <div class="foot"><span>노션·기록 · 저녁 루틴 담당</span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>11:42 · 17:42 하트비트 · 저녁 루틴 정상</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="golden" role="button" tabindex="0" aria-label="골든 — 오늘 타임라인 보기">
@@ -894,12 +922,12 @@
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>05:27 일일보고</strong> — 고객·계약 집계 · 12/16 고** 님 <strong>D-8</strong></span></li>
-          <li><span class="b">•</span><span>잡코리아 인재풀 19명 점검 · <strong>변동 2명</strong>(필**·박**) 확인</span></li>
-          <li><span class="b">•</span><span>변동 2명 상세 이력서 <strong>PDF 6쪽</strong> 제작 · 드라이브 업로드</span></li>
-          <li><span class="b">•</span><span>고객관리 통합 시트 <strong>5탭</strong> 템플릿 완료 · 실데이터 입력 전</span></li>
+          <li><span class="b">•</span><span><strong>잡코리아 인재풀 19명 전수 확인</strong> — 신규 0 · 변동 2명(<strong>필**·박**</strong>)</span></li>
+          <li><span class="b">•</span><span>변동 2명 이력서 <strong>PDF 6쪽</strong> 제작 · 드라이브 2026-12-08 보관</span></li>
+          <li><span class="b">•</span><span><strong>2027 손해사정사 관리 세팅</strong> — 캘린더 5건 · 노션 관리 페이지 · 내일 D-day</span></li>
+          <li><span class="b">•</span><span>인스TV 수강료 확인 <strong>1차 36만 / 2차 112만</strong> · 교재 별도 · 내일배움카드 불가</span></li>
         </ul>
-        <div class="foot"><span>외부 업무 총괄 · 채용 결재 대기</span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>10:49 낮 점검 · 20:32 요약·웹툰 전달</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="seller" role="button" tabindex="0" aria-label="셀러 — 오늘 타임라인 보기">
@@ -911,10 +939,10 @@
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>06:06 주나Market 160건</strong>(판매 75·품절 85) 점검 — 주문·클레임 0건</span></li>
-          <li><span class="b">•</span><span><strong>06:46 일일시황 블로그 발행</strong> — 카드뉴스 2장 · 출처 20건</span></li>
-          <li><span class="b">•</span><span>12/6 방문 <strong>28건</strong> · 결제 0건 · 비즈월렛 12,702원</span></li>
-          <li><span class="b">•</span><span>3단 가격표(19,800원)·검색등록 ON 승인 대기</span></li>
+          <li><span class="b">•</span><span><strong>05:20 Explore 오퍼 4건 최신화</strong> — 160건·품절 85 · 설날+세일 오퍼 신규</span></li>
+          <li><span class="b">•</span><span><strong>주나Market 160건</strong>(판매중 75 · 품절 85) — 주문·문의·클레임 0건</span></li>
+          <li><span class="b">•</span><span><strong>06:46 일일시황 첫 글 발행</strong>(224508049120) → 06:53 출처 4건 수정·비로그인 200</span></li>
+          <li><span class="b">•</span><span>20:03 요약 카드·4컷 웹툰(금색 <strong>₩</strong>) 전달 · 비즈월렛 12,702원</span></li>
         </ul>
         <div class="foot"><span>내일 06시 일일시황 자동 발행</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
@@ -928,12 +956,12 @@
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>06:31 슬랙 시황 보고</strong> — 10+10 대칭 원고 완성</span></li>
-          <li><span class="b">•</span><span>럭셔리 카드뉴스 <strong>2장</strong> 전달(1080×1350) · 06:46 발행 반영</span></li>
-          <li><span class="b">•</span><span>FOMC 25bp 인상 <strong>95~96.6%</strong> · 12/10 04:00 결과</span></li>
-          <li><span class="b">•</span><span>신상품 3종 대기 — 아머 v6 샘플 52,660원 · 하무니기리 · 레트로</span></li>
+          <li><span class="b">•</span><span><strong>00:02 호칭 통일 규칙</strong> — TOPIC·아침·저녁 루틴 반영 회신</span></li>
+          <li><span class="b">•</span><span><strong>럭셔리 카드뉴스 2장</strong>(1080×1350) + 10+10 원고 · 출처 20건</span></li>
+          <li><span class="b">•</span><span>10:50 · 16:50 정기 채널 점검 — 신규 리서치 요청 0건</span></li>
+          <li><span class="b">•</span><span>20:30 요약 카드·4컷 웹툰(돋보기 🔍) 전달</span></li>
         </ul>
-        <div class="foot"><span>06:30 / 21:00 시황 · 카드뉴스</span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>내일 06:30 시황 · 카드뉴스</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
     </div>
@@ -943,8 +971,8 @@
   <section aria-labelledby="decisions">
     <div class="head">
       <h2 id="decisions">오늘의 결정 대기</h2>
-      <span class="count">Top 5</span>
-      <span class="hint">눌러서 체크하면 진행률이 올라갑니다</span>
+      <span class="count">Top 5 / 13</span>
+      <span class="hint">눌러서 체크하면 진행률이 올라갑니다 · 오늘 생긴 6건 + 이어지는 7건</span>
     </div>
     <div class="cols">
 
@@ -954,7 +982,7 @@
           <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="dec-body">
             <span class="dec-title">보안 알림 5건 본인 확인 <span class="tag warn">확인</span></span>
-            <span class="dec-sub">12/7 새 기기 로그인 — msseo0077 iPhone·Windows·Galaxy S26 · lifeon7776 Notion · c.jarvic 권한</span>
+            <span class="dec-sub">12/7 새 기기·새 앱 로그인 5건 · 발생 후 계속 대기 — 본인 확인 전</span>
           </span>
         </label>
 
@@ -971,8 +999,8 @@
           <input type="checkbox" data-key="d3">
           <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="dec-body">
-            <span class="dec-title">구글맵 10개 통합안 <span class="tag">승인</span></span>
-            <span class="dec-sub">저장 191곳 → 중복 38건 제거 후 150곳 · 오분류 19건 재분류 완료</span>
+            <span class="dec-title">인스TV 수강 신청 여부 <span class="tag">신규</span></span>
+            <span class="dec-sub">자비 결제 — 1차 360,000원 / 2차 1,120,000원(교재 별도) · 약 170만 원대 비교표 확인</span>
           </span>
         </label>
 
@@ -989,8 +1017,8 @@
           <input type="checkbox" data-key="d5">
           <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="dec-body">
-            <span class="dec-title">주나Market 가격·노출 9건 · 리조트 5곳 <span class="tag">결재</span></span>
-            <span class="dec-sub">3단 가격표 19,800원 · 검색등록 ON · 설날+세일 12/14 14:00 · 2027-01 가족 리조트</span>
+            <span class="dec-title">주나Market 기획전 2건 마감 <span class="tag">결재</span></span>
+            <span class="dec-sub">27년 1월 슈퍼적립 12/13 23:59 · 설날+세일 12/14 14:00 · 가격·노출 9건·구글맵 승인</span>
           </span>
         </label>
 
@@ -1002,14 +1030,16 @@
 
       <div class="card">
         <ul class="sched">
-          <li><span class="when on">12/08 화</span><span class="what"><b>오늘 일정 0건</b> · 비 08~13시 집중 · 20:00 개편 저녁 루틴 첫 가동 → 21:00 보고</span></li>
-          <li><span class="when">12/09 수</span><span class="what">브로드컴 실적 · 엔비디아 10-Q 제출 기한</span></li>
+          <li><span class="when on">12/08 화</span><span class="what"><b>21:00 첫 일일 마무리 레포트 완료</b> · 5쪽 + 이미지 10장 드라이브 업로드 · 22:30 FOMC 1일차</span></li>
+          <li><span class="when">12/09 수</span><span class="what"><b>골든 시험 관리 D-day 첫 반영</b> · 브로드컴 실적 · 엔비디아 10-Q 기한</span></li>
           <li><span class="when on">12/10 목</span><span class="what"><b>04:00 FOMC 결과</b> · 15:30 동시만기 · 22:30 미 CPI</span></li>
+          <li><span class="when">12/11 금</span><span class="what">지수 리밸런싱 · 변동성 큰 주 마무리</span></li>
           <li><span class="when">12/13 일</span><span class="what">주간_Start · 「27년 1월 슈퍼적립」 참여 마감 23:59</span></li>
           <li><span class="when">12/14 월</span><span class="what">「27년 설날+세일」 신청 마감 14:00</span></li>
           <li><span class="when">12/15 화</span><span class="what"><b>난지 글램핑</b> 오픈(오후 2시) — 준비물·이동은 12/14에</span></li>
           <li><span class="when">12/16 수</span><span class="what"><b>고** 님 기념일</b> · 이관 후속 확인</span></li>
-          <li><span class="when">12/20 일</span><span class="what">가족 생일 · 12/31 연금저축·IRP 세액공제 점검</span></li>
+          <li><span class="when">12/20 일</span><span class="what">가족 생일 · 2027-01 가족 리조트 5곳 승인 대기</span></li>
+          <li><span class="when">12/31 목</span><span class="what">연금저축·IRP 세액공제 점검</span></li>
         </ul>
       </div>
 
@@ -1019,8 +1049,8 @@
   <!-- 증시 -->
   <section aria-labelledby="market">
     <div class="head">
-      <h2 id="market">증시 · 환율 핵심 · 12/7 마감</h2>
-      <span class="hint">한국·미국·아시아 종가 · 환율 15:30 기준</span>
+      <h2 id="market">증시 · 환율 핵심 · 12/7(월) 종가</h2>
+      <span class="hint">한국·미국·아시아 종가 · 환율 15:30 기준 · 12/8 종가는 12/9 06:30 시황에서 반영</span>
     </div>
     <div class="market">
       <div class="mq">
@@ -1051,14 +1081,14 @@
         <span>WTI <b>$81.24</b> · 금 <b>$3,801</b></span>
         <span>FOMC 25bp 인상 <b>95~96.6%</b></span>
         <span>항셍테크 <b>3,502.17</b> (<span class="up">▲0.95%</span>)</span>
-        <span class="note">이번 주: 12/8 22:30 FOMC 1일차 → 12/10 04:00 결과·동시만기·CPI → 12/9 10-Q</span>
+        <span class="note">오늘 22:30 FOMC 1일차 → 12/10 04:00 결과·동시만기·CPI → 12/11 지수 리밸런싱</span>
       </div>
     </div>
   </section>
 
   <footer>
     <span><b>외부 웹 읽기 전용 관제판</b> — 실행·상세 제어는 추후 MINI HOME v2 연동</span>
-    <span>기준 2026-12-08 07:00 KST · 갱신 07:00 / 20:00</span>
+    <span>기준 2026-12-08 21:00 KST · 갱신 07:00 / 21:00</span>
     <span>고객 실명·연락처·계좌 정보는 이 페이지에 담지 않습니다</span>
     <span>날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">Apple Weather</a> · 미세먼지 <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a></span>
   </footer>
@@ -1068,7 +1098,7 @@
 <script>
 (function(){
   "use strict";
-  var DEC_KEY = "wiz-dash-decisions-v2";
+  var DEC_KEY = "wiz-dash-decisions-v3";
   var THEME_KEY = "wiz-dash-theme-v1";
 
   /* ── 테마 ── */
@@ -1163,7 +1193,7 @@
       el.textContent = "이 관제판은 " + BASE.replace(/-/g, ".") + " 기준 스냅샷입니다 · " + days + "일 지났습니다. 최신 현황은 다음 브리핑(07:00 / 20:00) 반영 후 확인해 주세요.";
       el.classList.add("on");
     } else if (days === 0) {
-      el.textContent = "오늘 07:00 아침 브리핑 반영 완료 · 다음 갱신 12/08 20:00 마무리 레포트";
+      el.textContent = "오늘 21:00 일일 마감 반영 완료 · 완료 29건 · 결정 대기 13건 · 다음 갱신 12/09 07:00 아침 브리핑";
       el.style.background = "var(--green-soft)";
       el.style.color = "var(--green)";
       el.style.borderColor = "color-mix(in srgb, var(--green) 30%, transparent)";
@@ -1203,7 +1233,7 @@
     <div class="msub" id="mSub"></div>
     <ol class="mtl"></ol>
     <div class="mf">
-      <span>오늘 2026-12-08 · 실명·연락처 등 민감정보 제외</span>
+      <span>2026-12-08 21:00 마감 기준 · 실명·연락처 등 민감정보 제외</span>
       <span class="right"><span class="esc"><span class="kbd">ESC</span> 또는 </span>배경 클릭으로 닫기</span>
     </div>
   </div>
@@ -1213,63 +1243,68 @@
 (function(){
   "use strict";
 
-  /* ── 비서 데이터 (오늘 2026-12-08 07:00 기준 수행 내역) ── */
+  /* ── 비서 데이터 (2026-12-08 21:00 일일 마감 기준 — 완료 29건) ── */
   var AGENTS = {
     wiz:{
-      em:"🧠", name:"위즈", role:"총괄 · 가계", color:"#3182f6", status:"ok", statusText:"정상",
-      bubbles:["07:00 브리핑 7쪽","GitHub 2저장소 정상","넷플릭스 결제 확인","보안 알림 5건"],
+      em:"🧠", name:"위즈", role:"총괄 · 가계", color:"#3182f6", status:"ok", statusText:"마감 완료",
+      bubbles:["21:00 일마감 완료","완료 29건 마감","호칭 통일 전파","결정 대기 13건"],
       items:[
-        {t:"06:45", x:"상도동 날씨 7℃ 이슬비 · 미세먼지 좋음(PM10 4.0 / PM2.5 1.0) 확인", s:"done"},
-        {t:"06:48", x:"아침 스캔 · GitHub 2저장소 점검 — youngjun-math-weekly 06:43 정상 · 24시간 실패 0건", s:"done"},
-        {t:"07:00", x:"통합 아침 브리핑 PDF 7쪽 제작·전달 → 슬랙 #아침-보고 · 노션 · 드라이브 「2026-12-08」", s:"done"},
-        {t:"—", x:"관제판 Pages 배포 20회 전부 성공 · 어제 23:12 최종 커밋 확인", s:"done"},
-        {t:"—", x:"넷플릭스 17,000원(12/7 결제일) 승인 내역 확인 — 오전 보고 예정", s:"check"},
-        {t:"—", x:"20:00 작업 시작 · 21:00 일일 마무리 레포트 — 오늘부터 개편 루틴", s:"plan"}
+        {t:"00:02", x:"비서 간 대화·보고 호칭을 「대표님」으로 통일 — 5인 전원 전파, 홈비·서치 루틴 문서 당일 반영", s:"done"},
+        {t:"06:33", x:"12/8 일일시황 발행 승인 — 개편 금융 이슈 토픽 적용 확정 → 06:46 발행", s:"done"},
+        {t:"07:00", x:"통합 아침 브리핑 PDF 7쪽 발행·드라이브 2026-12-08 업로드 (날씨·일정 0건·결정 5건·5인 현황)", s:"done"},
+        {t:"07:00", x:"외부 웹 관제판 최신화 — 공개 웹에 노출된 고객 실명 고** 마스킹 완료", s:"done"},
+        {t:"07:18", x:"출근길 통화 — 2027 신체손해사정사 시험·학습 관리를 골든 전담으로 위임", s:"done"},
+        {t:"08:31", x:"인스TV는 국민내일배움카드 불가(자비 결제)로 정정 — 1차 36만·2차 112만, 약 170만 원대 비교표 전달", s:"done"},
+        {t:"17:27", x:"11:27·17:27 정기 하트비트 2회 정상 — Termius 체험 만료 안내 외 특이사항 0건", s:"done"},
+        {t:"21:00", x:"첫 일일 마무리 레포트 전달 — 업무요약·웹툰 10장 취합, 드라이브 「일마감」 업로드", s:"done"},
+        {t:"—", x:"MINI HOME v2 홈서버 배포 2단계 — 1단계 외부 웹 대시보드 정상 운용 중, 별도 지시 대기", s:"wait"}
       ]
     },
     homebi:{
-      em:"🏠", name:"홈비", role:"제2총괄 · 자택/PC · SNS 이미지", color:"#12b3a2", status:"ok", statusText:"정상",
-      bubbles:["06:30 노션 취합","날씨 7℃ 이슬비","구글맵 승인 대기","20시 작업·21시 보고"],
+      em:"🏠", name:"홈비", role:"제2총괄 · 자택/PC · SNS 이미지", color:"#12b3a2", status:"ok", statusText:"마감 완료",
+      bubbles:["PDF 5쪽 완성","호칭 반영 완료","20시 루틴 정상","하트비트 2회"],
       items:[
-        {t:"06:01", x:"상도동 날씨·강수 99% 보고 — 08~13시 비 집중, 외출은 오전으로", s:"done"},
-        {t:"06:30", x:"노션 「일일 아침 보고」 06:30 취합 블록 반영 (06:31 수정)", s:"done"},
-        {t:"06:48", x:"Gmail 24시간 점검 — 사람 메일 0건 · 보안 경고 사본 2건 확인", s:"done"},
-        {t:"—", x:"20:00 작업 시작 → 20:30~40 취합·검수 → 21:00 일괄 보고 루틴 적용", s:"plan"},
-        {t:"—", x:"구글맵 10개 통합안(150곳·오분류 19건) 승인 대기", s:"wait"},
-        {t:"—", x:"2027-01 가족 리조트 5곳 · 오타루·삿포로 7박 8일 조합 정리 중", s:"wait"}
+        {t:"00:05", x:"호칭 통일 지침을 아침 보고·마무리 루틴 스케줄 2건에 바로 반영", s:"done"},
+        {t:"05:26", x:"골든 아침 보고 초안·잡코리아 변동 후보 2명 이력서 PDF(6쪽·76KB) 1차 검증 통과 → 위즈 전달", s:"done"},
+        {t:"06:01", x:"자택·생활 아침 보고 — 상도동 7~8℃ 이슬비(강수 99%)·일정 0건·메일 신규 1건 정리", s:"done"},
+        {t:"07:11", x:"일일시황 1차 검수·발행 중계 → 노션 3곳·슬랙 #아침-보고 반영과 재조회 검증", s:"done"},
+        {t:"17:42", x:"11:42·17:42 정기 하트비트 2회 — Gmail·캘린더·슬랙 긴급 변동 0건", s:"done"},
+        {t:"20:33", x:"개편 20시 루틴 첫 가동 — 3인 보고·이미지 6장 취합, 마무리 레포트 PDF 5쪽 제작", s:"done"},
+        {t:"—", x:"2027-04 오타루·삿포로 객실 조합(가족 4인·항공세 포함 약 245.8만~265.4만원) 비교 — 예약은 승인 후", s:"wait"}
       ]
     },
     golden:{
-      em:'<svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg>', name:"골든", role:"외부 총괄 · 보험 · 채용 · SNS", color:"#d9a300", status:"ok", statusText:"정상",
-      bubbles:["05:27 일일보고","변동 2명 PDF 6쪽","공고 결재 3일째","고** D-8"],
+      em:'<svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg>', name:"골든", role:"외부 총괄 · 보험 · 채용 · SNS", color:"#d9a300", status:"ok", statusText:"마감 완료",
+      bubbles:["변동 2명 6쪽","인재풀 19명 전수","시험 관리 위임","36만 / 112만"],
       items:[
-        {t:"05:27", x:"일일보고 — 고객·계약 집계 · 12/16 고** 님 D-8 · 노션 「골든」 6일째 미연결", s:"done"},
-        {t:"06:48", x:"잡코리아 인재풀 19명 점검 — 변동 2명(필** 12/7 18:20 이력서 수정 · 박** 21:20 입사지원 재개)", s:"done"},
-        {t:"—", x:"변동 2명 상세 이력서 PDF 6쪽 제작 → 드라이브 업로드", s:"done"},
-        {t:"—", x:"유료 공고 88,000원/2일 결재 대기 (3일째) · 우선 2명 포지션 제안 문안 준비", s:"wait"},
-        {t:"—", x:"통합 시트 실고객 데이터 입력 — 템플릿 완료, 입력 전", s:"wait"}
+        {t:"05:28", x:"잡코리아 무료 인재풀 19명 전수 확인 — 신규 0명, 유료 결제·외부 연락 0건 유지", s:"done"},
+        {t:"05:28", x:"당일 변동 2명(필** 1978·박** 1981) 이력서 PDF 6쪽 제작 → 홈비 1차 검증·슬랙·노션 기록", s:"done"},
+        {t:"07:24", x:"2027 신체손해사정사 시험·학습 관리 세팅 — 캘린더 5건, 노션 관리 페이지 신설, 내일 D-day 예약", s:"done"},
+        {t:"07:38", x:"인스TV 공식 사이트 확인 — 1차 360,000원·2차 1,120,000원, 교재 별도·통합 패키지 미개설", s:"done"},
+        {t:"10:49", x:"낮 정기 점검 — 외부 변동 0건", s:"done"},
+        {t:"20:32", x:"업무요약 카드·4컷 웹툰(금색 방패) 제작·전달", s:"done"},
+        {t:"—", x:"보류 유지 3건 — 유튜브 2트랙 · SNS 4종(계정 생성 후) · 텔레그램 팀 비서 봇(무료 API vs 맥미니 Ollama)", s:"wait"}
       ]
     },
     seller:{
-      em:'<span class="em-coin" aria-hidden="true">₩</span>', coin:true, name:"셀러", role:"주나Market · 블로그", color:"#f4517b", status:"ok", statusText:"정상",
-      bubbles:["06:46 블로그 발행","160건 점검","카드뉴스 2장 반영","가격표 승인 대기"],
+      em:'<span class="em-coin" aria-hidden="true">₩</span>', coin:true, name:"셀러", role:"주나Market · 블로그", color:"#f4517b", status:"ok", statusText:"마감 완료",
+      bubbles:["160건 점검","첫 글 발행","출처 4건 수정","오퍼 4건 최신화"],
       items:[
-        {t:"06:06", x:"주나Market 160건(판매중 75·품절 85) 점검 — 주문·클레임·문의 0건 · 페널티 0점", s:"done"},
-        {t:"06:30", x:"서치 럭셔리 카드뉴스 2장 수령(1080×1350)", s:"done"},
-        {t:"06:46", x:"일일시황 블로그 발행 완료(224508049120) — 카드뉴스 2장 + 출처 20건 · 공개 글 7건", s:"done"},
-        {t:"—", x:"12/6 방문 28건(전일 31건) · 결제 0건 · 비즈월렛 12,702원", s:"done"},
-        {t:"—", x:"3단 가격표(19,800원)·검색등록 ON·카테고리 이관 승인 시 즉시 적용", s:"wait"},
-        {t:"—", x:"1월 슈퍼적립 12/13 23:59 · 설날+세일 12/14 14:00 마감", s:"wait"}
+        {t:"05:20", x:"Explore 오퍼 4건 최신화 — 상품 160건·품절 85건과 새 카테고리명 반영, 설날+세일 오퍼 신규 등록", s:"done"},
+        {t:"06:06", x:"주나Market 160건(판매중 75·품절 85) 점검 — 주문·문의·클레임·페널티 각 0건 · 비즈월렛 12,702원", s:"done"},
+        {t:"06:46", x:"일일시황 첫 글 발행(224508049120) — 럭셔리 카드뉴스 2장·10+10 원고", s:"done"},
+        {t:"06:53", x:"Part 2 출처 URL 줄갈라짐 4건 발견·수정 재발행 — 모바일·PC 비로그인 200, 항목별 출처 20건 재검증", s:"done"},
+        {t:"20:03", x:"업무요약 카드·4컷 웹툰(통일 UI·금색 원화 아이콘) 제작·전달", s:"done"}
       ]
     },
     search:{
-      em:"🔍", name:"서치", role:"증시 · 카드뉴스 · 기획", color:"#8b5cf6", status:"ok", statusText:"정상",
-      bubbles:["06:31 시황 보고","FOMC 1일차","카드뉴스 2장","SOX -3.96%"],
+      em:"🔍", name:"서치", role:"증시 · 카드뉴스 · 기획", color:"#8b5cf6", status:"ok", statusText:"마감 완료",
+      bubbles:["카드뉴스 2장","출처 20건","채널 점검 2회","21:00 마감"],
       items:[
-        {t:"06:30", x:"럭셔리 카드뉴스 2장 제작(1080×1350) → 셀러 전달", s:"done"},
-        {t:"06:31", x:"슬랙 시황 보고 — 10+10 대칭 원고 · 12/7 마감 데이터 정리", s:"done"},
-        {t:"—", x:"FOMC 25bp 인상 확률 95~96.6% 검증 · 12/10 04:00 결과", s:"done"},
-        {t:"—", x:"신상품 3종(아머 v6 샘플 52,660원·하무니기리·레트로 6종) 대표님 결정 대기", s:"wait"}
+        {t:"00:05", x:"호칭 통일 규칙을 주제 문서와 아침·저녁 루틴에 반영하고 위즈에 회신", s:"done"},
+        {t:"06:46", x:"럭셔리 카드뉴스 PNG 2장(1080×1350) + 10+10 대칭 원고(항목별 출처 20건) 제작·전달", s:"done"},
+        {t:"16:50", x:"10:50·16:50 오전·오후 정기 채널 점검 — 신규 리서치 요청 0건, Termius 자동결제 없음 확인", s:"done"},
+        {t:"20:30", x:"업무요약 카드·4컷 웹툰(보라 넥타이·돋보기) 제작·전달", s:"done"}
       ]
     }
   };
@@ -1416,7 +1451,7 @@
     modal.querySelector(".msub").innerHTML =
       '<span>오늘 <b>' + done + '건 완료</b></span><span class="sep"></span>'
       + '<span>진행·대기 <b>' + rest + '건</b></span><span class="sep"></span>'
-      + '<span>2026-12-08 07:00 기준</span>';
+      + '<span>2026-12-08 21:00 기준</span>';
 
     modal.querySelector(".mtl").innerHTML = a.items.map(function(it, i){
       var st = ST[it.s] || ST.done;
