@@ -143,6 +143,7 @@
   .brand h1{margin:0;font-size:16px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap}
   .brand p{margin:1px 0 0;font-size:12px;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .top-right{display:flex;align-items:center;gap:8px;flex:none}
+  .mobileonly{display:none}
   .chip{
     display:inline-flex;align-items:center;gap:6px;
     height:32px;padding:0 12px;border-radius:999px;
@@ -761,7 +762,11 @@
   }
   @media (max-width:640px){
     .wrap{padding:0 14px 44px}
-    .topbar-in{padding:11px 14px;gap:10px}
+    .topbar-in{padding:11px 14px;gap:8px 10px;flex-wrap:wrap;row-gap:8px}
+    .top-right{flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:100%}
+    .fullonly{display:none}
+    .mobileonly{display:inline}
+    .chip.hide-sm{display:none}
     .brand{flex:1 1 0;min-width:0;overflow:hidden}
     .brand h1{font-size:14.5px;overflow:hidden;text-overflow:ellipsis}
     .brand p{display:none}
@@ -840,8 +845,8 @@
       </div>
     </div>
     <div class="top-right">
-      <span class="chip"><span class="k">기준</span>2026.12.12 (토) 21:00 일일 마감</span>
-      <span class="chip"><span class="k">확정</span>20:14 SNS 연계 · 20:55 제목 형식</span>
+      <span class="chip"><span class="k">기준</span><span class="fullonly">2026.12.12 (토) 21:00 일일 마감</span><span class="mobileonly">12.12(토) 21:00 마감</span></span>
+      <span class="chip hide-sm"><span class="k">확정</span>20:14 SNS 연계 · 20:55 제목 형식</span>
       <span class="chip"><span class="k">SNS</span>3축 3종 + 유튜브 = 10개</span>
       <span class="chip" id="clock" title="한국 표준시">—</span>
       <button class="icon-btn" id="theme" type="button" aria-label="테마 전환" title="라이트 / 다크">◐</button>
