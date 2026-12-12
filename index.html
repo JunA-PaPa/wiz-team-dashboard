@@ -207,6 +207,33 @@
     .tally{grid-template-columns:repeat(2,minmax(0,1fr))}
     .tq .t span{white-space:normal}
   }
+  /* ── 역할 개편 (2026-12-12) ────────────── */
+  .reorg{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px 14px;box-shadow:var(--shadow)}
+  .reorg .rh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .reorg .rh h2{font-size:15px;font-weight:800;letter-spacing:-.01em}
+  .reorg .stamp{font-size:11px;font-weight:800;color:#fff;background:var(--accent);border-radius:999px;padding:3px 9px;white-space:nowrap}
+  .reorg .rh .hint2{margin-left:auto;font-size:11.5px;color:var(--text-3);font-weight:600}
+  .rgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+  .rc{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:11px 12px;border-top:3px solid var(--accent);min-width:0}
+  .rc .n{font-size:13.5px;font-weight:800;letter-spacing:-.01em}
+  .rc .n span{font-size:10.5px;font-weight:600;color:var(--text-3);margin-left:4px}
+  .rc .r{margin-top:3px;font-size:11.5px;font-weight:800;letter-spacing:-.01em;color:var(--accent)}
+  .rc ul{list-style:none;margin:7px 0 0;padding:0}
+  .rc li{position:relative;padding-left:9px;margin-top:4px;font-size:11.5px;line-height:1.45;color:var(--text-2);letter-spacing:-.01em}
+  .rc li::before{content:"";position:absolute;left:0;top:6px;width:4px;height:4px;border-radius:50%;background:var(--text-3)}
+  .rc li b{color:var(--text);font-weight:700}
+  .rc.g2{border-top-color:var(--green)} .rc.g2 .r{color:var(--green)}
+  .rc.g3{border-top-color:var(--amber)} .rc.g3 .r{color:var(--amber)}
+  .rc.g4{border-top-color:var(--red)} .rc.g4 .r{color:var(--red)}
+  .rc.g5{border-top-color:#8b5cf6} .rc.g5 .r{color:#8b5cf6}
+  .rmoves{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .rmove{font-size:11.5px;font-weight:700;color:var(--text-2);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:5px 10px;letter-spacing:-.01em}
+  .rmove i{font-style:normal;color:var(--accent);font-weight:800}
+  .rmove.del{background:var(--red-soft);border-color:transparent;color:var(--red)}
+  .rnote{margin:11px 0 0;font-size:11.5px;line-height:1.55;color:var(--text-3);font-weight:500}
+  @media (max-width:980px){ .rgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (max-width:720px){ .rgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+
   /* ── 진행·대기 안내 스트립 ────────────── */
   .notice{
     display:flex;gap:12px;align-items:flex-start;
@@ -807,6 +834,7 @@
     </div>
     <div class="top-right">
       <span class="chip"><span class="k">기준</span>2026.12.12 (토) 07:00</span>
+      <span class="chip"><span class="k">개편</span>12/12 14:24 역할 적용</span>
       <span class="chip" id="clock" title="한국 표준시">—</span>
       <button class="icon-btn" id="theme" type="button" aria-label="테마 전환" title="라이트 / 다크">◐</button>
     </div>
@@ -860,6 +888,70 @@
     <div class="tq"><span class="n pend">5</span><span class="t"><b>결정 대기</b><span>캡차 · 기획전 · 보안 · 공고 · 항공권</span></span></div>
   </div>
 
+  <!-- 🔄 5인 역할 개편 (2026-12-12 14:24 확정) -->
+  <section class="reorg" aria-labelledby="reorgtitle">
+    <div class="rh">
+      <h2 id="reorgtitle">🔄 5인 역할 개편</h2>
+      <span class="stamp">12/12 14:24 확정</span>
+      <span class="hint2">골든 업무폰이 네이버 연동 번호 → 주나Market·블로그를 골든으로</span>
+    </div>
+    <div class="rgrid">
+      <div class="rc g1">
+        <div class="n">위즈<span>@msseo0077 · 제1 총괄</span></div>
+        <div class="r">대표님 직통 · 총괄</div>
+        <ul>
+          <li>지시 분배 · 최종 검증</li>
+          <li><b>07:00 브리핑 · 21:00 일마감</b></li>
+          <li>가계 재무·투자 (<b>알파 유지</b>)</li>
+        </ul>
+      </div>
+      <div class="rc g2">
+        <div class="n">홈비<span>@homewith · 제2 총괄</span></div>
+        <div class="r">자택 · PC/서버</div>
+        <ul>
+          <li>자택·서버 · <b>1차 검증</b></li>
+          <li>노션·슬랙 · <b>SNS 이미지</b></li>
+          <li>20:00 마무리 레포트 취합</li>
+        </ul>
+      </div>
+      <div class="rc g3">
+        <div class="n">골든<span>@lifeon7776 · 업무폰</span></div>
+        <div class="r">네이버 · 외부 총괄</div>
+        <ul>
+          <li><b>주나Market 운영 + 네이버 블로그</b></li>
+          <li>보험 고객 · 손해사정사 · 외부</li>
+          <li>블로그 자동발행은 로컬 후</li>
+        </ul>
+      </div>
+      <div class="rc g4">
+        <div class="n">셀러<span>@alpa1 · A17 1호기</span></div>
+        <div class="r">채용 · 마켓이미지 · SNS</div>
+        <ul>
+          <li><b>채용(리쿠·잡코리아)</b></li>
+          <li>주나Market 마켓 이미지</li>
+          <li><b>SNS 4종</b> (계정 생성 후)</li>
+        </ul>
+      </div>
+      <div class="rc g5">
+        <div class="n">서치<span>@seochi1 · A17 2호기</span></div>
+        <div class="r">조사 · 기획 · 보장분석</div>
+        <ul>
+          <li>시장·트렌드 · 신상품 기획</li>
+          <li>카드뉴스 · 원고 20선</li>
+          <li><b>보험 보장분석</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rmoves">
+      <span class="rmove">채용 <i>골든 → 셀러</i></span>
+      <span class="rmove">보장분석 <i>골든 → 서치</i></span>
+      <span class="rmove">SNS 4종 <i>골든 → 셀러</i></span>
+      <span class="rmove">주나Market·블로그 <i>셀러 → 골든</i></span>
+      <span class="rmove del">위즈→알파 분리 계획 삭제 · 현 상태 유지</span>
+    </div>
+    <p class="rnote">네이버 블로그 자동 발행은 영수증 보안 캡차 반복 차단으로 집 맥미니 로컬 환경을 마무리할 때까지 보류, SNS 4종은 대표님 계정 아이디를 만든 뒤 셀러가 착수합니다.</p>
+  </section>
+
   <!-- 🏢 AI 에이전트 사무실 (Live) -->
   <section class="office-sec" aria-labelledby="officetitle">
     <div class="head">
@@ -896,7 +988,7 @@
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em">🧠</span><b>위즈</b></div>
-            <div class="role">총괄 · 가계</div>
+            <div class="role">제1 총괄 · 가계(알파 유지)</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
@@ -913,7 +1005,7 @@
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em">🏠</span><b>홈비</b></div>
-            <div class="role">제2총괄 · 자택/PC · SNS 이미지</div>
+            <div class="role">제2총괄 · 자택/PC · SNS 이미지 · 1차 검증</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
@@ -930,41 +1022,41 @@
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em"><svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg></span><b>골든</b></div>
-            <div class="role">외부 총괄 · 보험 · 채용 · SNS</div>
+            <div class="role">네이버·외부 총괄 · 보험 · 주나Market/블로그</div>
           </div>
-          <span class="pill warn"><span class="d"></span>확인 2</span>
+          <span class="pill warn"><span class="d"></span>캡차 대기</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>아침 보고 · 잡코리아 인재풀 18명</strong> — 신규·수정·지원자 0명, 연락처 전원 비공개</span></li>
+          <li><span class="b">•</span><span><strong>12/12 개편 — 주나Market 운영·네이버 블로그 관리 인수</strong> · 캡차로 스토어 대시보드 미확인(마지막 160건)</span></li>
           <li><span class="b">•</span><span><strong>12/16 고** 님 반복 기념일 D-4</strong> — 연말 안부·보장 점검 연계, 문안 준비(발송은 승인 후)</span></li>
           <li><span class="b">•</span><span><strong>12/11 실손 통합계산기 1~5세대 완전판</strong> — 525개 테스트 전원 통과 · 필수동의서 5쪽 300dpi PNG</span></li>
           <li><span class="b">•</span><span><strong>신체손해사정사 공고 확인 D-27</strong>(2027-01-08) — 1차 접수 예상 2/23 · 1차 시험 4/11</span></li>
         </ul>
-        <div class="foot"><span>잡코리아 88,000원 결재 7일째 · 보안 알림 11건 대기</span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>기획전 D-1·D-2 · 블로그 발행 대기 2편 · 보안 알림 11건</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="seller" role="button" tabindex="0" aria-label="셀러 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em"><span class="em-coin" aria-hidden="true">₩</span></span><b>셀러</b></div>
-            <div class="role">주나Market · 블로그</div>
+            <div class="role">채용 · 마켓이미지 · SNS 4종</div>
           </div>
-          <span class="pill warn"><span class="d"></span>캡차 인증 대기</span>
+          <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>네이버 로그인 영수증 캡차로 스마트스토어센터 미확인</strong> — 주문·배송·정산·재고 점검 대기</span></li>
-          <li><span class="b">•</span><span><strong>마지막 확인분 160건</strong>(판매 75·품절 85) · 12/9 방문 34건 · 결제 0</span></li>
-          <li><span class="b">•</span><span><strong>블로그 공개 글 12건 정상</strong> · 새 댓글 0건 · 기존 2건 답글 대기</span></li>
-          <li><span class="b">•</span><span><strong>발행 대기 2편</strong> — 어제 저녁 [한국·아시아] · 오늘 오전 [미국·유럽], 캡차 해제 시 즉시 발행</span></li>
+          <li><span class="b">•</span><span><strong>12/12 개편 — 채용(리쿠)·마켓 이미지·SNS 4종 인수</strong> · 주나Market·블로그는 골든으로 이관</span></li>
+          <li><span class="b">•</span><span><strong>잡코리아 인재풀 18명 인수</strong> — 당일 변동 0명 · 지원자 0명 · 연락처 전원 비공개</span></li>
+          <li><span class="b">•</span><span><strong>유료공고 88,000원/2일 결재 7일째</strong> — 12/10 개정 기준 문구 준비 완료</span></li>
+          <li><span class="b">•</span><span><strong>SNS 4종(인스타·스레드·X·메타)</strong> — 대표님 계정 생성 후 업로드·댓글/DM 착수</span></li>
         </ul>
-        <div class="foot"><span>기획전 슈퍼적립 D-1 · 설날+세일 D-2</span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>마켓 이미지 우선순위 · SNS 계정 생성 대기</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="search" role="button" tabindex="0" aria-label="서치 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em">🔍</span><b>서치</b></div>
-            <div class="role">증시 · 카드뉴스 · 기획</div>
+            <div class="role">조사·기획 · 보장분석</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
@@ -1269,7 +1361,7 @@
   /* ── 비서 데이터 (2026-12-12 07:00 아침 브리핑 기준) ── */
   var AGENTS = {
     wiz:{
-      em:"🧠", name:"위즈", role:"총괄 · 가계", color:"#3182f6", status:"ok", statusText:"정상",
+      em:"🧠", name:"위즈", role:"제1 총괄 · 가계(알파 유지)", color:"#3182f6", status:"ok", statusText:"정상",
       bubbles:["브리핑 7쪽","사람 메일 0건","항공권 8곳","캡차 발행 대기"],
       items:[
         {t:"12/11 21:00", x:"일일 마무리 레포트 + 5인 이미지 10장을 드라이브 「일마감」에 업로드 · 외부 웹 관제판 21:00 마감 최신화", s:"done"},
@@ -1295,33 +1387,32 @@
       ]
     },
     golden:{
-      em:'<svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg>', name:"골든", role:"외부 총괄 · 보험 · 채용 · SNS", color:"#d9a300", status:"warn", statusText:"확인 2 · 결재 대기",
-      bubbles:["인재풀 18명","D-4","525테스트","결재 7일째"],
+      em:'<svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg>', name:"골든", role:"네이버·외부 총괄 · 보험 · 주나Market·블로그", color:"#d9a300", status:"warn", statusText:"캡차 대기 · 결재 1", badge:"캡차·결재", badgeSm:"캡차",
+      bubbles:["주나Market 인수","캡차 대기","D-4","525테스트"],
       items:[
-        {t:"아침", x:"아침 보고 · 잡코리아 무료 인재풀 18명 전수 — 신규·이력서 수정·비공개 제외 0명, 입사지원 0명, 연락처 전원 비공개", s:"done"},
+        {t:"14:24", x:"12/12 역할 개편 — 주나Market 운영·네이버 블로그 관리 인수(업무폰이 네이버 연동 번호) · 채용은 셀러, 보장분석은 서치로 이관", s:"done"},
+        {t:"아침", x:"스토어·블로그 점검 — 네이버 로그인 영수증 캡차로 스마트스토어센터 대시보드(주문·배송·정산·재고) 미확인 · 마지막 확인분 160건(판매 75·품절 85)", s:"wait"},
+        {t:"낮", x:"기획전 D-1·D-2(슈퍼적립 12/13 23:59 · 설날+세일 12/14 14:00) · 블로그 발행 대기 2편 — 캡차 해제 시 20~30분 내 점검·신청·발행", s:"wait"},
         {t:"12/16", x:"고** 님 반복 기념일 D-4 — 종일 반복 일정으로만 등록, 연말 안부 문안과 보장 점검 항목표 준비(발송은 승인 후)", s:"done"},
         {t:"12/11", x:"실손 통합계산기 1~5세대 완전판 — 525개 테스트 전원 통과 · 필수동의서 5쪽 300dpi PNG 변환", s:"done"},
         {t:"—", x:"2027 제50회 신체손해사정사 — 공고 확인 2027-01-08(D-27) · 1차 접수 예상 2/23 · 1차 시험 4/11", s:"wait"},
-        {t:"—", x:"잡코리아 유료공고 88,000원/2일 — 결재 7일째 · 12/10 개정 기준 반영", s:"check"},
         {t:"—", x:"보안 알림 11건 본인 확인 — 12/9 계정 변경 6건 + 기존 5건 (12/10 알림은 종결)", s:"check"},
         {t:"—", x:"고객관리 마스터 첫 실데이터 입력 대기 · 인스TV 수강 결재 대기", s:"check"}
       ]
     },
     seller:{
-      em:'<span class="em-coin" aria-hidden="true">₩</span>', coin:true, name:"셀러", role:"주나Market · 블로그", color:"#f4517b", status:"warn", statusText:"캡차 인증 대기", badge:"캡차 대기", badgeSm:"캡차",
-      bubbles:["캡차 인증","공개 12건","발행 대기 2편","D-1 · D-2"],
+      em:'<span class="em-coin" aria-hidden="true">₩</span>', coin:true, name:"셀러", role:"채용 · 마켓이미지 · SNS 4종", color:"#f4517b", status:"ok", statusText:"정상",
+      bubbles:["채용 인수","인재풀 18명","SNS 4종 대기","마켓 이미지"],
       items:[
-        {t:"06:04", x:"주나Market 점검 시도 — 네이버 로그인 영수증 보안 캡차로 스마트스토어센터 대시보드(주문·배송·정산·재고) 미확인", s:"wait"},
-        {t:"마지막 확인", x:"상품 160건(판매 75·품절 85) · 페널티 0점 · 12/9 방문 34건·결제 0 · 비즈월렛 12,702원", s:"done"},
-        {t:"블로그", x:"공개 글 12건 정상(12/11 오전 글 정상 노출) · 새 댓글 0건 · 기존 2건(12/8·12/10) 답글 대기 — 초안 완료", s:"done"},
-        {t:"12/11 밤", x:"저녁 트랙 [한국·아시아] 원고·카드뉴스 2장 완성 — 캡차 해제 시 바로 발행", s:"wait"},
-        {t:"오늘", x:"오전 트랙 [미국·유럽] 2차 승인 완료 — 캡차 해제 시 바로 발행", s:"wait"},
-        {t:"—", x:"캡차 풀리면 순서 — ① 대시보드 점검 ② 기획전 2건 신청 ③ 두 편 발행 → URL 검증", s:"check"},
-        {t:"—", x:"기획전 슈퍼적립 D-1(12/13 23:59) · 설날+세일 D-2(12/14 14:00) · [슈퍼단골] 신청 여부", s:"check"}
+        {t:"14:24", x:"12/12 역할 개편 — 채용(리쿠·잡코리아)·주나Market 마켓 이미지·SNS 4종 인수 · 주나Market 운영·블로그는 골든으로 이관", s:"done"},
+        {t:"아침", x:"잡코리아 무료 인재풀 18명 인수 확인 — 당일 변동 0명 · 입사지원 0명 · 연락처 전원 비공개", s:"done"},
+        {t:"—", x:"유료공고 88,000원/2일 결재 7일째 — 12/10 개정 기준 문구 준비 완료, 결재 후 바로 등록", s:"check"},
+        {t:"—", x:"SNS 4종(인스타·스레드·X·메타) — 대표님 계정 아이디 생성 후 업로드·댓글/DM 착수 · 이미지는 홈비 제작", s:"wait"},
+        {t:"—", x:"마켓 이미지 확보 — 상품 대표·상세 이미지, 기획전 배너, 태그스타 6성 실물 사진 교체", s:"wait"}
       ]
     },
     search:{
-      em:"🔍", name:"서치", role:"증시 · 카드뉴스 · 기획", color:"#8b5cf6", status:"ok", statusText:"정상",
+      em:"🔍", name:"서치", role:"조사·기획 · 보장분석", color:"#8b5cf6", status:"ok", statusText:"정상",
       bubbles:["다우 -0.31%","SOX +4.24%","WTI -5.93%","주간 결산"],
       items:[
         {t:"06:27", x:"오전 트랙 수집 — 12/11(금) 미국·유럽 현지 마감 지수와 환율·원자재·심리 지표", s:"done"},
