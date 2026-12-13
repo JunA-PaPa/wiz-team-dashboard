@@ -40,6 +40,9 @@
     --shadow-hover:0 2px 4px rgba(16,24,40,.05), 0 18px 40px -18px rgba(16,24,40,.22);
     --radius:20px;
     --radius-sm:12px;
+    /* 12/13 변경 이력 — 이전 텍스트 톤다운 + 선명한 취소선 */
+    --old:#96A0AD;
+    --old-line:#F04452;
   }
   html[data-theme="dark"]{
     --bg:#0e1013;
@@ -70,6 +73,8 @@
     --gold-ink:#3d2800;
     --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 28px -16px rgba(0,0,0,.7);
     --shadow-hover:0 2px 6px rgba(0,0,0,.4), 0 22px 44px -20px rgba(0,0,0,.8);
+    --old:#9CA6B3;
+    --old-line:#FF7A88;
   }
   @media (prefers-color-scheme: dark){
     html[data-theme="auto"]{
@@ -100,6 +105,8 @@
       --gold-ink:#3d2800;
       --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 28px -16px rgba(0,0,0,.7);
       --shadow-hover:0 2px 6px rgba(0,0,0,.4), 0 22px 44px -20px rgba(0,0,0,.8);
+      --old:#9CA6B3;
+      --old-line:#FF7A88;
     }
   }
   *{box-sizing:border-box}
@@ -119,6 +126,39 @@
     transition:background-color .25s ease,color .25s ease;
   }
   .wrap{max-width:1360px;margin:0 auto;padding:0 20px 56px}
+
+  /* ---------- 12/13 변경 이력: 취소선 + 새 값 병기 ---------- */
+  del{
+    color:var(--old);
+    text-decoration:line-through;
+    text-decoration-color:var(--old-line);
+    text-decoration-thickness:1.8px;
+    text-underline-offset:2px;
+    font-weight:600;
+  }
+  ins{
+    text-decoration:none;
+    font-weight:800;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:0 4px;
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;
+  }
+  .arw{color:var(--old-line);font-weight:900;margin:0 3px;font-style:normal}
+  .rev{
+    display:inline-block;font-size:10px;font-weight:800;letter-spacing:.02em;
+    color:#fff;background:var(--old-line);border-radius:999px;padding:1px 7px;
+    vertical-align:1px;white-space:nowrap;
+  }
+  .chgsec{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px 6px;box-shadow:var(--shadow)}
+  .chgsec .rh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+  .chgsec .rh h2{font-size:15px;font-weight:800;letter-spacing:-.01em;margin:0}
+  .chgsec .csub{margin:4px 0 2px;font-size:11.5px;color:var(--text-3);font-weight:600;line-height:1.55}
+  .chgrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:10px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6}
+  .chgrow:first-of-type{border-top:0}
+  .chgrow .lb{flex:0 0 auto;min-width:112px;font-size:12px;font-weight:800;color:var(--text-2)}
+  .chgrow .ts{flex:1 1 260px;min-width:0;color:var(--text-2)}
 
   /* ── 상단바 ───────────────────────────── */
   .topbar{
@@ -848,7 +888,7 @@
       <span class="chip"><span class="k">기준</span><span class="fullonly">2026.12.13 (일) 07:00 아침 브리핑</span><span class="mobileonly">12.13(일) 07:00 아침</span></span>
       <span class="chip hide-sm"><span class="k">오늘</span>기획전 23:59 · 블로그 저녁 휴무</span>
       <span class="chip hide-sm"><span class="k">SNS</span>3축 3종 + 유튜브 = 10개</span>
-      <span class="chip hide-sm"><span class="k">주나마켓</span>12/14부터 하루 3회</span>
+      <span class="chip hide-sm"><span class="k">주나마켓</span><del>하루 2회</del><span class="arw">→</span><ins>하루 3회</ins></span>
       <span class="chip" id="clock" title="한국 표준시">—</span>
       <button class="icon-btn" id="theme" type="button" aria-label="테마 전환" title="라이트 / 다크">◐</button>
     </div>
@@ -924,6 +964,19 @@
     <div class="tq"><span class="n done">20</span><span class="t"><b>오전 결산 원고</b><span>미국·유럽 10+10 · 출처 20건 1:1 · 카드뉴스 2장</span></span></div>
     <div class="tq"><span class="n hold">6</span><span class="t"><b>결정 대기</b><span>기획전 · 보안 · 공고 · SNS · 프렌다 · 서버</span></span></div>
   </div>
+
+  <!-- 12/13 변경 4건 — 이전 내용 취소선 + 새 내용 병기 -->
+  <section class="chgsec" aria-labelledby="chgtitle20261213">
+    <div class="rh">
+      <h2 id="chgtitle20261213">✏️ 12/13 변경 4건</h2>
+      <span class="rev">삭제선 표시</span>
+    </div>
+    <p class="csub">취소선 = 바뀌기 전 내용 · 파란 표시 = 지금 적용되는 내용. 이 관제판은 올릴 때마다 바뀐 항목을 이렇게 취소선으로 남깁니다.</p>
+    <div class="chgrow"><span class="lb">주나Market SNS</span><span class="ts"><del>하루 2회(10:30·19:30)</del><span class="arw">→</span><ins>하루 3회(10:30·15:00·19:30, 12/14~)</ins></span></div>
+    <div class="chgrow"><span class="lb">프렌다 콘텐츠</span><span class="ts"><del>130종 제작 진행</del><span class="arw">→</span><ins>정규 ★5 130종 완결 · 엑스트레저 3탄부터 역순(12/14~1/26)</ins></span></div>
+    <div class="chgrow"><span class="lb">주말 저녁 블로그</span><span class="ts"><del>주말 포함 매일 오전·저녁 2편</del><span class="arw">→</span><ins>주말(토·일) 저녁 휴무 · 오전 1편만(12/13~)</ins></span></div>
+    <div class="chgrow"><span class="lb">블로그 복붙 창구</span><span class="ts"><del>홈비·위즈·골든 병행 전달</del><span class="arw">→</span><ins>골든 창구 일원화 · Part 1/2 형식(12/14~)</ins></span></div>
+  </section>
 
   <!-- 🔄 5인 역할 개편 (2026-12-12 18:53 최종 확정) -->
   <section class="reorg" aria-labelledby="reorgtitle">
@@ -1047,19 +1100,21 @@
       </div>
       <div class="rc g4">
         <div class="n">주나마켓용 <span>셀러</span></div>
-        <div class="r">포켓몬 프렌다 · 하루 3회 <span class="tiny">(12/14부터)</span></div>
+        <div class="r">포켓몬 프렌다 · <del>하루 2회</del> 하루 3회 <span class="tiny">(12/14부터)</span></div>
         <ul>
           <li><b>3종 연결 완료</b> — 스레드·유튜브·X <span class="tiny">(인스타는 현재 업무 계정, 전환 보류)</span></li>
           <li><b>오전 10:30</b> 카드뉴스 6장 · 스레드 · X</li>
           <li><b>낮 15:00</b> 세 번째 타임 <span class="tiny">(12/14 신설)</span></li>
           <li><b>저녁 19:30</b> 유튜브 쇼츠 35초 · 인스타 릴스 · 확산</li>
-          <li><b>정규 ★5 13개 탄 130종</b>을 <b>엑스트레저 3탄부터 역순</b>으로 <b>12/14~1/26(44일치)</b> 완결</li>
+          <li><del>130종 제작 진행</del> <ins>정규 ★5 13개 탄 130종 완결</ins> — <b>엑스트레저 3탄부터 역순</b>으로 <b>12/14~1/26(44일치)</b> 업로드</li>
           <li>게시물마다 스토어 상품 링크 연결</li>
         </ul>
       </div>
     </div>
     <div class="sflow" role="note" aria-label="주나마켓 프렌다 130종 역순 업로드 순서">
       <span class="lb2">130종 역순</span>
+      <span class="st"><del>130종 제작 진행</del> <ins>정규 ★5 130종 완결</ins></span>
+      <span class="ar2">→</span>
       <span class="st"><b>엑스트레저 3탄</b> 12/14~17</span>
       <span class="ar2">→</span>
       <span class="st"><b>엑스트레저 2탄</b> 12/17~20</span>
@@ -1086,23 +1141,23 @@
       <span class="ar2">→</span>
       <span class="st"><b>홈비·위즈</b> 검수</span>
       <span class="ar2">→</span>
-      <span class="st"><b>골든</b> 06:35 · 평일 20:10 복붙 세트 (창구 1곳)</span>
+      <span class="st"><b>골든</b> 06:35 · 평일 20:10 복붙 세트 <del>위즈·홈비·골든 병행</del> <ins>골든 1곳</ins></span>
       <span class="ar2">→</span>
       <span class="st"><b>대표님</b> 직접 붙여넣기 업로드</span>
     </div>
     <div class="sflow" role="note" aria-label="주말·월요일 블로그 운영">
       <span class="lb2" style="background:#03c75a">주말</span>
-      <span class="st"><b>토·일</b> 오전 1편만 · 저녁 트랙 <b>휴무</b>(12/13 저녁부터)</span>
+      <span class="st"><b>토·일</b> <del>오전·저녁 2편</del> <ins>오전 1편만 · 저녁 휴무</ins>(12/13 저녁부터)</span>
       <span class="ar2">→</span>
       <span class="st"><b>월요일 오전</b> 주말 전체 종합 — 거시·지정학·가상자산·주간 일정</span>
     </div>
     <div class="sflow" role="note" aria-label="복붙 세트 전달 창구와 PDF 보관">
       <span class="lb2">창구·보관</span>
-      <span class="st"><b>복붙 세트는 골든 업무폰 1곳</b> — 위즈·홈비는 대표님 방에 직접 올리지 않음</span>
+      <span class="st"><del>위즈·홈비·골든 병행 전달</del> <ins>복붙 세트는 골든 업무폰 1곳</ins> — 위즈·홈비는 대표님 방에 직접 올리지 않음</span>
       <span class="ar2">→</span>
       <span class="st"><b>홈비</b>가 원고·카드뉴스 PDF 보고서로 제작 → 드라이브 <b>00. AI 비서 팀 보고서/{YYYY-MM-DD}/</b></span>
     </div>
-    <p class="rnote">네이버 블로그는 집 맥미니 로컬 세팅이 끝날 때까지 <b>대표님이 직접 복사·붙여넣기</b>로 올립니다. 복붙 세트에는 제목·마크다운 없는 본문·카드뉴스 2장이 들어가고, 해시태그는 <b>고정 5개(#일일시황 #증시정리 #글로벌증시 #경제이슈 #금융이슈)</b>와 당일 추가 태그를 나눠 드립니다. 12/11 저녁 [한국·아시아]·12/12 오전 [미국·유럽] <b>시황 2편 발행 완료</b>, 블로그에 <b>[공지] 카테고리</b>를 새로 추가했고 <b>12/13 06:35 오전 주말 증시 결산 복붙 세트</b>까지 전달했습니다. <b>12/13 저녁부터 주말(토·일) 저녁 트랙 블로그를 휴무</b>로 바꿔 오전 1편만 발행합니다 — 오늘 일요일 저녁 블로그와 <b>20:10 복붙 세트는 없고</b>, 19:30 업무용 SNS 증시 편은 예정대로 나갑니다. 평일(월~금) 저녁 트랙은 그대로이고, <b>월요일 오전 편</b>은 주말 사이 전체 종합(거시·지정학·가상자산·주간 일정)을 담아 씁니다. 다음 편(12/14 월요일 오전)부터 복붙 세트 본문은 <b>Part 1 / Part 2</b>로 나누고, 카드뉴스 자리는 본문에 <b>[📷 이미지 1 첨부 위치]</b> · <b>[📷 이미지 2 첨부 위치]</b>로 표시합니다. 같은 날부터 <b>복붙 세트 전달 창구는 골든 업무폰 1곳</b>으로 일원화해 위즈·홈비는 대표님 방에 직접 올리지 않고, 원고·카드뉴스 전체는 <b>홈비가 PDF 보고서로 만들어 드라이브 `00. AI 비서 팀 보고서/{YYYY-MM-DD}/`</b>에 보관합니다.</p>
+    <p class="rnote">네이버 블로그는 집 맥미니 로컬 세팅이 끝날 때까지 <b>대표님이 직접 복사·붙여넣기</b>로 올립니다. 복붙 세트에는 제목·마크다운 없는 본문·카드뉴스 2장이 들어가고, 해시태그는 <b>고정 5개(#일일시황 #증시정리 #글로벌증시 #경제이슈 #금융이슈)</b>와 당일 추가 태그를 나눠 드립니다. 12/11 저녁 [한국·아시아]·12/12 오전 [미국·유럽] <b>시황 2편 발행 완료</b>, 블로그에 <b>[공지] 카테고리</b>를 새로 추가했고 <b>12/13 06:35 오전 주말 증시 결산 복붙 세트</b>까지 전달했습니다. <b>12/13 저녁부터는</b> <del>주말 포함 매일 오전·저녁 2편</del> <ins>주말(토·일) 저녁 휴무 · 오전 1편만</ins><b>(12/13~)</b>으로 바꿔, 오늘 일요일 저녁 블로그와 <b>20:10 복붙 세트는 없고</b>, 19:30 업무용 SNS 증시 편은 예정대로 나갑니다. 평일(월~금) 저녁 트랙은 그대로이고, <b>월요일 오전 편</b>은 주말 사이 전체 종합(거시·지정학·가상자산·주간 일정)을 담아 씁니다. 다음 편(12/14 월요일 오전)부터 복붙 세트 본문은 <b>Part 1 / Part 2</b>로 나누고, 카드뉴스 자리는 본문에 <b>[📷 이미지 1 첨부 위치]</b> · <b>[📷 이미지 2 첨부 위치]</b>로 표시합니다. 같은 날부터 <del>홈비·위즈·골든 병행 전달</del> <ins>골든 업무폰 1곳으로 일원화</ins>해 위즈·홈비는 대표님 방에 직접 올리지 않고, 원고·카드뉴스 전체는 <b>홈비가 PDF 보고서로 만들어 드라이브 `00. AI 비서 팀 보고서/{YYYY-MM-DD}/`</b>에 보관합니다.</p>
   </section>
 
   <!-- 🔗 업무용 SNS × 시황 블로그 완전 연계 (2026-12-12 20:14 확정) -->
