@@ -148,6 +148,8 @@
   .arw{color:var(--old-line);font-weight:900;margin:0 3px;font-style:normal}
   /* 좁은 카드에서 숫자와 단위가 갈라지지 않도록 */
   .stat del,.stat ins,.chip del,.chip ins{white-space:nowrap}
+  /* 값 줄(val)만 한 줄 고정 — 설명 줄(sub)의 취소선·새 값 문장은 카드 폭에 맞춰 접히게 */
+  .stat .sub del,.stat .sub ins{white-space:normal}
   .rev{
     display:inline-block;font-size:10px;font-weight:800;letter-spacing:.02em;
     color:#fff;background:var(--old-line);border-radius:999px;padding:1px 7px;
@@ -937,19 +939,19 @@
     <div class="stat">
       <span class="lbl">상도동 날씨 · <del>06:43</del> <ins>20:49</ins></span>
       <div class="rowline">
-        <div class="val"><del>4℃</del> 5℃</div>
+        <div class="val"><span style="white-space:nowrap"><del>4℃</del> 5℃</span></div>
         <div style="text-align:right">
           <div style="font-size:12.5px;font-weight:600;color:var(--text-2)">구름 많음 · 체감 <del>2℃</del> 3℃</div>
-          <div class="tiny">최저 4 / 최고 6℃ · 습도 70% · 서풍 10km/h</div>
+          <div class="tiny">최저 4 · 최고 6℃ · 습도 70%</div>
         </div>
       </div>
-      <div class="sub">밤 21~23시 구름 많음 5℃ · 내일(12/18) 07시 <ins>-1℃ 첫 영하</ins> · 관악 PM10 4 · PM2.5 2 좋음(<del>06:00</del> <ins>마지막 관측 · 20:49 AirKorea 응답 없음</ins>)<br>오늘 비 100% 예보는 <del>오전 이슬비 후 갬</del> <ins>오전 이슬비로 마감</ins> · 내일 <ins>구름 많음 -3~4℃ · 강수 0%</ins> · 12/20 눈발 34%</div>
+      <div class="sub">밤 21~23시 5℃ · 내일 07시 <ins>-1℃ 첫 영하</ins> · PM10 4 · PM2.5 2 좋음(<del>06:00</del> <ins>마지막 관측</ins>)<br>오늘 비 100% 예보는 <del>오전 이슬비 후 갬</del> <ins>오전 이슬비로 마감</ins> · 내일 <ins>구름 많음 -3~4℃ · 강수 0%</ins> · 12/20 눈발 34%</div>
       <div class="attr"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a> · <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a></div>
     </div>
     <div class="stat">
       <span class="lbl"><span class="dot"></span>팀 가동 상태</span>
-      <div class="val sm">5인 정상 · <del>골든 임시 총괄 유지</del> <ins>골든 임시 총괄 2일차</ins></div>
-      <div class="sub"><del>07:00 브리핑 6쪽 · 06:40 오전 블로그 확정본 · 오늘 4일차 뮤·알세우스·디아루가</del> <ins>SNS 18건 완주 · 블로그 HTML 3종·PDF 6·7쪽 · 보험 자료 3종 + 41개사 바로가기</ins><br><del>밤사이 Google 보안 알림 2건 · 미회신 고객 메일 2건 승인 대기</del> <ins>인스타 팔로워 18 → 24 · Google 보안 알림 2건은 본인 확인 그대로 대기</ins></div>
+      <div class="val sm">5인 정상 · <del>임시 총괄</del> <ins>골든 2일차</ins></div>
+      <div class="sub"><del>07:00 브리핑 6쪽 · 오전 블로그 확정본</del> <ins>SNS 18건 완주 · 블로그 HTML 3종·PDF 2종</ins><br><del>밤사이 Google 보안 알림 2건 · 미회신 메일 2건 승인 대기</del> <ins>인스타 18 → 24 · 보안 2건 확인 대기</ins></div>
     </div>
     <div class="stat">
       <span class="lbl">결정 대기 진행률</span>
@@ -1443,7 +1445,7 @@
           <input type="checkbox" data-key="d3">
           <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="dec-body">
-            <span class="dec-title">기존 대기 안건 4건 — 다룰 순서 <span class="tag due">순서</span></span>
+            <span class="dec-title">기존 대기 안건 4건 — 다룰 순서 <span class="tag due">이번 주</span></span>
             <span class="dec-sub">오타루·삿포로 숙소 · 1월 가족 리조트(2박 3일) · 구글맵 통합안 · 영문 여행 유튜브 — 어느 것부터 다룰지 순서만 정해 주세요 · 항공권은 '오전 출발·오후 귀국' 조건으로 후보를 받아 둔 상태입니다</span>
           </span>
         </label>
