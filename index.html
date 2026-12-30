@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
-<title>5인 비서 관제판 · 2026-12-31 07:00 통합 아침 브리핑 반영 — 상도동 -1℃ 흐림 · 오늘 14~16시 눈(일 64%) · 최고 3/최저 -9℃ · 1/1 -6/-13℃ 강추위 · 양 계정 일정 0건(섣달 그믐날) · 연말 당일 마감 4건(자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP) · 신규 보안·계정 알림 5스레드 · 결정 대기 18건 · 5인 정상</title>
+<title>5인 비서 관제판 · 2026-12-31 07:00 기준</title>
 <style>
   :root{
     --bg:#f2f4f6;
@@ -28,8 +28,8 @@
     --red:#f04452;
     --red-soft:#fdecee;
     /* 등락 표시 — 한국식: 상승 빨강 / 하락 파랑 */
-    --rise:#DC2626;
-    --fall:#1976D2;
+    --rise:#E03131;
+    --fall:#1971C2;
     /* 파인 원화(₩) 골드 코인 */
     --gold-hi:#fff2c2;
     --gold:#f5c453;
@@ -859,10 +859,15 @@
     .modal.show .mpanel{opacity:1;transform:none}
   }
 </style>
+<style>
+  /* 12/31 정리: 타임라인 '오늘' 상태 색 */
+  .st.today{background:var(--accent-soft);color:var(--accent)}
+  .mtl li.today .td::before{background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+</style>
 </head>
 <body>
 
-<!-- 금색 방패 심볼 — 카드 헤더·사무실 캐릭터·모달 헤더가 함께 참조 -->
+<!-- 금색 방패 심볼 — 사무실 캐릭터·모달 헤더가 참조 -->
 <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>
     <linearGradient id="goldShieldRim" x1="12" y1="1" x2="12" y2="23" gradientUnits="userSpaceOnUse">
@@ -896,14 +901,14 @@
       <div class="mark" aria-hidden="true">◈</div>
       <div>
         <h1>5인 비서 관제판</h1>
-        <p>위즈 · 홈비 · 골든 · 파인 · 서치 — 오늘의 가동 현황</p>
+        <p>위즈 · 홈비 · 골든 · 파인 · 서치 — 2026-12-31(목) 07:00 기준</p>
       </div>
     </div>
     <div class="top-right">
-      <span class="chip"><span class="k">기준</span><del class="fullonly">2026.12.30 (수) 23:30 마감 · 23:40 위즈 검수 완료 · 일일 마무리 레포트 PDF 5쪽</del><ins class="fullonly">2026.12.31 (목) 07:00 통합 아침 브리핑 · 01_아침피드백_및_보고서/2026-12-31 첫 적용</ins><del class="mobileonly">23:40</del><ins class="mobileonly">07:00</ins></span>
-      <span class="chip hide-sm"><span class="k">오늘</span><del>완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 인스타 4건(38→42 · 릴스 19→21) · 블로그 1/5회차 11분 38초 · 드라이브 대정리</del> <ins>상도동 -1℃ 흐림 · 체감 0℃ · 오늘 14~16시 눈(일 64%) · 최고 3/최저 -9℃ · 1/1 -6/-13℃ 강추위 · 일정 0건 · 연말 마감 4건 · 방문 3,736(+22)</ins></span>
-      <span class="chip hide-sm"><span class="k">결정</span>결정 대기 18건 · 파인(@find1) · 노션 3인 · 슬랙 전면 중단 · <del>보안·금융 본인 확인 4건 · 12/31 자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 요도바시 10,188 JPY · KT 6일째</del> <ins>신규 보안 알림 5스레드(Google 6통 · Threads 1) · 올크레딧 이틀 연속 · 네이버 이메일 변경 · KT 7일째 · 연말 마감 4건(자동차세 211,290원 · 대한항공 308마일 · 18:00 LH · 연금저축·IRP)</ins></span>
-      <span class="chip hide-sm"><span class="k">날씨</span><del>0℃ 대체로 맑음 · 체감 0℃ · PM10 44 보통</del> <ins>-1℃ 흐림 · 체감 0℃ · PM10 36 보통 · PM2.5 23 보통</ins></span>
+      <span class="chip hide-sm"><span class="k">기준</span>2026-12-31 (목) 07:00</span>
+      <span class="chip hide-sm"><span class="k">오늘 마감</span>4건</span>
+      <span class="chip hide-sm"><span class="k">결정 대기</span>18건</span>
+      <span class="chip"><span class="k">상태</span>5인 정상</span>
       <span class="chip" id="clock" title="한국 표준시">—</span>
       <button class="icon-btn" id="theme" type="button" aria-label="테마 전환" title="라이트 / 다크">◐</button>
     </div>
@@ -914,11 +919,11 @@
 
   <div class="stale" id="stale" role="status"></div>
 
-<section class="office-sec" aria-labelledby="officetitle">
+  <section class="office-sec" aria-labelledby="officetitle">
     <div class="head">
       <h2 id="officetitle">🏢 AI 에이전트 사무실</h2>
       <span class="livechip"><i></i>LIVE</span>
-      <span class="hint">캐릭터를 눌러 오늘 타임라인 보기 ↗ · 12/31 <del>23:30 마감 · 23:40 위즈 검수 완료 · 일일 마무리 레포트 PDF 5쪽</del> <ins>07:00 통합 아침 브리핑</ins> 기준 · 오늘 캘린더 0건(공휴일: 섣달 그믐날) · 차주 첫 일정 1/8(금) D-8</span>
+      <span class="hint">캐릭터를 눌러 오늘 타임라인 보기 ↗ · 2026-12-31(목) 07:00 기준 · 오늘 일정 0건(공휴일: 섣달 그믐날) · 차주 첫 일정 1/8(금) D-8</span>
     </div>
     <div class="office" id="officeStage" role="group" aria-label="5인 비서 AI 사무실 — 캐릭터를 누르면 오늘 타임라인이 열립니다">
       <div class="o-wall" aria-hidden="true"></div>
@@ -939,26 +944,26 @@
   <!-- 상태바 -->
   <div class="status">
     <div class="stat">
-      <span class="lbl"><span class="dot"></span>기준일시</span>
-      <div class="val">12.31 <span style="font-size:13px;font-weight:600;color:var(--text-3)">THU <del>23:40 일일 마감</del> <ins>07:00 통합 아침 브리핑</ins></span></div>
-      <div class="sub"><del>2026-12-30 <b>23:30 마감 · 23:40 위즈 검수 완료</b> — 완료 <b>30건</b>(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(38→42 · 릴스 19→21) · 일일 마무리 레포트 PDF 5쪽</del> <ins>2026-12-31 <b>07:00 통합 아침 브리핑</b> 반영 (<code>01_아침피드백_및_보고서/2026-12-31</code> 단일 폴더 첫 적용) — 상도동 <b>-1℃ 흐림</b>(체감 0℃ · 습도 80% · 동풍 4km/h · 최고 3 / 최저 -9℃) · <b>오늘 14~16시 눈(44~53% · 일 64%)</b> · 밤 급강하(23시 -8℃) · 내일(1/1) 맑음 <b>-6/-13℃</b> 강추위 · 관악구 <b>PM10 36 보통 · PM2.5 23 보통</b>(05:00) · 양 계정 일정 <b>0건</b>(공휴일: 섣달 그믐날 · 1/1 새해첫날) · 차주 첫 일정 <b>1/8(금) D-8</b>(아빠생신💕 · 09:00 제50회 손해사정사 시험 공고 확인) · <b>연말 당일 마감 4건</b> — 자동차세 211,290원 · 대한항공 308마일 소멸/아시아나 전환 · 18:00 LH 전세임대 접수 · 연금저축·IRP 납입 마감(600만/합산 900만원) · 5인 정상 · 결정 대기 18건</ins><br><span class="tiny">5인 정상 · <del>다음 갱신 12/31(목) 07:00 통합 아침 브리핑 · 새 경로 01_아침피드백_및_보고서/2026-12-31 첫 적용</del> <ins>다음 갱신 12/31(목) 23:00 일일 마감 → 2027-01-01(금) 07:00 통합 아침 브리핑 · 01_아침피드백_및_보고서/2026-12-31 적용</ins> · <a href="https://drive.google.com/file/d/1Db7DrUCkOnE9FYLaYvLn91uKTOLakuDU/view" target="_blank" rel="noopener">일일 마무리 레포트 PDF(12/30 · A4 5쪽 · 이미지 0장)</a> · <a href="https://drive.google.com/drive/folders/1bsgtnGDrPh7xvtBc7VXabTnsuV0b_cCR" target="_blank" rel="noopener">2026-12-30 폴더</a> · <a href="https://drive.google.com/file/d/19iv-GliSO_0n3L-NIXPKhU_Mj7ACChtv/view" target="_blank" rel="noopener">PDF(12/29 · 5쪽)</a> · <a href="https://drive.google.com/drive/folders/17uwpBeaaL1R_bDEKlYGabm3Yy8WP-I5U" target="_blank" rel="noopener">2026-12-29 폴더</a></span></div>
+      <span class="lbl"><span class="dot"></span>기준</span>
+      <div class="val">12.31 <span style="font-size:13px;font-weight:600;color:var(--text-3)">THU 07:00</span></div>
+      <div class="sub">2026-12-31(목) 07:00 통합 아침 브리핑 기준</div>
     </div>
     <div class="stat">
-      <span class="lbl">상도동 날씨 · <del>23:43</del> <ins>06:46</ins></span>
+      <span class="lbl">상도동 날씨</span>
       <div class="rowline">
-        <div class="val"><span style="white-space:nowrap"><del>0℃</del> <ins>-1℃</ins></span></div>
+        <div class="val"><span style="white-space:nowrap">-1℃</span></div>
         <div style="text-align:right">
-          <div style="font-size:12.5px;font-weight:600;color:var(--text-2)"><del>대체로 맑음 · 체감 0℃</del> <ins>흐림 · 체감 0℃</ins></div>
-          <div class="tiny"><del>최저 -4 · 최고 5℃ · 강수 0% · 습도 75%</del> <ins>최저 -9 · 최고 3℃ · 강수 64% · 습도 80%</ins></div>
+          <div style="font-size:12.5px;font-weight:600;color:var(--text-2)">흐림 · 체감 0℃</div>
+          <div class="tiny">최저 -9 · 최고 3℃ · 강수 64%</div>
         </div>
       </div>
-      <div class="sub"><del>23:43 기준 대체로 맑음 0℃(체감 0℃ · 최저 -4/최고 5℃ · 습도 75% · 동풍 4km/h · 철산동 PM10 44 보통·PM2.5 32 보통 · 12/31 눈 3/-9℃(60%) · 01/01 맑음 -13/-6℃ 한파)</del> <ins>06:46 기준 <b>흐림 -1℃</b>(체감 0℃ · 습도 80% · 동풍 4km/h · 일출 07:46 · 일몰 17:22) · 오늘 <b>최저 -9 / 최고 3℃</b> · <b>14~16시 눈 44~53% · 일 64%</b> · 밤 급강하(23시 -8℃) · 내일(1/1 금) <b>맑음 -6/-13℃</b> 강추위 · 관악구 <b>PM10 36 보통 · PM2.5 23 보통</b>(05:00 관측)</ins></div>
+      <div class="sub">오후 14~16시 눈 44~53% · 일 64% · 밤 23시 -8℃ · 내일(1/1) 맑음 -6/-13℃ · 관악구 PM10 36 · PM2.5 23 보통</div>
       <div class="attr"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a> · <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a></div>
     </div>
     <div class="stat">
       <span class="lbl"><span class="dot"></span>팀 가동 상태</span>
-      <div class="val sm"><del>5인 정상 · 12/30 23:30 마감 · 23:40 위즈 검수 완료 · 완료 30건 · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건</del> <ins>5인 정상 · 12/31 07:00 통합 아침 브리핑 · 일정 0건(공휴일) · 연말 마감 4건 · 오늘 14~16시 눈 · 결정 대기 18건</ins></div>
-      <div class="sub"><del><b>12/30 23:30 마감 · 23:40 위즈 검수 완료</b> — 완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(38→42 · 릴스 19→21) · 일일 마무리 레포트 PDF 5쪽 → 「5인 비서 &gt; 2026-12-30」 보관 · 드라이브 대정리 · 오후 블로그 비공개 1/5회차 11분 38초 PASS 74/74</del> <ins><b>12/31 07:00 통합 아침 브리핑</b> — 05:15 골든 아침 보고 최종본(스마트스토어 전체 방문 3,736(+22) · 오늘 2 · 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X) — 골든 전담 첫 적용) → 06:00 홈비 노션 <code>☀️ 아침 보고</code> 게시 → <b>06:15 파인 보험 5 + 부동산 5(10건) · 서치 미국 4 + 한국 4 + 중국/거시 2(10건)</b> → 홈비 1차 검수 · 서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) → 06:26 파인 아침 제작물 4건 2중 검수 통과(<code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code>) → 07:00 위즈 취합 · <b><code>01_아침피드백_및_보고서/2026-12-31</code> 첫 적용</b> · 12/30 오후 Pachat 테스트 1회차 비공개 발행 2편(<code>224536886591</code> · <code>224536889026</code>) 완료(정규 공개 발행 12/31까지 중단과 구분) · 신규 보안·계정 알림 5스레드(6통) · 12/30 19:13 Threads <code>1wife.2baby_ms</code> Windows Chrome(서울) 신규 로그인 · KT 회신 0건 7일째 · 12/30 16:24 대한항공 <code>EIRUBC</code> 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내</ins> 역할별 세부는 아래 「5인 역할·운영 기준」에서 확인하세요.</div>
+      <div class="val sm">5인 정상 · 오늘 일정 0건 · 오늘 마감 4건</div>
+      <div class="sub">오늘(12/31) 공휴일 섣달 그믐날 · 차주 1/8(금) D-8 아빠생신 · 09:00 제50회 손해사정사 시험 공고 확인 · 한·일 증시 휴장 → 1/4(월) 10:00 개장</div>
     </div>
     <div class="stat">
       <span class="lbl">결정 대기 진행률</span>
@@ -967,298 +972,291 @@
         <div class="tiny" id="progPct">0%</div>
       </div>
       <div class="bar"><i id="bar"></i></div>
-      <div class="sub" style="margin-top:2px">결정 대기 <del><b>19건</b></del> <ins><b>18건</b></ins> — Claude Pro $20 본인 구독 확인 완료로 d29 해제 · <del>12/30 23:30 마감 기준 18건 유지</del> <ins>12/31 07:00 기준 18건 유지 — 신규 보안·계정 알림(Google 5스레드 6통 · Threads 1 · 올크레딧 이틀 연속) 확인 대기</ins> · 항목별 체크는 아래 「결정 대기 · 보류」 섹션에서 · 이번 주 검수·승인 요청 없음 · 체크는 이 브라우저에만</div>
+      <div class="sub" style="margin-top:2px">결정 대기 18건 · 체크는 이 브라우저에만 저장됩니다.</div>
     </div>
   </div>
 
-  <!-- 12/27 21:00 일일 마감 집계 -->
-  <!-- 12/28 07:00 통합 아침 브리핑 집계 -->
-  <div class="tally" role="group" aria-label="2026-12-31 07:00 통합 아침 브리핑 집계">
-    <div class="tq"><span class="n done">30</span><span class="t"><b>어제 완료</b><span>12/30(수) 완료 <b>30건</b>(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · <del>결정 대기 18건 · 일일 마무리 레포트 PDF 5쪽(이미지 0장 · 23:30 마감 기준 · 23:36 작성) → 「5인 비서 &gt; 2026-12-30」 보관 · 23:40 위즈 검수 완료 · 인스타 게시 4건(게시물 38→42 · 릴스 19→21) · 07:18 통합 아침 브리핑 텔레그램 <code>message_id: 6</code></del> <ins>결정 대기 18건 · <b>12/31 07:00 통합 아침 브리핑</b>: 상도동 -1℃ 흐림(체감 0℃ · 습도 80% · 동풍 4km/h · 최고 3/최저 -9℃) · 오늘 14~16시 눈(44~53% · 일 64%) · 1/1 맑음 -6/-13℃ 강추위 · 관악구 PM10 36 보통·PM2.5 23 보통 · 양 계정 일정 0건(공휴일: 섣달 그믐날) · 차주 첫 일정 1/8(금) D-8 · 연말 마감 4건(자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP) · 5인 정상 · 일일 마무리 레포트 PDF 5쪽(<a href="https://drive.google.com/file/d/1Db7DrUCkOnE9FYLaYvLn91uKTOLakuDU/view" target="_blank" rel="noopener">PDF</a>) → 「5인 비서 &gt; 2026-12-30」 보관</ins> · 인스타 게시 4건(게시물 38→42 · 릴스 19→21) · 드라이브 대정리(PDF 54건 328.80MB 이동 · PNG 150장 139.64MB 삭제) · 오후 블로그 비공개 테스트 1/5회차 11분 38초 PASS 74/74 · 3-2-009 기술명 천추지한 수정본 · Pachat 오후 테스트 1회차 비공개 발행 2편(<code>224536886591</code> · <code>224536889026</code>)</span></span></div>
-    <div class="tq"><span class="n done">52</span><span class="t"><b>블로그 공개</b><span>52건 유지 — <b>일일시황 블로그 12/31(목)까지 중단 · 2027년 1월 재개</b>(12/28 11:42 대표님 지시 · 블로그 연동 시황 SNS는 검증된 원고가 있을 때만) · 12/30 오후 블로그 비공개 테스트 1/5회차 <b>16:25 원본 → 16:36:38 공유 11분 38초 · PASS 74/74 · md5 9/9 · 16:48 비공개 완료 · 남은 4회 취소</b> · <ins><b>12/30 오후 Pachat 테스트 1회차 비공개 발행 2편(<code>224536886591</code> · <code>224536889026</code>) 완료</b> — 정규 공개 발행 12/31까지 중단과 구분 표기 · 오늘 12/31 정기 블로그 제작 없음</ins></span></span></div>
-    <div class="tq"><span class="n run"><del>3,714</del> <ins>3,736</ins></span><span class="t"><b>주나Market · SNS</b><span><del><b>방문 3,714(+19) · 오늘 2 · 관심고객 0 · 판매중 75 / 품절 125</b> · 인스타 게시물 42 · 릴스 21 · 스마트스토어 계속 보류 · 12/31부터 골든 단독</del> <ins><b>스마트스토어 전체 방문 3,736(+22) · 오늘 2 · 판매중 75 / 품절 125</b>(원더픽 40종 품절) · 인스타 <code>@junamarket24</code> <b>게시물 42 · 릴스 21</b> · 스마트스토어 계속 보류 · <b>2026-12-31(목)부터 골든(@lifeon7776) 단독 첫 적용</b> — 오늘 <b>11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</b>(새 시간표 11:00·16:00 첫 적용 · 원고·미디어는 홈비 최종 확인 후 전달 · 2027-01-01분 원고 제작은 홈비 예정)</ins></span></span></div>
-    <div class="tq"><span class="n pend">18</span><span class="t"><b>결정 대기</b><span><del>18건 — 보안·계정 6 · 시스템 3 · 외부 2(KT 6일째) · 임박 2 · 결정 5</del> <ins><b>18건</b> — <b>새 알림 · 본인 확인</b>: <b>12/30 18:16~18:32 Google 보안·계정 알림 5스레드(6통)</b> — <code>msseo0077</code> OTP·패스키 · <code>msseo0077→lifeon7776</code> 복구 연락처 요청 만료 <b>1/6</b> · <code>lifeon7776</code> Mac OS 신규 로그인 · <b>12/30 19:13 Threads(<code>1wife.2baby_ms</code>) Windows Chrome(서울) 신규 로그인</b> · 12/29·30 올크레딧 신용조회 알림 이틀 연속 · 12/29 11:40 네이버(<code>life****</code>) 본인확인 이메일 변경 · <b>외부</b>: KT 보상센터(<code>jkb@mobins.co.kr</code>) <b>7일째 회신 0건</b> · <b>임박</b>: <b>12/31 당일 마감 4건</b> — 자동차세 211,290원 · 대한항공 308마일 소멸/아시아나 전환 · 18:00 LH 전세임대 접수 · 연금저축·IRP 납입 마감(600만/합산 900만원) · 12/30 16:24 대한항공 <code>EIRUBC</code> 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내 · 서비스(서치 lifeon7776 드라이브 재인증 · 맥미니 FileVault·정전 후 자동 시동 · v1.1 적용·Ms Notion 복제) · 결정 5(2027 삿포로 7박 호텔 재정리 · 주나Market 상세페이지 시안 · 두 글자 이름 5종 · 2027년 1월 블로그·SNS 재개 시점 · 잡코리아·재고·시험)</ins></span></span></div>
+  <div class="tally" role="group" aria-label="2026-12-31 07:00 기준 핵심 숫자">
+    <div class="tq"><span class="n pend">4</span><span class="t"><b>오늘 마감</b><span>자동차세 211,290원 · 대한항공 308마일 소멸/아시아나 전환 · 18:00 LH 전세임대 접수 · 연금저축·IRP 납입 마감(600만 / 합산 900만원)</span></span></div>
+    <div class="tq"><span class="n pend">18</span><span class="t"><b>결정 대기</b><span>긴급 보안·확인 5건 · 운영·기타 대기 13건 — 아래 체크리스트</span></span></div>
+    <div class="tq"><span class="n done">5</span><span class="t"><b>5인 정상</b><span>위즈 · 홈비 · 골든 · 파인 · 서치</span></span></div>
+    <div class="tq"><span class="n run">3,736</span><span class="t"><b>주나Market 방문</b><span>3,736(+22) · 오늘 2 · 판매중 75 / 품절 125 · 게시물 42 · 릴스 21</span></span></div>
   </div>
 
-  <!-- 12/31 07:00 통합 아침 브리핑 — 상도동 -1℃ 흐림 · 오늘 14~16시 눈(64%) · 1/1 -13℃ 강추위 · 일정 0건 · 연말 마감 4건 · 신규 보안 알림 5스레드 · 5인 정상 -->
-  <section class="chgsec" aria-labelledby="chgtitle202612310700">
-    <div class="rh">
-      <h2 id="chgtitle202612310700">✏️ 12/31 07:00 통합 아침 브리핑 — 상도동 -1℃ 흐림 · 오늘 14~16시 눈(일 64%) · 최고 3/최저 -9℃ · 1/1 맑음 -6/-13℃ 강추위 · 양 계정 일정 0건(섣달 그믐날) · 연말 당일 마감 4건 · 신규 보안·계정 알림 5스레드 · 5인 정상</h2>
-      <span class="rev">삭제선 표시</span>
+  <!-- 오늘 요약 -->
+  <section aria-labelledby="todaytitle" style="margin-top:20px">
+    <div class="head">
+      <h2 id="todaytitle">오늘 요약 · 12/31 (목)</h2>
+      <span class="count">섣달 그믐날</span>
+      <span class="hint">날씨 · 연말 D-Day · 일정</span>
     </div>
-    <p class="csub">취소선 = 이전(12/30 23:30 마감 · 23:40 위즈 검수 완료)에 표시한 값 · 파란 표시 = 지금(12/31 07:00 통합 아침 브리핑 · <code>01_아침피드백_및_보고서/2026-12-31</code> 단일 폴더 첫 적용) 적용되는 값. 바뀐 값은 지우지 않고 그대로 긋고 새 값을 옆에 남깁니다.</p>
-    <div class="chgrow"><span class="lb">기준 시각 · 집계</span><span class="ts"><del>2026-12-30 23:30 마감 · 23:40 위즈 검수 완료 · 완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(게시물 38→42 · 릴스 19→21)</del><span class="arw">→</span><ins><b>2026-12-31(목) 07:00 통합 아침 브리핑</b> · 공휴일 <b>섣달 그믐날</b> · <b><code>01_아침피드백_및_보고서/2026-12-31</code> 단일 폴더 첫 적용</b> · 5인 정상 · 결정 대기 <b>18건</b> · 전일(12/30) 완료 <b>30건</b>(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 인스타 게시 4건(게시물 42 · 릴스 21)</ins></span></div>
-    <div class="chgrow"><span class="lb">오늘 날씨 · 대기질</span><span class="ts"><del>상도동 06:51 맑음 -4℃(체감 -5℃ · 최저 -5/최고 4℃ · 습도 84%) · 철산동 PM10 27 좋음 · PM2.5 16 보통 · 12/31 진눈깨비 -8/4℃(56%) · 01/01 맑음 -13/-6℃ 한파</del><span class="arw">→</span><ins><b>상도동 06:46 흐림 -1℃</b>(체감 0℃ · 습도 80% · 동풍 4km/h · 일출 07:46 · 일몰 17:22) · 오늘 <b>최저 -9 / 최고 3℃</b> · <b>14~16시 눈 44~53% · 일 64%</b> · 밤 급강하(23시 -8℃) · 내일(1/1 금) <b>맑음 -6/-13℃</b> 강추위 · 관악구 <b>PM10 36 보통 · PM2.5 23 보통</b>(05:00 관측)</ins></span></div>
-    <div class="chgrow"><span class="lb">오늘 일정 · 연말 마감 D-Day</span><span class="ts"><del>오늘 12/30 09:00 미래의료재단 건강검진(캘린더 미등록) · 한·일 증시 올해 최종 폐장일 · 12/31(D-1) 자동차세 211,290원 · 대한항공 308마일 소멸 · 치과 스케일링</del><span class="arw">→</span><ins>양 계정 일정 <b>0건</b>(공휴일: 섣달 그믐날 · 1/1 새해첫날) · 차주 첫 일정 <b>1/8(금) D-8</b> — <b>아빠생신💕</b> · 09:00 제50회 손해사정사 시험 공고 확인 · <b>연말 당일 마감 4건</b> — <b>자동차세 211,290원</b> · <b>대한항공 308마일 소멸 / 아시아나 전환</b> · <b>18:00 LH 전세임대 접수</b> · <b>연금저축·IRP 납입 마감(600만 / 합산 900만원)</b> · 오늘 12/31 한·일 증시 휴장 → 1/4(월) 10:00 새해 개장</ins></span></div>
-    <div class="chgrow"><span class="lb">신규 보안·계정 알림 &amp; 확인 대기</span><span class="ts"><del>12/29·30 올크레딧 신용조회 이틀 연속 · 12/29 11:40 네이버 본인확인 이메일 변경 · KT 6일째 회신 0건 · 12/30 16:24 대한항공 EIRUBC 4인</del><span class="arw">→</span><ins><b>12/30 18:16~18:32 Google 보안·계정 알림 5스레드(6통)</b> — <code>msseo0077</code> OTP·패스키 · <code>msseo0077→lifeon7776</code> 복구 연락처 요청 만료 <b>1/6</b> · <code>lifeon7776</code> Mac OS 신규 로그인 · <b>12/30 19:13 Threads(<code>1wife.2baby_ms</code>) Windows Chrome(서울) 신규 로그인</b> · 12/29·30 올크레딧 신용조회 알림 이틀 연속 · 12/29 11:40 네이버(<code>life****</code>) 본인확인 이메일 변경 · KT 보상센터(<code>jkb@mobins.co.kr</code>) <b>7일째 회신 0건</b> · <b>12/30 16:24 대한항공 <code>EIRUBC</code> 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내</b></ins></span></div>
-    <div class="chgrow"><span class="lb">통합 아침 브리핑 (오늘 오전)</span><span class="ts"><del>07:00 위즈 취합 → 홈비 텔레그램(<code>@my5team_bot</code>) 발송 대기</del><span class="arw">→</span><ins>05:15 골든 아침 보고 최종본(스마트스토어 전체 방문 3,736(+22) · 오늘 2 · 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X) — 골든 전담 첫 적용) → 06:00 홈비 노션 <code>☀️ 아침 보고</code> 게시 → <b>06:15 파인(보험 5+부동산 5) · 서치(미국 4+한국 4+중국/거시 2) 10가지 피드백</b> → 홈비 1차 검수 · 서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) → 06:26 파인 아침 제작물 4건 2중 검수 통과 → <b>07:00 위즈 취합 · 관제판/미니앱 최신화 · <code>01_아침피드백_및_보고서/2026-12-31</code> 첫 적용</b></ins></span></div>
-    <div class="chgrow"><span class="lb">위즈</span><span class="ts"><del>12/30 23:40 일일 마감 · 완료 30건 · 리포트 PDF 5쪽 · 5인 정상</del><span class="arw">→</span><ins><b>07:00 통합 아침 브리핑 취합 · 관제판/미니앱 최신화</b>(<code>01_아침피드백_및_보고서/2026-12-31</code> 첫 적용) · <b>12/30 오후 Pachat 테스트 1회차 비공개 발행 2편(<code>224536886591</code> · <code>224536889026</code>) 완료</b>(정규 공개 발행 12/31까지 중단과 구분 표기) · 12/30 23:40 일일 마감 검수 완료</ins></span></div>
-    <div class="chgrow"><span class="lb">홈비</span><span class="ts"><del>12/30 23:30 마감 취합 · 23:36 레포트 작성 → 23:40 위즈 검수 완료 · 완료 30건 · 5인 정상</del><span class="arw">→</span><ins><b>06:00 아침 보고(<code>Ms Notion ☀️ 아침 보고</code>) · 06:15 파인·서치 피드백 1차 검수 · 서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) · 06:26 파인 아침 제작물 4건 2중 검수 통과</b> · 2027-01-01분 주나Market 원고 제작 예정</ins></span></div>
-    <div class="chgrow"><span class="lb">골든</span><span class="ts"><del>인스타 2회차 4건 게시 완료(게시물 42 · 릴스 21) · 방문 3,714(+19) · 스레드 4건 소급 완료 · 12/31부터 골든 단독</del><span class="arw">→</span><ins><b>05:15 아침 보고 최종본 완료</b> · <b>오늘부터 변경 시간표 골든 전담 첫 적용 — 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</b> · 스마트스토어 전체 방문 <b>3,736(+22)</b> · 오늘 2 · 판매중 75 / 품절 125</ins></span></div>
-    <div class="chgrow"><span class="lb">파인</span><span class="ts"><del>파인(@find1) · 잡코리아 마지막 점검 후 중단(paused) · 스레드 4건 소급 게시 완료 · 1번 라인 보험·부동산 전담</del><span class="arw">→</span><ins><b>06:15 보험 5 + 부동산 5(10건) &amp; 아침 제작물 4건(06:30 마감) 홈비 검수 전건 통과</b>(<code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code>) · 다음 회차 <b>11:25 · 16:25</b> · 잡코리아 중단 유지 · 보험·부동산 1번 라인 전담</ins></span></div>
-    <div class="chgrow"><span class="lb">서치</span><span class="ts"><del>증시·시황·정책 리서치 · 오후 블로그 비공개 1/5회차 11분 38초 PASS 74/74 · 12/31 SNS 원고 전달 · 2번 라인 경제·정책·증시 자료 제작</del><span class="arw">→</span><ins><b>06:15 미국 4 + 한국 4 + 중국/거시 2(10건) 완료</b>(<code>morning-feedback-2026-12-31.md</code> · 홈비 대행 업로드) · 다음 회차 <b>11:00 · 16:00</b> · 2번 라인 경제·정책·증시 자료 전담</ins></span></div>
-    <div class="chgrow"><span class="lb">시장 지수 · 12/30 마감</span><span class="ts"><del>12/29 마감 확정치 — 다우 50,456.72(-0.05%) · S&amp;P 500 7,393.56(-0.34%) · 나스닥 24,936.23(-0.61%) · 코스피 5,238.44(+1.93%) · 코스닥 761.80(+3.27%) · 상하이 3,562.50(+0.25%) · 항셍 22,496.09(+0.50%) · 원/달러 1,330.3원</del><span class="arw">→</span><ins><b>미국(12/30)</b> 다우 <b>49,955.88(-0.99%)</b> · S&amp;P 500 <b>7,324.69(-0.93%)</b> · 나스닥 <b>24,689.92(-0.99%)</b> · WTI <b>$76.36(-3.26%)</b> · 브렌트 <b>$87.03(-2.62%)</b>(Calwire 기준 · Yahoo 16:04 ET 소폭 편차 안내) · <b>한국(12/30 폐장 · 오늘 12/31 휴장 → 1/4(월) 10:00 개장)</b> 코스피 <b>5,177.80(-1.16%, 연간 +22.9%)</b> · 코스닥 <b>779.11(+2.27%, 연간 -15.8%)</b> · 원/달러 주간 <b>1,333.00원(+2.70원)</b> · <b>중국(12/30)</b> 상하이종합 <b>3,583.57(+0.59%)</b> · CSI 300 <b>+0.98%</b> · 항셍 <b>+1.01%</b> · PBOC <b>6.6998위안</b> · 10:30 중국 12월 공식 PMI 발표 예정</ins></span></div>
-    <div class="chgrow"><span class="lb">오늘 남은 일정 · 다음 갱신</span><span class="ts"><ins>10:30 중국 12월 공식 PMI · <b>11:00 주나Market 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</b>(골든) · 11:25·16:25 파인 / 11:00·16:00 서치 다음 회차 → 홈비 검수 · 18:00 LH 전세임대 접수 · 연말 마감 4건 · 23:00 4인 마감 → 23:30 홈비 PDF → 23:40 위즈 검수·드라이브 업로드(2026년 마지막 회차) · 1/1(금) 새해첫날 공휴일 · 07:00 통합 아침 브리핑 → 1/4(월) 10:00 새해 증시 개장 · 1/8(금) D-8 아빠생신💕 · 09:00 제50회 손해사정사 시험 공고 확인</ins></span></div>
+    <div class="cols">
+      <div class="card">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap">
+          <div style="font-size:28px;font-weight:800;letter-spacing:-.03em">-1℃ <span style="font-size:15px;font-weight:700;color:var(--text-2)">흐림</span></div>
+          <div class="tiny">체감 0℃ · 최저 -9 / 최고 3℃ · 습도 80% · 동풍 4km/h</div>
+        </div>
+        <div class="notice" style="margin-top:12px">
+          <span class="n-tag">오늘 마감 4건</span>
+          <div>
+            <b>연말 당일 마감 4건</b> — ① 자동차세 <b>211,290원</b> ② 대한항공 <b>308마일 소멸 · 아시아나 전환</b> ③ <b>18:00 LH 전세임대 접수</b> ④ <b>연금저축·IRP 납입 마감</b>(600만 / 합산 900만원)
+          </div>
+        </div>
+        <div class="notice" style="margin-top:10px">
+          <span class="n-tag" style="background:var(--accent-soft);color:var(--accent)">날씨</span>
+          <div>상도동 <b>-1℃ 흐림</b> · 오후 <b>14~16시 눈 44~53%</b>(일 64%) · 밤 <b>23시 -8℃</b> · 내일 1/1 <b>맑음 -6/-13℃</b> · 관악구 <b>PM10 36 · PM2.5 23 보통</b></div>
+        </div>
+        <div class="notice" style="margin-top:10px">
+          <span class="n-tag" style="background:var(--surface-2);color:var(--text-2)">일정</span>
+          <div>오늘 등록 일정 <b>0건</b>(공휴일 섣달 그믐날) · 차주 <b>1/8(금) D-8</b> — 아빠생신 · 09:00 제50회 손해사정사 시험 공고 확인</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <ul class="sched">
+          <li><span class="when on">12/31 목</span><span class="what"><b>오늘</b> · 일정 0건(공휴일) · 10:30 중국 12월 공식 PMI · 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X) · 18:00 LH 전세임대 접수 · 23:00 4인 마감 → 23:30 홈비 PDF → 23:40 위즈 검수</span></li>
+          <li><span class="when">27.01.01</span><span class="what">새해 첫날(공휴일) · 맑음 -6/-13℃ · 일일시황 블로그 재개(2027년 1월)</span></li>
+          <li><span class="when">27.01.04</span><span class="what">10:00 새해 국내 증시 개장 · 09:00 건설 보통인부 노임 공표 확인</span></li>
+          <li><span class="when">27.01.05</span><span class="what">자동차보험 만기 (D-5)</span></li>
+          <li><span class="when">27.01.08</span><span class="what"><b>아빠생신</b> · 09:00 제50회 신체손해사정사 시험 공고 확인 (D-8)</span></li>
+          <li><span class="when">27.01.17</span><span class="what">Facebook ‘Ah Jun’ 프로필 영구 삭제 예정 (D-17)</span></li>
+          <li><span class="when">27.01.23</span><span class="what">엄마 생신 (D-23)</span></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
+  <!-- 결정 대기 · 미완료 -->
+  <section aria-labelledby="decisions" style="margin-top:20px">
+    <div class="head">
+      <h2 id="decisions">결정 대기 · 미완료</h2>
+      <span class="count">18건</span>
+      <span class="hint">2026-12-31 07:00 기준 · 체크는 이 브라우저에만</span>
+    </div>
+    <div class="card" id="decList">
+
+      <label class="dec">
+        <input type="checkbox" data-key="g1">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">Google 보안·계정 알림 5스레드 (6통) <span class="tag due">확인</span></span>
+          <span class="dec-sub">12/30 18:16~18:32 · <code>msseo0077</code> OTP·패스키 · <code>msseo0077→lifeon7776</code> 복구 연락처 요청 만료 <b>1/6</b> · <code>lifeon7776</code> Mac OS 신규 로그인</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g2">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">Threads(<code>1wife.2baby_ms</code>) 신규 로그인 <span class="tag due">확인</span></span>
+          <span class="dec-sub">12/30 19:13 · Windows Chrome(서울) — 본인 여부 확인</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g3">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">올크레딧 신용조회 알림 — 이틀 연속 <span class="tag due">확인</span></span>
+          <span class="dec-sub">12/29 · 12/30 연속 수신 — 본인 조회 여부 확인</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g4">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">네이버(<code>life****</code>) 본인확인 이메일 변경 <span class="tag due">확인</span></span>
+          <span class="dec-sub">12/29 11:40 · 답변 대기</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g5">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">KT 보상센터 7일째 미회신 <span class="tag due">확인</span></span>
+          <span class="dec-sub">iPhone Air 512GB 분실보상 서류 5종 12/24 11:19:48 발송 · <code>jkb@mobins.co.kr</code> 회신 0건 · 배우자 명의 카드 인정 여부·보상 심사 결과 대기</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g6">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">블로그 "비공개 빼" 의도 확인 <span class="tag new">결정</span></span>
+          <span class="dec-sub">테스트 취소 vs 공개 전환 · 블로그 공개 52건 · 12/31까지 중단, 2027년 1월 재개</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g7">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">삿포로 가족 4인 2027-12-18~25 (EIRUBC · 7박 8일) <span class="tag new">결정</span></span>
+          <span class="dec-sub">호텔 비교 재정리 · 캘린더 등록</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g8">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">주나Market 상세페이지 5인 시안 선택 <span class="tag new">결정</span></span>
+          <span class="dec-sub">Pachat <code>seq=258</code> · 루카리오Z 앞면 중심 5인 시안</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g9">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">두 글자 이름 5종 선택 · 용도 <span class="tag new">결정</span></span>
+          <span class="dec-sub">루민 · 클루 · 세이 · 노바 · 코어</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g10">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">맥미니 FileVault 끔 · 정전 후 자동 시동 확인 <span class="tag warn">확인</span></span>
+          <span class="dec-sub">자동 로그인 켬 · 잠금 화면 안 함 유지 · 정전 후 자동 시동 확인 대기</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g11">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">Ms Notion 복제 <span class="tag new">진행</span></span>
+          <span class="dec-sub">공용 허브·대시보드 → <code>lifeon7776</code> 새 워크스페이스 일원화</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g12">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">서치 <code>lifeon7776</code> Drive 재인증 <span class="tag new">진행</span></span>
+          <span class="dec-sub">재인증 전 직접 업로드 불가 → 홈비·위즈 전달 중</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g13">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">@my5team_bot 봇 토큰 교체 <span class="tag new">진행</span></span>
+          <span class="dec-sub">/revoke 후 재발급</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g14">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">consult-integration-v1.1 실서버 · M6 적용 <span class="tag new">진행</span></span>
+          <span class="dec-sub">실서버 적용 시점 확인 · 회사 NucBox M6 반영</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g15">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">실손 자동작성기 윈도우 재실행 · 배포 <span class="tag warn">대기</span></span>
+          <span class="dec-sub">1~5세대·40개사 자동작성기 배포판 zip(118.1MB) · 윈도우 PC 재실행 확인 · 새 맥미니·MINI HOME 서버 배포 시점</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g16">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">12/30 확인 대기 묶음 — 금융·시험·링크·계정 <span class="tag warn">확인</span></span>
+          <span class="dec-sub">키움예스저축은행 적합성적정성확인서 부본 메일 · 대한항공-아시아나 마일리지 전환 별도 신청(탑승 1:1 · 제휴 1:0.82) · 인스TV 수강 결제(2027 신체손해사정사) · NotebookLM 웹 로그인 고객관리(민감정보 마스킹) · litt.ly 3채널 프로필 링크 · SH 제52차 장기전세 1/14~19 · 청년 매입임대 700호 1/18~20 · 청년안심주택 1,609세대 1/25~27 · 12/27~28 로그인·권한 알림 7건 본인 확인 · 파인 인스타 저장 계정 삭제 여부</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g17">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">태그스타 6성 30종 재고 수량 <span class="tag warn">대기</span></span>
+          <span class="dec-sub">수량 확정 시 품절 해제·판매 개시 · 5성 130종 중 보유 75종(145개)</span>
+        </span>
+      </label>
+
+      <label class="dec">
+        <input type="checkbox" data-key="g18">
+        <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="dec-body">
+          <span class="dec-title">잡코리아 · 고객 메일 · 이관 고객 <span class="tag new">결재</span></span>
+          <span class="dec-sub">잡코리아 유료 공고 결재(88,000원/2일 · 24일째) · 미회신 고객 메일 2건 회신 승인 · 이관 고객 1명 후속 확인</span>
+        </span>
+      </label>
+
+      <div class="dec-foot">
+        <span>결정 대기 18건 · 체크는 이 브라우저에만 저장됩니다</span>
+        <button class="reset" id="reset" type="button">초기화</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5인 역할 -->
   <section class="reorg" aria-labelledby="reorgtitle">
     <div class="rh">
-      <h2 id="reorgtitle">🔄 5인 역할·운영 기준 — 12/28 역할 최종안</h2>
-      <span class="stamp">12/28 13:40 최종 확정 · <del>12/30 23:30 마감 기준 유지(완료 30건 · 진행·보류 15건 · 결정 대기 18건)</del> <ins>12/31 07:00 통합 아침 브리핑 기준 유지(일정 0건 · 연말 마감 4건 · 결정 대기 18건 · 5인 정상)</ins></span>
-      <span class="hint2">대표님 최종 확정("이대로 진행 하고") · 파인(@find1) · <del>골든 SNS 12/28 재개(11:00·17:00 피드+릴스 2개 분리)</del> <del>12/30 18:30 SNS 담당 최종 확정 — 업무용·주나Market SNS 전체(인스타·스레드·X) 2026-12-31부터 골든 전담(11:00·17:00 피드+릴스 2개 분리) · 파인 SNS 직접 게시 제외</del> <ins>12/30 19:17~19:24 확정 — 주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00 · 16:50 SNS 원고 홈비 이관 · 홈비 최종 확인 → 골든 정시 게시 · 자료 2라인(파인 보험·부동산 / 서치 경제·정책·증시 → 홈비 검증) · 파인 잡코리아 제외 · 블로그 비공개 4회 취소</ins> · <del>파인 잡코리아 06:00</del> <ins>파인 잡코리아 제외 · 1번 라인 보험·부동산 · 06:15 10가지 핵심</ins> · <ins>12/30 20:06 — Drive 새 공유 폴더 4개(01_아침피드백_및_보고서 · 02_파인_1번라인_보험부동산 · 03_서치_2번라인_경제정책증시 · 04_주나Market_SNS) · 2026-12-31부터 단일 폴더 저장</ins> · 블로그·일일시황 12/31까지 중단(2027년 1월 재개) · 슬랙 전면 중단(추후 재구축 예정) · 노션(위즈+홈비+골든) + 구글 드라이브만 유지 · <del>12/30 21:17 — 파인·서치 매일 3회(아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전) 정기 제작·Drive 업로드 → 홈비 매 회차 검토·검수</del> \<del>12/30 23:40 일일 마감 — 완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건 · 일일 마무리 레포트 PDF 5쪽 → 「5인 비서 &gt; 2026-12-30」 보관</del> <ins>12/31 07:00 통합 아침 브리핑 — 공휴일 섣달 그믐날 · 양 계정 일정 0건 · 오늘 14~16시 눈(64%) · 1/1 맑음 -6/-13℃ 강추위 · 연말 당일 마감 4건(자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP) · 01_아침피드백_및_보고서/2026-12-31 첫 적용</ins></span>
+      <h2 id="reorgtitle">5인 역할 · 오늘 할 일</h2>
+      <span class="stamp">2026-12-31 07:00 기준 · 5인 정상</span>
     </div>
     <div class="rgrid">
       <div class="rc g1">
         <div class="n">위즈<span>@msseo0077 · 제1 총괄</span></div>
-        <div class="r">대표님 직통 · 최종 검증(2차) · Pachat 공유 마지막 검증</div>
+        <div class="r">통합 브리핑 · 총괄 검증 · 블로그 최종 검증</div>
         <ul>
-          <li><b>07:00 통합 아침 브리핑</b> — 취합·2차 최종 검증·PDF/드라이브·관제판·미니앱 최신화 후 <b>요약본 홈비 전달</b>(대표님 위즈 채팅 직접 발송 중지)</li>
-          <li><b>최종 검증(2차) → Pachat 공유 마지막 검증</b></li>
-          <li><b>Pachat 연결·외부 작업 공유 전담</b> — 원더픽 40종 지니(Pachat) 전달</li>
-          <li>재무·알파·개인 일정 · 개인용 SNS(<code>@1wife.2baby_ms</code>)</li>
-          <li><b>노션 정본·이관 주도</b> · 노션 기록(복제 전 <code>Ms Notion</code> 병행)</li>
+          <li><b>07:00 통합 아침 브리핑</b> — 취합·2차 최종 검증 → 요약본 홈비 전달 · 관제판·미니앱 최신화</li>
+          <li>최종 검증(2차) · Pachat 공유 마지막 검증 · 개인용 SNS · 노션 정본·이관 주도</li>
+          <li><b>블로그 최종 검증</b> — 정규 공개 12/31까지 중단, 2027-01-01 재개 예정</li>
         </ul>
       </div>
       <div class="rc g2">
         <div class="n">홈비<span>@homewith · 제2 총괄</span></div>
-        <div class="r">자택·생활 · 집 PC/서버 · 1차 검증 · SNS 이미지·영상·프렌다</div>
+        <div class="r">2차 총괄 · 자료 검수 · 주나Market 원고 제작 · 텔레그램/노션 발송</div>
         <ul>
-          <li><b>06:00 아침 보고 초안 → 노션 <code>☀️ 아침 보고</code> 게시</b>(골든에서 이관 · <code>action.md</code> 반영 완료)</li>
-          <li><b>07:00 통합 아침 브리핑 텔레그램(<code>@my5team_bot</code>) 대표님 발송 + 노션 반영</b> — 위즈에게 전달받은 요약본</li>
-          <li>자택·생활 · 집 PC/서버 관리 · <b>1차 검증</b></li>
-          <li><b>23:30 마감 취합 PDF · 드라이브 업로드</b></li>
-          <li><b>SNS 이미지·영상 제작 · 프렌다 총괄</b></li>
-          <li><ins><b>주나Market 익일 SNS·유튜브 원고 기획·제작 이관(서치 → 홈비 · 12/31분 수령 완료 · 2027-01-01분부터)</b> · 주나Market(11:00·16:00) + 업무용(07:00·12:00·17:00) <b>원고·수치·미디어 전건 최종 확인 후 골든 전달</b> · <b>자료 제작 2라인 검증·검토 전담</b></ins></li>
-          <li><ins><b>파인·서치 매일 3회 업로드 자료 검토·검수(12/30 21:17)</b> — 아침 <b>06:30</b> 전 · 점심 <b>11:30</b> 전 · 저녁 <b>16:30</b> 전 각 회차 <code>02_파인_1번라인_보험부동산/YYYY-MM-DD/</code> · <code>03_서치_2번라인_경제정책증시/YYYY-MM-DD/</code> 업로드 자료의 <b>수치·출처·규격·오타 검토·검수 전담</b>(문제 있는지 다시 한번 더 확인)</ins></li>
-          <li>노션 기록(밤 직접 보고 생략 → 익일 07:00 합산)</li>
+          <li><b>06:00 아침 보고</b> → 노션 ☀️ 아침 보고 게시</li>
+          <li><b>07:00 통합 아침 브리핑</b> — 텔레그램(@my5team_bot) 발송 + 노션 반영</li>
+          <li>1번/2번 라인 자료 검수 · 주나Market 원고 제작 · 23:30 마감 취합 PDF</li>
         </ul>
       </div>
       <div class="rc g3">
         <div class="n">골든<span>@lifeon7776 · 업무폰</span></div>
-        <div class="r">보험 실무 · 업무용·주나Market SNS 전체(12/31부터) · 제미나이 노트북</div>
+        <div class="r">오늘부터 업무용·주나Market SNS 전담 · 보험 고객 실무 · 2027 손해사정사</div>
         <ul>
-          <li><b>보험 고객·청구·계약·만기 실무</b> · 조회카드·계산기 · <b>2027 손해사정사 시험 관리</b></li>
-          <li><del><b>업무용(@lifeon7776) + 주나Market(@junamarket24) SNS 전담</b> — <b>12/28 재개: 11:00 · 17:00, 피드+릴스 2개 분리</b></del> <del><b>업무용(@lifeon7776) + 주나Market(@junamarket24) SNS 전체(인스타 · 스레드 · X) 전담</b> — <b>2026-12-31(목)부터 골든 단독 게시</b> · 11:00 · 17:00 피드+릴스 2개 분리 유지 · 파인과 중복 게시 금지</del> <ins><b>업무용(@lifeon7776) + 주나Market(@junamarket24) SNS 전체(인스타 · 스레드 · X) 전담</b> — <b>2026-12-31(목)부터 골든 단독 게시</b> · <b>주나Market 11:00 · 16:00 / 업무용 07:00 · 12:00 · 17:00</b>(피드+릴스 2개 분리 · 업무용 3회는 2027년 1월 블로그 재개 시 적용) · <b>홈비 최종 확인본 정시 게시·링크 회신만 전담</b> · 파인과 중복 게시 금지</ins></li>
-          <li><b>제미나이 노트북(NotebookLM) 웹 로그인 고객관리</b> — 민감정보 마스킹</li>
-          <li><b>23:00 텍스트 마감</b></li>
+          <li><b>오늘 게시</b> — 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</li>
+          <li>스마트스토어 방문 <b>3,736(+22)</b> · 오늘 2 · 판매중 75 / 품절 125</li>
+          <li>보험 고객·청구·계약·만기 실무 · NotebookLM 웹 로그인 고객관리 · 23:00 텍스트 마감</li>
         </ul>
       </div>
       <div class="rc g4">
-        <div class="n">파인<span>@find1 · A17 1호기</span></div>
-        <div class="r">보험 리서치 · 고객·영업용 자료 제작 전담 · SNS 직접 게시 제외(12/31부터)</div>
+        <div class="n">파인<span>@find1 · 1번 라인</span></div>
+        <div class="r">보험·부동산 제작 전담 · 06:25 / 11:25 / 16:25</div>
         <ul>
-          <li><ins><b>매일 3회 정기 제작·Drive 업로드(12/30 21:17)</b> — 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전 1번 라인(보험·부동산) 자료(카드뉴스·1p 이미지·HTML) → <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a> <code>YYYY-MM-DD/</code> 업로드 → <b>홈비 매 회차 검수</b></ins></li>
-          <li><b>보험 리서치 전담</b> — 약관·개정·상품 비교</li>
-          <li><b>고객·영업용 자료 제작 전담</b></li>
-          <li><b>채용(리쿠) 잡코리아 점검 시각 05:15 → 06:00 변경</b></li>
-          <li><b>23:00대 텍스트 마감</b> · 노션 제외</li>
-          <li>스마트스토어 보류 · <del>인스타 접속 중단(스레드 <code>@junamarket24</code> 복구 세션만 유지)</del> <del>SNS 직접 게시 제외 — 업무용·주나Market SNS 전체(인스타·스레드·X)는 2026-12-31부터 골든 전담 · 오늘(12/30) 미게시 스레드 4건만 일회성 소급 게시</del> <ins>SNS 직접 게시 제외 — 업무용·주나Market SNS 전체(인스타·스레드·X)는 2026-12-31부터 골든 전담 · 오늘(12/30) 미게시 스레드 4건(3-2-006~009)은 <b>18:44 예외 소급 게시 완료(오류 0건)</b> → 12/31부터 골든 전담 전환 · <b>1번 라인: 보험·부동산 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML) · <b>잡코리아 점검 제외</b> · <b>06:15 보험·부동산 10가지 핵심 피드백(12/31~)</b></ins></li>
+          <li><b>06:15 보험 5 + 부동산 5</b> 핵심 피드백</li>
+          <li>1번 라인 제작물 <b>06:25 / 11:25 / 16:25</b> → 홈비 검수</li>
+          <li>SNS 직접 게시 제외 · 잡코리아 제외 · 23:00대 텍스트 마감</li>
         </ul>
       </div>
       <div class="rc g5">
-        <div class="n">서치<span>@seochi1 · A17 2호기</span></div>
-        <div class="r">증시·시황 · 일반 트렌드 · 정책 리서치 (보험·금융 개정·교육 제외)</div>
+        <div class="n">서치<span>@seochi1 · 2번 라인</span></div>
+        <div class="r">경제·정책·증시 제작 전담 · 06:15 / 11:00 / 16:00</div>
         <ul>
-          <li><b>증시·시황·일반 트렌드·정책 리서치</b> — 보험·금융 개정·교육 제외</li>
-          <li><ins><b>매일 3회 정기 제작·Drive 업로드(12/30 21:17)</b> — 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전 2번 라인(경제·정책·증시) 자료(카드뉴스·1p 이미지·HTML) → <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a> <code>YYYY-MM-DD/</code> 업로드 → <b>홈비 매 회차 검수</b></ins></li>
-          <li><b>블로그·카드뉴스 원고</b> · <del>주나Market SNS 기획 — 16:50 작성 → 18:00 전 전달</del> <ins>주나Market SNS 기획 → 홈비 이관(12/31분 인수인계 완료 · 2027-01-01분부터 홈비 제작) · <b>2번 라인: 경제·정책·증시 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML) · 06:15 미·중 증시 10가지 핵심 피드백</ins></li>
-          <li><b>블로그·일일시황 12/31까지 중단</b> — 2027년 1월 재개</li>
-          <li><b>23:20 텍스트 마감</b> · 노션 제외</li>
+          <li><b>06:15 미국 4 + 한국 4 + 중국/거시 2</b> 핵심 피드백</li>
+          <li>2번 라인 제작물 <b>06:15 / 11:00 / 16:00</b> → 홈비 검수</li>
+          <li>일일시황 블로그 12/31까지 중단(2027년 1월 재개) · 23:20 텍스트 마감</li>
         </ul>
       </div>
     </div>
-    <div class="rmoves">
-      <span class="rmove">공통업무 <i>매일 아침 보고 · 23:00대 마감 텍스트 보고(홈비 전달) · 호칭 대표님 · 사실·출처 검증 · 민감정보 외부 노출 금지</i></span>
-      <span class="rmove">기록 <i>슬랙 전면 중단(추후 재구축 예정) · 노션(위즈+홈비+골든, 파인·서치 제외) + 구글 드라이브</i></span>
-      <span class="rmove">드라이브 폴더 구조 <i><del>00. AI 비서 팀 보고서 &gt; 5인 비서/{YYYY-MM-DD} · 블로그관리 비서</del> <ins>2026-12-31부터 00. AI 비서 팀 보고서 하위 새 공유 폴더 4개 중 해당하는 한 곳에만 저장(중복 업로드 금지) — <a href="https://drive.google.com/drive/folders/1jrKyNYnh_n4DV_4Tcv9JKzdWPFEaBHXu" target="_blank" rel="noopener">01_아침피드백_및_보고서</a>(1jrKyNYnh_n4DV_4Tcv9JKzdWPFEaBHXu · 06:15 각 10가지 · 07:00 통합 브리핑 PDF · 23:30 마무리 레포트 PDF · YYYY-MM-DD/ 하위) · <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a>(1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb · 파인 카드뉴스·1p 이미지·HTML 홈비 검증본) · <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a>(1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk · 서치 카드뉴스·1p 이미지·HTML 홈비 검증본) · <a href="https://drive.google.com/drive/folders/1-nBDs2DiRLAmT8Kpo6IzaNEgignxLZyV" target="_blank" rel="noopener">04_주나Market_SNS</a>(1-nBDs2DiRLAmT8Kpo6IzaNEgignxLZyV · 홈비 최종 확인 원고·카드·영상 골든 게시용) · 기존 5인 비서(1gxj4t--nYtGnzaR5os5JjBrunyYony62)·블로그관리 비서(1iUxxU-rPMx-Q7CjrJxOCq8Goq7aruvE_) 폴더·자료 보존 · 위즈 07:00/23:40 업로드 경로 12/31 실행분부터 01_아침피드백_및_보고서로 전환(12/30 23:40 마감분은 5인 비서/2026-12-30 유지)</ins></i></span>
-      <span class="rmove">위즈 <i>07:00 아침 브리핑 대표님 직접 발송 중지(요약본 홈비 전달) · 최종 검증(2차) → Pachat 공유 마지막 검증 · Pachat 연결·외부 작업 공유 전담 · 노션 정본·이관 주도</i></span>
-      <span class="rmove">홈비 <i>06:00 아침 보고 초안 → 노션 ☀️ 아침 보고 게시 · 1차 검증 · 07:00 통합 아침 브리핑 텔레그램(@my5team_bot) 발송 + 노션 반영 · 23:30 마감 취합 PDF·드라이브 업로드 · <ins>주나Market SNS 원고 기획·제작(2027-01-01분부터 · 16:50) · 원고·수치·미디어 전건 최종 확인 후 골든 전달 · 자료 2라인 검증·검토</ins> · <ins>파인·서치 매일 3회(아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전) 업로드 자료 매 회차 수치·출처·규격·오타 검토·검수</ins></i></span>
-      <span class="rmove">골든 <i>SNS 전체 전담 2026-12-31부터(인스타·스레드·X, <del>11:00·17:00</del> <ins>주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00</ins> 피드+릴스 2개 분리 · <ins>홈비 최종 확인본 정시 게시·링크 회신만</ins>) · NotebookLM 웹 로그인 고객관리 · 23:00 텍스트 마감</i></span>
-      <span class="rmove">파인 <i>보험 리서치·자료 제작 전담 · SNS 직접 게시 제외(2026-12-31부터 · <ins>오늘 미게시 스레드 4건 18:44 소급 게시 완료(오류 0건)</ins>) · <del>잡코리아 05:15 → 06:00</del> <ins>잡코리아 제외 · 1번 라인 보험·부동산 자료 제작 전담 · 06:15 보험·부동산 10가지 핵심 피드백</ins> · 23:00대 마감 · 노션 제외 · <ins>매일 3회(아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전) 1번 라인 보험·부동산 자료 제작 → 02_파인_1번라인_보험부동산/YYYY-MM-DD/ 업로드 → 홈비 검수</ins></i></span>
-      <span class="rmove">서치 <i>보험·금융 개정·교육 제외 · <del>16:50 작성 → 18:00 전 전달</del> <ins>SNS 원고 기획 → 홈비 이관 · 2번 라인 경제·정책·증시 자료 제작 전담 · 06:15 미·중 증시 10가지 핵심 피드백</ins> · 블로그 12/31까지 중단 · 23:20 마감 · 노션 제외 · <ins>매일 3회(아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전) 2번 라인 경제·정책·증시 자료 제작 → 03_서치_2번라인_경제정책증시/YYYY-MM-DD/ 업로드 → 홈비 검수</ins></i></span>
-    </div>
-    <div class="sflow" role="note" aria-label="5인 하루 시간표">
-      <span class="lb2">시간표</span>
-      <span class="st"><b>06:00</b> <del>파인 잡코리아 점검 ·</del> 홈비 아침 보고 초안 → 노션 <code>☀️ 아침 보고</code> · <ins>06:15 파인 보험·부동산 10가지 핵심 피드백 + 서치 미·중 증시 10가지 핵심 피드백(미국 4 + 한국 4 + 중국·거시/정책 2 · 12/31~)</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>07:00</b> 위즈 통합 아침 브리핑 취합·2차 최종 검증·PDF/드라이브·관제판·미니앱 최신화 → 요약본 홈비 전달 → 홈비 텔레그램(<code>@my5team_bot</code>) 대표님 발송 + 노션 반영</span>
-      <span class="ar2">→</span>
-      <span class="st"><del><b>11:00 · 17:00</b> 골든 업무용·주나Market SNS(피드+릴스 2개 분리)</del> <ins><b>주나Market 11:00 · 16:00 / 업무용 07:00 · 12:00 · 17:00</b> 홈비 최종 확인 → 골든 정시 게시(피드+릴스 2개 분리)</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><del><b>16:50 → 18:00 전</b> 서치 주나Market SNS 기획 전달</del> <ins><b>16:50</b> 홈비 주나Market SNS 원고 기획·제작(2027-01-01분부터 · 12/31분 인수인계 완료)</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>23:00</b> 골든·파인 텍스트 마감 → <b>23:20</b> 서치 → <b>23:30</b> 홈비 취합 PDF·드라이브 업로드 → 익일 <b>07:00</b> 통합 아침 브리핑</span>
-    </div>
-    <div class="sflow" role="note" aria-label="보험 리서치·자료 제작 흐름">
-      <span class="lb2">보험 자료</span>
-      <span class="st"><b>파인</b> 보험 리서치 전담 · 고객·영업용 자료 제작 전담</span>
-      <span class="ar2">→</span>
-      <span class="st"><b>골든</b> 보험 고객·청구·계약·만기 실무 · 조회카드·계산기</span>
-      <span class="ar2">→</span>
-      <span class="st"><b>위즈</b> 최종 검증(2차) → Pachat 공유 마지막 검증</span>
-    </div>
-    <div class="sflow" role="note" aria-label="주나Market 운영 흐름">
-      <span class="lb2" style="background:var(--red)">주나Market</span>
-      <span class="st"><del><b>서치</b> SNS 기획 16:50 작성 → 18:00 전 전달</del> <ins><b>홈비</b> SNS 원고 기획·제작(16:50 · 2027-01-01분부터) → 원고·수치·미디어 전건 최종 확인</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>홈비</b> SNS 이미지·영상 제작 · 프렌다 총괄 <ins>· 자료 2라인 검증·검토</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>골든</b> <del>업무용·주나Market SNS 11:00·17:00 게시(피드+릴스 2개 분리)</del> <ins>주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00 정시 게시·링크 회신(피드+릴스 2개 분리)</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>파인</b> 스마트스토어 보류 · <del>스레드 <code>@junamarket24</code> 복구 세션만 유지</del> <ins>SNS 직접 게시 제외(12/31부터) — 오늘 미게시 스레드 4건은 18:44 예외 소급 게시 완료(오류 0건) → 12/31부터 골든 전담</ins></span>
-    </div>
-    <div class="sflow" role="note" aria-label="파인·서치 매일 3회 제작·홈비 검수 흐름">
-      <span class="lb2">자료 3회</span>
-      <span class="st"><ins><b>아침 06:30 전</b> · <b>점심 11:30 전</b> · <b>저녁 16:30 전</b> — 파인(1번 라인 보험·부동산) → <code>02_파인_1번라인_보험부동산/YYYY-MM-DD/</code> · 서치(2번 라인 경제·정책·증시) → <code>03_서치_2번라인_경제정책증시/YYYY-MM-DD/</code> 매일 3회 업로드(07:00·12:00·17:00 업무용 게시 30분 전)</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><ins><b>홈비(@homewith)</b> 매 회차 업로드 자료 <b>수치·출처·규격·오타 검토·검수</b> — 문제 있는지 다시 한번 더 확인</ins></span>
-    </div>
-    <p class="rnote">대표님이 최종 확정("이대로 진행 하고")하신 <b>2026-12-28 5인 비서진 역할 최종안</b>입니다. <b>위즈(@msseo0077)</b>는 07:00 통합 아침 브리핑을 취합·2차 최종 검증·PDF/드라이브·관제판·미니앱 최신화까지 마친 뒤 <b>요약본을 홈비에게 전달</b>만 하고(대표님 위즈 채팅으로의 직접 발송은 중지), <b>홈비(@homewith)</b>가 그 통합 아침 브리핑을 <b>텔레그램(<code>@my5team_bot</code>)으로 대표님께 발송 + 노션 반영</b>합니다. 위즈는 <b>최종 검증(2차) → Pachat 공유 마지막 검증</b>, <b>Pachat 연결·외부 작업 공유 전담</b>(원더픽 40종 지니 전달), 재무·알파·개인 일정, 개인용 SNS(<code>@1wife.2baby_ms</code>), <b>노션 정본·이관 주도</b>를 맡습니다. <b>홈비(@homewith)</b>는 자택·생활·집 PC/서버 관리, <b>06:00 아침 보고 초안 → 노션 <code>☀️ 아침 보고</code> 게시</b>(골든에서 이관), 1차 검증, <b>07:00 통합 아침 브리핑 텔레그램(<code>@my5team_bot</code>) 대표님 발송 + 노션 반영</b>, <b>23:30 마감 취합 PDF·드라이브 업로드</b>, SNS 이미지·영상 제작·프렌다 총괄을 맡습니다. <b>골든(@lifeon7776)</b>은 보험 고객·청구·계약·만기 실무(조회카드·계산기)와 2027 손해사정사 시험 관리, <del>업무용(@lifeon7776)+주나Market(@junamarket24) SNS 전담(12/28 재개: 11:00·17:00, 피드+릴스 2개 분리)</del> <ins><b>업무용(@lifeon7776)+주나Market(@junamarket24) SNS 전체(인스타·스레드·X) 전담 — 2026-12-31부터 골든 단독 게시(11:00·17:00, 피드+릴스 2개 분리)</b></ins>, <b>제미나이 노트북(NotebookLM) 웹 로그인 고객관리</b>(민감정보 마스킹), 23:00 텍스트 마감을 맡습니다. <b>파인(@find1)</b>은 보험 리서치와 고객·영업용 자료 제작을 전담하고 채용(리쿠) 잡코리아 점검 시각을 <b>05:15 → 06:00</b>으로 옮기며 23:00대 텍스트 마감, 노션 제외, 스마트스토어 보류, <del>인스타 접속 중단</del> <ins>SNS 직접 게시 제외(2026-12-31부터 · 오늘 12/30 미게시 스레드 4건만 일회성 소급 게시)</ins>을 유지합니다. <b>서치(@seochi1)</b>는 증시·시황·일반 트렌드·정책 리서치(보험·금융 개정·교육 제외)와 블로그·카드뉴스 원고·<del>주나Market SNS 기획(<b>16:50 작성 → 18:00 전 전달</b>)</del> <ins>2번 라인 경제·정책·증시 자료 제작 전담(SNS 원고 기획은 2027-01-01분부터 홈비 이관 · 06:15 아침 10가지 핵심 피드백 = 미국 4 + 한국 4 + 중국·거시/정책 2)</ins>을 맡고, <b>블로그·일일시황은 12/31까지 중단 후 2027년 1월 재개</b>하며 23:20 텍스트 마감, 노션에서 제외됩니다. <b>공통업무</b>는 매일 아침 보고 · 23:00대 마감 텍스트 보고(홈비 전달), 호칭 <code>대표님</code>, 사실·출처 검증, 민감정보 외부 노출 금지이며 기록은 <b>노션(위즈+홈비+골든) + 구글 드라이브</b>만 유지하며, 슬랙은 전면 중단(추후 재구축 예정)입니다. 노션 정본·이관은 위즈가 주도하고 <code>Ms Notion</code> 공용 허브·대시보드는 복제 전까지 병행합니다. 주나Market 스마트스토어는 <b>계속 보류</b>입니다. <ins><b>2026-12-30 18:30 추가 확정</b> — 대표님 확정("앞으로 sns는 전체 골든이 담당 골든 핸드폰이 업무 주나마켓 다 관리가 되")에 따라 업무용·주나Market SNS <b>전체(인스타·스레드·X)</b>를 <b>2026-12-31(목)부터 골든(@lifeon7776)이 업무폰에서 단독 전담</b>하고, <b>파인(@find1)은 <code>@junamarket24</code> 스레드 포함 SNS 직접 게시에서 제외</b>됩니다. 위즈 개인용(<code>@1wife.2baby_ms</code>)은 <b>기존대로 위즈 유지</b>(변경 없음)입니다. 전환 경과로 미게시 스레드 4건(3-2-006 루카리오 · 3-2-007 한카리아스 · 3-2-008 미끄래곤 · 3-2-009 히스이 조로아크)은 현재 세션이 있는 <b>파인이 오늘(12/30) 일회성으로 마무리 소급 게시</b>하며, 12/31부터는 골든 단독입니다(중복 방지 안내 완료).</ins> <ins><b>2026-12-30 19:17~19:24 추가 확정</b> — <b>주나Market(@junamarket24) 매일 11:00 · 16:00</b>(기존 17:00 → 16:00) · <b>업무용(@lifeon7776) 매일 07:00 · 12:00 · 17:00</b>(2회 → 3회 체제, 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용). 오늘 미게시 스레드 4건은 파인이 <b>18:44 예외 소급 게시 완료(오류 0건)</b>했고 12/31부터 골든 전담입니다. <b>16:50 익일 주나Market SNS·유튜브 원고 기획·제작</b>은 대표님 결정(&quot;서치는 인수인계해&quot;, &quot;홈비가 집에서 제작하자&quot;)으로 <b>서치 → 홈비(@homewith)로 이관</b>(12/31분 홈비 수령 완료 · 2027-01-01분부터 홈비 제작 · 시간표 11:00 · 16:00). 대표님 원문(&quot;주나마켓이랑 업무용 홈비가 다 확인하고 골든이 올리는거야&quot;)대로 <b>홈비가 원고·수치·미디어 전건 최종 확인 후 골든에 전달</b>하고, <b>골든은 넘겨받은 최종본 정시 게시·링크 회신만 전담</b>합니다. 대표님 원문(&quot;응 전달해 앞으로 파인이랑 서치는 자료를 제작 전담으로 갈꺼고 홈비가 그부분을 검증검토 할꺼야&quot;)대로 <b>자료 제작 2라인 체제</b> — <b>1번 라인 파인 = 보험·부동산 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML) · <b>2번 라인 서치 = 경제·정책·증시 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML) · <b>홈비 = 두 라인 검증·검토 전담</b> · <b>골든 = 검증 끝난 최종본 게시 전담</b>. 대표님 원문(&quot;파인 잡코리아 빼&quot;)대로 파인의 매일 06:00 잡코리아(리쿠·채용) 점검은 제외하고 1번 라인에만 집중합니다. 대표님 원문(&quot;블로그 비공개 빼&quot;)대로 남은 블로그 Pachat 비공개 테스트 4회는 전부 취소·중단(12/30 20:20 · 12/31 06:15 · 16:25 · 20:20 해제 완료)합니다. 대표님 원문(&quot;서치 하고 동일하게 10가지 핵심으로 하자&quot;)대로 <b>파인이 매일 06:15 아침 보험·부동산 10가지 핵심 피드백</b>(보험 5 + 부동산 5 · 공식 출처·활용 포인트 포함 → 홈비 1차 검증 후 위즈 07:00 통합 브리핑 합산)을 신설합니다(서치 06:15 미·중 증시 10가지 핵심 피드백과 10건 대칭 구조 · 12/31(목) 아침부터 적용).</ins> <ins><b>2026-12-30 20:06 공유 폴더 구조 개편</b> — 대표님 승인으로 <code>00. AI 비서 팀 보고서</code> 하위에 새 공유 폴더 4개 신설(<code>01_아침피드백_및_보고서</code> · <code>02_파인_1번라인_보험부동산</code> · <code>03_서치_2번라인_경제정책증시</code> · <code>04_주나Market_SNS</code>) · <b>2026-12-31부터 단일 폴더 저장 원칙</b>(같은 파일 중복 업로드 금지) · 기존 <code>5인 비서</code>·<code>블로그관리 비서</code> 폴더·자료는 보존 · 위즈 스케줄 업로드 경로는 2026-12-31 실행분부터 <code>01_아침피드백_및_보고서/{YYYY-MM-DD}</code>(2026-12-30 23:40 마감분은 기존 <code>5인 비서 &gt; 2026-12-30</code> 유지).</ins> <ins><b>2026-12-30 21:17 파인·서치 매일 3회 제작·홈비 검수</b> — 대표님 원문(&quot;파인이랑 서치는 항상 매일 아침 점심 저녁에 위에서 말한 자료들을 만들고 그 자료들을 드라이브에 올리도록해 그리고 그자료들은 홈비가 검토 검수 하여서 문제 있는지 다시 한번 더 확인하고&quot;) → <b>파인(@find1)</b> 1번 라인(보험·부동산) → <code>02_파인_1번라인_보험부동산/YYYY-MM-DD/</code> · <b>서치(@seochi1)</b> 2번 라인(경제·정책·증시) → <code>03_서치_2번라인_경제정책증시/YYYY-MM-DD/</code>로 <b>매일 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전</b>(홈비 권장안 · 07:00·12:00·17:00 업무용 게시 30분 전) 정기 제작·업로드 · <b>홈비(@homewith)가 매 회차 수치·출처·규격·오타 검토·검수</b>(문제 있는지 다시 한번 더 확인).</ins></p>
-  </section>
-
-  <!-- SNS 3축 운영 기준 · 네이버 블로그 -->
-  <section class="reorg" aria-labelledby="snstitle">
-    <div class="rh">
-      <h2 id="snstitle">🔁 SNS 3축 운영 기준 · 네이버 블로그</h2>
-      <span class="stamp">12/12 18:53 확정 · 12/28 13:40 최종안 기준 · <del>12/30 18:30 SNS 담당 최종 확정</del> <ins>12/30 19:17~19:24 SNS 확정 시간표 · 16:50 원고 홈비 이관 · 자료 2라인</ins></span>
-      <span class="hint2"><del>골든 SNS 12/28 재개(11:00·17:00 피드+릴스 2개 분리)</del> <del>12/30 18:30 SNS 담당 최종 확정 — 업무용·주나Market SNS 전체(인스타·스레드·X) 2026-12-31부터 골든 전담 · 파인 SNS 직접 게시 제외</del> <ins>12/30 19:17~19:24 확정 — 주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00 · 16:50 SNS 원고 홈비 이관 · 홈비 최종 확인 → 골든 정시 게시</ins> · 일일시황 블로그 12/31까지 중단(2027년 1월 재개) · 스마트스토어 계속 보류 · 블로그 공개 52건 · <del>12/29 주나Market 인스타 2회차 게시 완료 — 3-2-006 루카리오(11:26 피드·11:47 릴스) · 3-2-007 한카리아스(17:13 피드·17:16 릴스) → 게시물 34→38 · 릴스 17→19 · 보안 경고·캡차 0건 · Pachat 오전판 긴글 06:38·짧은글 08:10 비공개 발행</del> <ins>12/29 3편 블로그 테스트 전부 최종 PASS(04:07) · 12/30~31 중단 유지 · 인스타 @junamarket24 게시물 38 · 릴스 19 · 방문 3,714(+19) · 판매중 75/품절 125 · 오늘 11:00 3-2-008 미끄래곤 · 17:00 3-2-009 히스이 조로아크(미디어 미수령)</ins></span>
-    </div>
-    <div class="rgrid sns3">
-      <div class="rc g1">
-        <div class="n">① 개인용<span>위즈 @msseo0077</span></div>
-        <div class="r">3종 연결 완료 · 정기 루틴 없음</div>
-        <ul>
-          <li>인스타그램 · 스레드 <b>@1wife.2baby_ms</b> · X <b>@msseo0077</b> <ins>— 2026-12-30 재확인: 개인용은 위즈 유지(변경 없음)</ins></li>
-          <li>대표님이 원하실 때 가족 여행 소재로 수시 업로드</li>
-          <li>이미지·썸네일은 필요할 때 홈비 제작</li>
-        </ul>
-      </div>
-      <div class="rc g3">
-        <div class="n">② 업무용<span>골든 @lifeon7776</span></div>
-        <div class="r"><del>12/28 재개</del> <ins>12/31부터 골든 단독</ins> · <del>11:00 · 17:00</del> <ins>07:00 · 12:00 · 17:00(3회 체제 · 2027년 1월 블로그 재개 시 적용)</ins> · 피드+릴스 2개 분리</div>
-        <ul>
-          <li>인스타그램 · X · 스레드 모두 <b>@lifeon7776</b></li>
-          <li><del><b>12/28(월) 재개</b> — <b>11:00 · 17:00</b> 하루 2회, <b>피드+릴스 2개 분리</b> 업로드</del> <ins><b>12/30 19:17 확정 시간표</b> — <b>매일 07:00 · 12:00 · 17:00</b> 하루 3회 체제(기존 2회), <b>피드+릴스 2개 분리</b> 업로드 · 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용 · 홈비 최종 확인 후 골든 정시 게시·링크 회신</ins></li>
-          <li>블로그 연동 시황 SNS는 검증된 원고가 있을 때만 — 일일시황 블로그는 <b>12/31까지 중단</b>(2027년 1월 재개)</li>
-          <li>슬랙 전면 중단(추후 재구축 예정)</li>
-        </ul>
-      </div>
-      <div class="rc g4">
-        <div class="n">③ 주나마켓용<span>골든 @junamarket24 · 구 명칭 → 파인 · 12/31부터 골든 단독</span></div>
-        <div class="r"><del>12/28 재개</del> <ins>12/31부터 골든 단독</ins> · <del>11:00 · 17:00</del> <ins>11:00 · 16:00(17:00 → 16:00)</ins> · 피드+릴스 2개 분리</div>
-        <ul>
-          <li><del><b>골든 전담</b> — 업무용(@lifeon7776) + 주나Market(@junamarket24) SNS · <b>12/28(월) 재개 11:00·17:00, 피드+릴스 2개 분리</b></del> <del><b>골든 단독 전담(2026-12-31부터)</b> — 업무용(@lifeon7776) + 주나Market(@junamarket24) SNS 전체(인스타·스레드·X) · 11:00·17:00, 피드+릴스 2개 분리 유지</del> <ins><b>골든 단독 전담(2026-12-31부터)</b> — 업무용(@lifeon7776) + 주나Market(@junamarket24) SNS 전체(인스타·스레드·X) · <b>주나Market 매일 11:00 · 16:00</b>(17:00 → 16:00) · 피드+릴스 2개 분리 유지 · <b>홈비 최종 확인본 정시 게시</b></ins></li>
-          <li>포켓몬 프렌다 정규 ★5 130종 역순(12/14~1/26 44일치)</li>
-          <li><b>12/28 게시 완료(확정 규격)</b> — 잘못 올린 4건 삭제(34 → 30) 후 2-5-005 다크라이(19:57 피드 · 20:01 릴스) · 2-5-006 메가니움(20:15 피드 · 20:20 릴스) 재게시 → 게시물 30 → 34 · 릴스 17 → 15 → 17</li>
-          <li><del><b>12/29 2회차 게시 완료 — 3-2-006 루카리오(피드 11:26 · 릴스 11:47) · 3-2-007 한카리아스(피드 17:13 · 릴스 17:16) → 게시물 34 → 38 · 릴스 17 → 19 · 보안 경고·캡차 0건</b> · 다음 12/30 11:00 3-2-008 미끄래곤 · 17:00 3-2-009 히스이 조로아크(미디어 미수령)</del> <ins><b>12/29 2회차 게시 완료 — 게시물 34 → 38 · 릴스 17 → 19 · 보안 경고·캡차 0건</b> · <b>오늘 12/30 11:00 3-2-008 미끄래곤</b>(파인 수정본 스피드 4/5 포함 5종 + 공통 4컷 + 서치 최종 원고 확보 → 정시 게시 대기) · <b>17:00 3-2-009 히스이 조로아크</b>(서치 원고 수령 · <b>미디어 파일 미수령</b>) · <b>18:44 스레드 4건(3-2-006~009) 예외 소급 게시 완료(오류 0건)</b></ins></li>
-          <li><b>파인</b> — <del>인스타 접속 중단 · 스레드 @junamarket24 복구 세션만 유지</del> <del>인스타·스레드·X SNS 직접 게시 제외(2026-12-31부터 · 오늘 12/30 미게시 스레드 4건만 일회성 소급 게시)</del> <ins>인스타·스레드·X SNS 직접 게시 제외(2026-12-31부터) · 오늘 12/30 미게시 스레드 4건 <b>18:44 예외 소급 게시 완료(오류 0건)</b> → 12/31부터 골든 전담 · 잡코리아 제외 · 1번 라인(보험·부동산 자료 제작 전담)</ins> · 스마트스토어 보류</li>
-          <li><b>주나Market 스마트스토어 계속 보류</b> — <del>방문 3,695(+18) · 판매중 75·품절 125(원더픽 40종 품절) · 신규 주문 0건</del> <ins>방문 3,714(+19) · 오늘 2 · 관심고객 0 · 판매중 75·품절 125(원더픽 40종 품절) · 신규 주문 0건</ins></li>
-        </ul>
-      </div>
-    </div>
-    <div class="sflow">
-      <span class="lb2">일일 제작</span>
-      <span class="st"><del><b>서치</b> 주나Market SNS 기획 16:50 작성</del> <ins><b>홈비</b> 주나Market SNS 원고 기획·제작 16:50(2027-01-01분부터)</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><del><b>18:00 전</b> 전달</del> <ins><b>원고·수치·미디어 전건 최종 확인</b></ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>홈비</b> SNS 이미지·영상 제작 · 프렌다 총괄 <ins>· 자료 2라인 검증·검토</ins></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>골든</b> <del>11:00 · 17:00 업로드(피드+릴스 2개 분리)</del> <ins>주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00 정시 게시·링크 회신(피드+릴스 2개 분리)</ins> — 2026-12-31부터 SNS 전체 단독</span>
-    </div>
-    <div class="sflow">
-      <span class="lb2">블로그</span>
-      <span class="st"><b>서치</b> 평일 06:25 · 오후 · 20:03 원고·카드뉴스</span>
-      <span class="ar2">→</span>
-      <span class="st"><b>홈비·위즈</b> 검수</span>
-      <span class="ar2">→</span>
-      <span class="st"><b>골든</b> 업무폰 1곳 복붙 세트</span>
-      <span class="ar2">→</span>
-      <span class="st"><b>대표님</b> 직접 붙여넣기 업로드</span>
-    </div>
-    <div class="sflow">
-      <span class="lb2">중단</span>
-      <span class="st">일일시황 블로그(오전·오후·저녁) + 블로그 연동 시황 SNS — <b>12/31(목)까지 중단</b></span>
-      <span class="ar2">→</span>
-      <span class="st">12/28 게시 0건 · 검수·승인 요청 0건 · 기존 12/22·12/23 오전 v2(PASS) 자료 보존 · 5분 감시 스케줄 <code>paused: true</code></span>
-      <span class="ar2">→</span>
-      <span class="st"><b>2027년 1월 재개</b> · 블로그 연동 시황 SNS는 검증된 원고가 있을 때만</span>
-    </div>
-    <div class="sflow">
-      <span class="lb2">창구·보관</span>
-      <span class="st">복붙 세트는 골든 1곳</span>
-      <span class="ar2">→</span>
-      <span class="st">원고·카드뉴스 PDF는 홈비가 드라이브 00. AI 비서 팀 보고서/{YYYY-MM-DD}/에 보관</span>
-      <span class="ar2">→</span>
-      <span class="st"><del>「5인 비서 &gt; 2026-12-29」 · 「블로그관리 비서 &gt; 2026-12-29」 · 「블로그 자료 &gt; 2026-12-29 &gt; 오전 블로그」 3곳에 오늘 새벽 자료 업로드 — 12/29 07:00 통합 아침 브리핑 · 261229 오전블로그 수정 재빌드본 · Pachat 오전판 테스트본 9종</del> <ins>「5인 비서 &gt; 2026-12-29」 — 아침브리핑_2026-12-29.pdf(07:08) · 일일-마무리-레포트-2026-12-29.pdf(23:34) · 261229 저녁블로그-블로그뷰.pdf(12/30 04:03 수정) · 「블로그 자료 &gt; 2026-12-29」 오전·오후·저녁 3폴더 · <b>2026-12-30 폴더는 07:00 시점 아직 없음</b>(오늘 통합 아침 브리핑 PDF 업로드 예정)</ins></span>
-    </div>
-    <p class="rnote">네이버 블로그는 집 맥미니 로컬 세팅이 끝날 때까지 <b>대표님이 직접 복사·붙여넣기</b>로 올립니다. 해시태그는 고정 5개(#일일시황 #증시정리 #글로벌증시 #경제이슈 #금융이슈)와 당일 추가 태그를 나눠 드립니다. <b>일일시황 블로그는 12/31(목)까지 중단하고 2027년 1월 재개</b>합니다(12/28 11:42 대표님 지시 · 5분 감시 스케줄 <code>paused: true</code> 유지). <del><b>골든 SNS는 12/28(월) 재개</b></del> <ins><b>2026-12-30 18:30 확정 — 업무용(<code>@lifeon7776</code>)과 주나Market(<code>@junamarket24</code>) SNS 전체(인스타 · 스레드 · X)를 2026-12-31(목)부터 골든이 업무폰에서 단독 전담</b></ins> — <del><b>11:00 · 17:00</b> 하루 2회</del> <ins><b>주나Market 11:00 · 16:00 / 업무용 07:00 · 12:00 · 17:00</b>(업무용 3회는 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용)</ins> <b>피드+릴스 2개 분리</b>로 올리며, 홈비가 원고·수치·미디어 전건 최종 확인 후 골든에 전달하고 골든은 정시 게시·링크 회신만 맡습니다. 블로그 연동 시황 SNS는 검증된 원고가 있을 때만 진행합니다. <b>주나Market 스마트스토어는 계속 보류</b>이고 파인은 <del>인스타 접속을 중단합니다</del> <ins><code>@junamarket24</code> 스레드 포함 SNS 직접 게시에서 제외됩니다(2026-12-31부터 · 오늘 12/30 미게시 스레드 4건은 18:44 소급 게시 완료 · 오류 0건 · 골든 중복 게시 방지 안내 완료).</ins> <del>12/29 23:30 기준 — 07:00 텔레그램(<code>@my5team_bot</code>) 일원화 첫 발송(<code>message_id: 5</code>) · Ms Notion 3곳 반영 · Pachat 오전판 긴글 06:38·짧은글 08:10 비공개 발행 · 블로그 1회 테스트 3편(오전 07:00 PASS · 오후 16:50 PASS · 저녁 23:04 Drive 업로드, 위즈 2차 최종 검증 진행 중 · 실제 네이버 공개 발행 없음) · 인스타 2회차 4건 게시 완료(게시물 34→38 · 릴스 17→19) · 12/30 11:00 3-2-008 미끄래곤 · 17:00 3-2-009 히스이 조로아크</del> <ins><b>12/30 07:00 기준 — 12/29 3편 테스트 전부 최종 PASS</b>(04:03 저녁 수정본(06번 스튜디오드래곤 삭제) → 04:07 위즈 재검증 PASS · 실제 네이버 공개 발행 없음) · <b>12/30~31 정기 중단 유지(오늘 블로그 제작 없음)</b> · Pachat 오전판 긴글 06:38·짧은글 08:10 비공개 발행 · <b>인스타 @junamarket24 게시물 38 · 릴스 19 · 방문 3,714(+19) · 판매중 75/품절 125 · 오늘 12/30 11:00 3-2-008 미끄래곤(준비 완료) · 17:00 3-2-009 히스이 조로아크(미디어 미수령)</b></ins></p>
-  </section>
-
-  <!-- 업무용 SNS × 주나Market SNS 운영 -->
-  <section class="reorg" aria-labelledby="linktitle">
-    <div class="rh">
-      <h2 id="linktitle">🔗 업무용 SNS × 주나Market SNS — 12/28 재개 → <ins>12/31부터 골든 단독</ins> · <ins>12/30 19:17 확정 시간표</ins></h2>
-      <span class="stamp">12/28 13:40 최종안 · <del>12/30 18:30 SNS 담당 최종 확정</del> <ins>12/30 19:17~19:24 SNS 확정 시간표 · 16:50 원고 홈비 이관 · 자료 2라인</ins></span>
-      <span class="hint2">골든 전담(업무용 @lifeon7776 + 주나Market @junamarket24) — <ins>2026-12-31부터 전체(인스타·스레드·X) 단독 · 파인 직접 게시 제외 · 오늘 미게시 스레드 4건만 파인 일회성 소급 게시</ins> · <del>11:00 · 17:00</del> <ins>주나Market 11:00 · 16:00 / 업무용 07:00 · 12:00 · 17:00</ins> · 피드+릴스 2개 분리 · 블로그 연동 시황 SNS는 검증된 원고가 있을 때만 · <del>12/29 2회차 게시 완료(게시물 38 · 릴스 19) — 3-2-006 루카리오(11:26 피드·11:47 릴스) · 3-2-007 한카리아스(17:13 피드·17:16 릴스) · 다음 12/30 11:00 3-2-008 미끄래곤 · 방문 3,695(+18) · 판매중 75/품절 125</del> <ins>게시물 38 · 릴스 19 · 방문 3,714(+19) · 판매중 75/품절 125 · 오늘 12/30 11:00 3-2-008 미끄래곤(준비 완료) · 17:00 3-2-009 히스이 조로아크(미디어 미수령)</ins></span>
-    </div>
-    <div class="rgrid sns3">
-      <div class="rc g3">
-        <div class="n"><del>11:00</del> <ins>11:00 · 16:00</ins><span>주나Market <del>재개 1회차</del> <ins>1·2회차 확정 시간표</ins></span></div>
-        <div class="r">주나Market SNS <del>· 업무용</del> <ins>(@junamarket24 · 인스타·스레드)</ins></div>
-        <ul>
-          <li>골든이 <b>업무용(@lifeon7776)</b>과 <b>주나Market(@junamarket24)</b> SNS에 게시 <del>— 2026-12-31부터 SNS 전체(인스타·스레드·X) 골든 단독</del> <ins>— 2026-12-31부터 SNS 전체(인스타·스레드·X) 골든 단독 · <b>홈비 최종 확인본 정시 게시·링크 회신만</b></ins></li>
-          <li><b>피드 · 릴스 2개 분리</b> 업로드</li>
-          <li>12/28 원고 — 주나Market BT5 2-5-005 다크라이</li>
-          <li><del><b>12/29 3-2-006 루카리오 게시 완료 — 4컷 피드 11:26 · 9:16 단독 릴스 11:47</b></del> <ins>12/29 3-2-006 루카리오 게시 완료(피드 11:26 · 릴스 11:47) · <b>오늘 12/30 3-2-008 미끄래곤 — 11:00 게시 대기</b>(파인 수정본 스피드 4/5 포함 5종 + 공통 4컷 + 서치 최종 원고 확보) · <b>12/30 19:17 확정 — 주나Market 매일 11:00 · 16:00 (17:00 → 16:00)</b></ins></li>
-        </ul>
-      </div>
-      <div class="rc g3">
-        <div class="n"><del>17:00</del> <ins>07:00 · 12:00 · 17:00</ins><span>업무용 <del>재개 2회차</del> <ins>3회 체제</ins></span></div>
-        <div class="r">업무용 SNS <del>· 주나Market</del> <ins>(@lifeon7776 · 인스타·스레드·X)</ins></div>
-        <ul>
-          <li>골든이 <b>업무용(@lifeon7776)</b>과 <b>주나Market(@junamarket24)</b> SNS에 게시 <del>— 2026-12-31부터 SNS 전체(인스타·스레드·X) 골든 단독</del> <ins>— 2026-12-31부터 SNS 전체(인스타·스레드·X) 골든 단독 · <b>홈비 최종 확인본 정시 게시·링크 회신만</b></ins></li>
-          <li><b>피드 · 릴스 2개 분리</b> 업로드</li>
-          <li>12/28 원고 — 주나Market BT5 2-5-006 메가니움</li>
-          <li><del><b>12/29 3-2-007 한카리아스 게시 완료 — 4컷 피드 17:13 · 9:16 단독 릴스 17:16</b>(기술명 오기 드래곤다이브 → 역린 · 캡션 교정)</del> <ins>12/29 3-2-007 한카리아스 게시 완료(피드 17:13 · 릴스 17:16 · 기술명 오기 드래곤다이브 → 역린 · 캡션 교정) · <b>오늘 12/30 3-2-009 히스이 조로아크 — 17:00 게시 예정 · 미디어 파일 미수령</b> · <b>12/30 19:17 확정 — 업무용 매일 07:00 · 12:00 · 17:00 (2회 → 3회 · 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용)</b></ins></li>
-        </ul>
-      </div>
-      <div class="rc g1">
-        <div class="n">원칙<span><del>서치 → 홈비 → 골든</del> <ins>홈비 → 골든</ins></span></div>
-        <div class="r">기획 · 제작 · 최종 확인 · 게시 분담</div>
-        <ul>
-          <li><del><b>서치</b> 주나Market SNS 기획 16:50 작성 → 18:00 전 전달</del> <ins><b>홈비</b> 주나Market 익일 SNS·유튜브 원고 기획·제작 16:50 — 12/31분 수령 완료 · 2027-01-01분부터 홈비 제작(서치 → 홈비 이관 · 대표님: &quot;서치는 인수인계해&quot;, &quot;홈비가 집에서 제작하자&quot;)</ins></li>
-          <li><b>홈비</b> SNS 이미지·영상 제작 · 프렌다 총괄 <ins>· 주나Market(11:00·16:00) + 업무용(07:00·12:00·17:00) 원고·수치·미디어 전건 최종 확인 후 골든 전달 · 자료 2라인 검증·검토</ins></li>
-          <li><ins><b>골든</b> 넘겨받은 최종본 정시 게시·링크 회신만 전담 — 대표님 원문 &quot;주나마켓이랑 업무용 홈비가 다 확인하고 골든이 올리는거야&quot;</ins></li>
-          <li>블로그 연동 시황 SNS는 검증된 원고가 있을 때만 · 일일시황 블로그는 12/31까지 중단</li>
-        </ul>
-      </div>
-    </div>
-    <p class="rnote"><del>12/29 2회차 게시 완료 — 3-2-006 루카리오(11:26 피드 · 11:47 릴스) · 3-2-007 한카리아스(17:13 피드 · 17:16 릴스)로 <b>게시물 34 → 38 · 릴스 탭 17 → 19</b>, 보안 경고·캡차 0건이었습니다. 내일 12/30 11:00은 3-2-008 미끄래곤(파인 수정본 스피드 4/5 포함 5종+4컷 확보), 17:00은 3-2-009 히스이 조로아크(서치 원고 완료 · 미디어 파일 미수령)입니다.</del> <ins>12/29 2회차 게시 완료로 <b>게시물 38 · 릴스 19</b>가 되었고, <b>오늘 12/30 11:00은 3-2-008 미끄래곤</b>(파인 수정본 스피드 4/5 포함 5종+공통 4컷+서치 최종 원고 확보 → 정시 게시 대기), <b>17:00은 3-2-009 히스이 조로아크</b>(서치 원고 완료 · <b>미디어 파일 미수령</b>)입니다. 스마트스토어 방문은 3,714(+19)입니다.</ins> <del>게시 시각은 <b>11:00 · 17:00</b> 하루 2회이며</del> <ins><b>12/30 19:17 확정 — 주나Market 매일 11:00 · 16:00(17:00 → 16:00) / 업무용 매일 07:00 · 12:00 · 17:00(2회 → 3회 · 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용)</b></ins>, 각 회차마다 <b>피드와 릴스 2개를 분리</b>해 올립니다. <ins>홈비가 원고·수치·미디어 전건 최종 확인 후 골든에 전달하고, 골든은 최종본 정시 게시·링크 회신만 전담합니다. 오늘 미게시 스레드 4건은 파인이 18:44 예외 소급 게시 완료(오류 0건)했습니다.</ins> 시황 블로그에서 파생되는 업무용 SNS는 검증된 원고가 있을 때만 진행하고, 블로그·일일시황 자체는 <b>12/31까지 중단(2027년 1월 재개)</b>입니다.</p>
-  </section>
-
-  <!-- 네이버 블로그 제목 고정 형식 -->
-  <section class="reorg" aria-labelledby="titletitle">
-    <div class="rh">
-      <h2 id="titletitle">📝 네이버 블로그 제목 고정 형식</h2>
-      <span class="stamp">12/15 오전 적용</span>
-      <span class="hint2">12/12 20:55 확정 · 서치·홈비·골든 전원 반영 · 제목에 날짜·오전/저녁·(요일)·일일시황·핵심</span>
-    </div>
-    <div class="sflow">
-      <span class="lb2">제목 형식</span>
-      <span class="st">YYYY년 M월 D일 오전/저녁 (요일) 일일시황 - 핵심 제목글감 · 주말은 주말 증시 현황 결산</span>
-    </div>
-    <div class="sflow">
-      <span class="lb2">예시</span>
-      <span class="st">2026년 12월 23일 오전 (수) 일일시황 - 수출통제 쇼크에 반도체 -4.57% 급락, 유가 3% 급등·오늘 밤 PCE 대기</span>
-    </div>
-    <div class="rmoves">
-      <span class="rmove">오전 복붙 세트 06:30 · 골든 창구 1곳</span>
-      <span class="rmove">카드뉴스 2장 딥네이비·샴페인 골드</span>
-      <span class="rmove">본문 10+10 · 출처 20건 1:1</span>
-      <span class="rmove">본문 등락 색 입히기 필수(상승 빨강 · 하락 파랑)</span>
-    </div>
-    <p class="rnote">제목 형식과 본문 기준(등락 색 입히기 필수 · 출처 1:1 대조 · 20개 출처 전수 검증)은 <b>2027년 1월 재개 때 그대로 적용</b>됩니다. 일일시황 블로그는 <b>12/31(목)까지 중단</b>입니다.</p>
   </section>
 
   <!-- 비서별 가동 현황 -->
@@ -1266,7 +1264,7 @@
     <div class="head">
       <h2 id="agents">비서별 가동 현황</h2>
       <span class="count">5명</span>
-      <span class="hint"><del>12/30 23:40 일일 마감 반영</del> <ins>12/31 07:00 통합 아침 브리핑 반영</ins> · 카드를 눌러 오늘 타임라인</span>
+      <span class="hint">2026-12-31 07:00 기준 · 카드를 눌러 오늘 타임라인</span>
     </div>
     <div class="grid5">
 
@@ -1274,357 +1272,118 @@
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em">🧠</span><b>위즈</b></div>
-            <div class="role">제1 총괄 · 07:00 아침 브리핑 취합·검증→요약본 홈비 전달(대표님 직접 발송 중지) · 최종 검증(2차)·Pachat 공유 마지막 검증 · 재무·알파·개인 일정 · 개인용 SNS(2026-12-30 재확인: 위즈 유지)</div>
+            <div class="role">제1 총괄 · 통합 브리핑 · 총괄 검증 · 노션 정본·이관</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>12/31 07:00 통합 아침 브리핑</strong> — 05:15 골든 아침 보고 최종본 → 06:00 홈비 노션 ☀️ 아침 보고 → 06:15 파인(보험 5+부동산 5) · 서치(미국 4+한국 4+중국/거시 2) 10가지 피드백 → 홈비 1차 검수·서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) → 06:26 파인 아침 제작물 4건 2중 검수 통과 → <b>07:00 위즈 통합 브리핑 취합 · 관제판/미니앱 최신화 · <code>01_아침피드백_및_보고서/2026-12-31</code> 첫 적용</b> · 5인 정상 · 양 계정 일정 0건(섣달 그믐날) · <b>12/30 오후 Pachat 테스트 1회차 비공개 발행 2편(<code>224536886591</code> · <code>224536889026</code>) 완료</b>(정규 공개 발행 12/31까지 중단과 구분 표기) · 신규 보안·계정 알림 5스레드(6통) 확인 대기 · <del>12/30 23:40 일일 마감 검수 완료 · 완료 30건 · 리포트 PDF 5쪽</del></span></li>
-          <li><span class="b">•</span><span><strong>12/30 23:40 일일 마감 검수 완료</strong> — 23:36 홈비 일일 마무리 레포트 PDF 5쪽(이미지 0장 · 23:30 마감 기준 · <a href="https://drive.google.com/file/d/1Db7DrUCkOnE9FYLaYvLn91uKTOLakuDU/view" target="_blank" rel="noopener">PDF</a>) 검수 → 「5인 비서 &gt; 2026-12-30」 보관 · <b>완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(게시물 38→42 · 릴스 19→21)</b> · 16:58 pachat-check-in 5분 자동 확인 당일 174회 호출 원인 파악 → <code>needsYou &gt; 0</code> 조건 수정 후 일시정지 · 17:27 에이전트별 시간대 업무 보고서 A4 4쪽(141,559B · <code>1h4BY43RztNh2CYEOO0zIEkgaCfYo17U4</code>) 제작·공유 · 17:38 2027-12-18~25 삿포로 가족 4인 대한항공 발권 완료(<code>EIRUBC</code>) 메일 확인 · 16:48 지니 두 편 비공개 완료 · 남은 4회 취소 · 커밋 <code>ac5ac98 → 747a247 → d58fed6 → 9322506</code> 최신 HEAD 배포 · 미니앱 저장값 4개 보존 · <code>TEAM-PLAN.md</code> 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/30 04:07 · 저녁 블로그 테스트 수정본 재검증 PASS</strong> — <b>06번 스튜디오드래곤 삭제 수정본(12-30 04:03 드라이브 갱신) → 재검증 PASS</b> · <del>오전 07:00 PASS · 오후 16:50 PASS · 저녁 23:04 Drive 업로드 → 23:05 2차 최종 검증 착수(판정 대기)</del> <ins>오전·오후·저녁 <b>3편 전부 최종 PASS</b> · 실제 네이버 공개 발행 없음</ins> · 12/30~31 블로그 정기 중단 유지</span></li>
-          <li><span class="b">•</span><span><strong>12/30 새벽 · Pachat 복구 · 알파 재무</strong> — <b>Pachat <code>wake 1~5</code> <code>check.sh</code> SIGALRM 복구</b> · 23:56 관제판·미니앱 최신화 · <del>알파 가계 재무 변동 0건</del> <ins>알파: <code>msseo0077</code> <b>Claude Pro $20.00 신규 청구</b>(기간 2026-12-29~2027-01-29 · 월간 · 다음 결제 2027-01-29 · Anthropic 영수증 #2451-2533-9081) · 21:58 Google 계정 로그인으로 Claude 연결 · <b>Claude Duet on iPhone</b> 신뢰 기기 등록(서울) — 전부 미읽음 → <b>12/30 11:55 대표님 확인으로 본인 구독 확인 완료</b> → <code>subscriptions.md</code> 반영</ins></span></li>
-          <li><span class="b">•</span><span><strong>12/30 18:30 SNS 담당 최종 확정</strong> — 업무용·주나Market SNS <b>전체(인스타·스레드·X)</b>를 <b>2026-12-31(목)부터 골든(@lifeon7776) 전담</b> · 파인(@find1)은 <code>@junamarket24</code> 스레드 포함 SNS 직접 게시 제외 · 오늘(12/30) 미게시 스레드 4건만 파인 일회성 소급 게시 · 개인용(<code>@1wife.2baby_ms</code>)은 위즈 유지(변경 없음) · 관제판·미니앱·TEAM-PLAN 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/30 19:17~19:24 추가 확정 반영</strong> — 주나Market(@junamarket24) <b>매일 11:00 · 16:00</b>(17:00 → 16:00) · 업무용(@lifeon7776) <b>매일 07:00 · 12:00 · 17:00</b>(2회 → 3회 · 2027년 1월 블로그 재개 시 적용) · 파인 스레드 4건 <b>18:44 소급 게시 완료(오류 0건)</b> · 16:50 SNS 원고 서치 → 홈비 이관 · 홈비 최종 확인 → 골든 정시 게시 · 자료 2라인 · 파인 잡코리아 제외 · 블로그 비공개 4회 취소 · 파인 06:15 10가지 핵심 피드백 · TEAM-PLAN·관제판·미니앱 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/30 20:06 공유 폴더 구조 개편</strong> — 대표님 승인으로 <b>Drive <code>00. AI 비서 팀 보고서</code> 하위 새 공유 폴더 4개</b>(<a href="https://drive.google.com/drive/folders/1jrKyNYnh_n4DV_4Tcv9JKzdWPFEaBHXu" target="_blank" rel="noopener">01_아침피드백_및_보고서</a> · <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a> · <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a> · <a href="https://drive.google.com/drive/folders/1-nBDs2DiRLAmT8Kpo6IzaNEgignxLZyV" target="_blank" rel="noopener">04_주나Market_SNS</a>) · <b>2026-12-31부터 단일 폴더 저장 원칙(중복 업로드 금지)</b> · 기존 5인 비서·블로그관리 비서 보존 · <b>위즈 스케줄 업로드 경로 12/31 07:00 통합 아침 브리핑부터 <code>01_아침피드백_및_보고서/{YYYY-MM-DD}</code></b>(12/30 23:40 마감분은 기존 <code>5인 비서 &gt; 2026-12-30</code> 유지) · TEAM-PLAN·관제판·미니앱 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/30 21:17 파인·서치 매일 3회 제작·홈비 검수 루틴</strong> — 대표님 원문(&quot;파인이랑 서치는 항상 매일 아침 점심 저녁에 위에서 말한 자료들을 만들고 그 자료들을 드라이브에 올리도록해 그리고 그자료들은 홈비가 검토 검수 하여서 문제 있는지 다시 한번 더 확인하고&quot;) → <b>파인(@find1) 1번 라인(보험·부동산) → <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a> <code>YYYY-MM-DD/</code></b> · <b>서치(@seochi1) 2번 라인(경제·정책·증시) → <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a> <code>YYYY-MM-DD/</code></b>에 <b>매일 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전</b> 업로드(홈비 권장안 · 07:00·12:00·17:00 업무용 게시 30분 전) · <b>홈비가 매 회차 수치·출처·규격·오타 검토·검수</b> · TEAM-PLAN·관제판·미니앱 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/30 07:00 통합 아침 브리핑</strong> — 05:15 골든 → 06:00 홈비 노션 <code>☀️ 아침 보고</code>·1차 검증 → 06:08~06:17 파인 잡코리아 → 06:18 서치 미·중 10가지 피드백 → 07:00 위즈 취합·2차 최종 검증·PDF/드라이브·관제판·미니앱 최신화 → <b>요약본 홈비 전달(대표님 위즈 채팅 직접 발송 중지)</b> → 홈비 텔레그램(<code>@my5team_bot</code>) 발송 + 노션 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/29 23:40 일일 마감 검수 완료(어제)</strong> — 23:34 홈비 일일 마무리 레포트 PDF 5쪽(이미지 0장 · 23:30 마감 기준 · <a href="https://drive.google.com/file/d/19iv-GliSO_0n3L-NIXPKhU_Mj7ACChtv/view" target="_blank" rel="noopener">PDF</a>) 검수 → 「5인 비서 &gt; 2026-12-29」 보관 · <b>완료 30건(홈비 12 · 위즈 5 · 골든 6 · 파인 3 · 서치 4) · 진행·보류 14건 · 결정 대기 18건 · 인스타 게시 4건</b></span></li>
-          <li><span class="b">•</span><span><strong>12/29 확인 요청 · 안내</strong> — 08:27 올크레딧 신용조회 알림 · 11:40 네이버 본인확인 이메일 변경 확인 요청 · 맥미니 자동 로그인·잠금 화면 안 함(FileVault 끔 · 정전 후 자동 시동 확인 대기) 안내 · 두 글자 이름 5종(루민·클루·세이·노바·코어) 추천 · Pachat <code>마스터님의 그룹</code> 주나Market 상세페이지 5인 시안(<code>seq=258</code>) 공유 · 개인용 SNS 오늘 신규 업로드 0건</span></li>
-          <li><span class="b">•</span><span><strong>보류 · 확인 대기</strong> — 일일시황 블로그 12/31까지 중단(5분 감시 paused: true) · 주나Market 스마트스토어 계속 보류 · 12/27~28 보안·로그인 알림 본인 확인 · KT 보상 회신 0건(6일째) · 3-2-009 히스이 조로아크 미디어 미수령</span></li>
-          <li><span class="b">•</span><span><strong>다음 갱신</strong> — <del>12/31(목) 07:00 통합 아침 브리핑 — 06:15 파인·서치 10가지 핵심 대칭 피드백 → 홈비 1차 검증 → 07:00 위즈 취합 → 01_아침피드백_및_보고서/2026-12-31 첫 적용 · 11:00 주나Market 인스타 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X) · 06:25·11:25·16:25 파인·서치 하루 3회 제작 → 홈비 검수 · 23:00 4인 마감 → 23:30 홈비 PDF → 23:40 위즈 검수·업로드 · 12/31 자동차세 211,290원 · 대한항공 308마일 소멸 · 18:00 LH 전세임대 · 요도바시 10,188 JPY</del> <ins>오늘 12/31(목) — 10:30 중국 12월 공식 PMI · 11:00 주나Market 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)(골든 전담 첫 적용) · 11:25·16:25 파인 / 11:00·16:00 서치 → 홈비 검수 · 18:00 LH 전세임대 접수 · 연말 마감 4건 · 23:00 4인 마감 → 23:30 홈비 PDF → 23:40 위즈 검수·드라이브 업로드(2026년 마지막 회차) · 1/1(금) 새해첫날 공휴일 · 07:00 통합 아침 브리핑 → 1/4(월) 10:00 새해 증시 개장 · 1/8(금) D-8 아빠생신💕 · 09:00 제50회 손해사정사 시험 공고 확인</ins></span></li>
+          <li><span class="b">•</span><span><strong>07:00 통합 아침 브리핑</strong> — 취합·2차 최종 검증 → 요약본 홈비 전달</span></li>
+          <li><span class="b">•</span><span>최종 검증(2차) · Pachat 공유 마지막 검증 · 개인용 SNS</span></li>
+          <li><span class="b">•</span><span><strong>블로그 최종 검증</strong> — 정규 공개 12/31까지 중단, 2027-01-01 재개 예정</span></li>
         </ul>
-        <div class="foot"><span><del>12/29 23:40 일일 마감 · 완료 30건 · 리포트 PDF 5쪽 · 5인 정상</del> <del>12/30 07:00 아침 브리핑 · 12/29 3편 테스트 최종 PASS · 5인 정상</del> <del>12/30 23:40 일일 마감 · 완료 30건 · 리포트 PDF 5쪽 · 5인 정상</del> <ins>12/31 07:00 통합 아침 브리핑 · 일정 0건 · 연말 마감 4건 · 5인 정상</ins></span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>2026-12-31 07:00 기준</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="homebi" role="button" tabindex="0" aria-label="홈비 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em">🏠</span><b>홈비</b></div>
-            <div class="role">제2 총괄 · 자택/생활·집 PC/서버 · 1차 검증 · 07:00 통합 아침 브리핑 텔레그램 발송 · SNS 이미지·영상·프렌다</div>
+            <div class="role">제2 총괄 · 자료 검수 · 주나Market 원고 제작 · 텔레그램/노션</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>12/31 06:00 아침 보고 · 06:15 1차 검수 · 06:26 파인 아침 제작물 2중 검수 통과</strong> — <code>Ms Notion ☀️ 아침 보고</code> 게시 · 06:15 파인·서치 피드백 1차 검수 · 서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) · 06:26 파인 아침 제작물 4건 2중 검수 통과(<code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code>) · 2027-01-01분 주나Market 원고 제작 예정 · <del>12/30 23:30 마감 취합 · 23:36 레포트 작성 → 23:40 위즈 검수 완료 · 완료 30건</del></span></li>
-          <li><span class="b">•</span><span><strong>12/30 23:30 마감 취합 · 23:36 레포트 작성 → 23:40 위즈 검수 통과</strong> — 완료 30건(홈비 10건) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건 · <b>드라이브 대정리</b> — 20:06 공유 폴더 4개 생성·4인 공유 · 20:15 팀 보고서 PDF 54건(328.80MB) → <code>01_아침피드백_및_보고서</code> 무손실 이동 · 21:10 대표님 승인 후 일마감 폴더 15개(PNG 150장 · 139.64MB) 오류 0건 완전 삭제(재조회 150/150 · 15/15) · <b>16:37 오후 블로그 비공개 테스트 대행 업로드</b>(HTML 3종 · PDF 8쪽 · <code>official_metrics_table.md</code> · 드라이브 2곳 md5 9/9 · 16:25 → 16:36:38 11분 38초 · PASS 74/74) · 11:36·17:18 인스타 게시 스크린샷 직접 검증(게시물 40→42 · 릴스 20→21) · 11:49 기술명 오기(원념의원한 → 천추지한) 발견·정정 전파 · 11:50 Claude Pro $20.00(카드 7478) 본인 구독 확인 반영 · 18:21 스레드 미게시 확인 후 파인 4건 소급 게시 조율 · 주나Market SNS 원고 제작 서치→홈비 인수인계 수령(2027-01-01분부터)</span></li>
-          <li><span class="b">•</span><span><strong>12/30 06:00 노션 <code>☀️ 아침 보고</code> 최상단 토글 게시</strong> — <del>상도동 -6℃ 맑음 · 관악구 PM10 20·PM2.5 9 좋음 · KT 회신 0건 5일째 · 12/31 눈 1~5cm·1/1 아침 -12℃ 예고</del> <ins>상도동 맑음 -4℃(최저 -5/최고 4℃ · 강수 0% · 철산동 PM10 25·PM2.5 14 좋음 → 06:51 실측 PM10 27·PM2.5 16) · <b>오늘 09:00 미래의료재단 건강검진(캘린더 미등록 · 12/29 21:00 금식 시작)</b> · 12/31 오후~밤 비/눈 56%(적설 1~5cm) · 1/1 아침 -13℃ 한파 · KT 보상센터 회신 0건(6일째) · 12/31 자동차세 211,290원·대한항공 308마일 D-1</ins> · 골든·서치·파인 보고 <b>1차 검증 완료</b> · 슬랙 중단 유지 · <b>07:00 텔레그램(<code>@my5team_bot</code>) 발송·노션 3곳 갱신 대기</b></span></li>
-          <li><span class="b">•</span><span><strong>12/30 집 PC/서버 · 생활</strong> — Tailscale Funnel 외부 개방 유지 · consult-integration-v1.1 실서버 미적용 · <b>SKT 5GX 프라임플러스 + &lt;T 우주패스 with YouTube Premium&gt;(월 14,900원) 유지 확정</b> · 아이폰 카톡 알림·PC 피클 QR 승인·맥미니 FileVault/정전 복구 답변 대기 · rclone 자동 동기화 대기(신규 장애 없음)</span></li>
-          <li><span class="b">•</span><span><strong>12/29 23:30 마감 취합 · 23:34 레포트 작성 → 23:40 위즈 검수 통과</strong> — 완료 30건(홈비 12건) · 진행·보류 14건 · 결정 대기 18건 · 인스타 게시 4건 · <del>저녁 블로그 테스트 20:23 원본 → 응답 지연으로 20:45 마감 경과 → 22:55 1차 검수 통과 → 23:04 HTML 3종·PDF 8쪽·Drive 2곳 업로드(md5 7/7) → 23:05 위즈 2차 최종 검증 요청</del> <ins>12/30 04:03 저녁 블로그 수정본(06번 스튜디오드래곤 삭제) 갱신 → 04:07 위즈 재검증 PASS(3편 전부 PASS)</ins> · 11:46~11:49 네이버 영수증 캡차 2건 번역·정답 검산 · 11:51 SNS 순번 조정 · 16:53 12/30 SNS 원고 최종본 검수·보관 · 17:03~17:31 SKT 결론 · 17:49 정기 하트비트 · 17:51~18:12 아이폰 카톡 알림 미수신 점검 안내 · 19:19~19:22 PC 피클 앱 QR 로그인 승인 안내 · 20:33 ego lite 재확인</span></li>
-          <li><span class="b">•</span><span><strong>오늘</strong> — 07:00 위즈 요약본 수령 → 텔레그램(<code>@my5team_bot</code>) 대표님 발송 + 노션 3곳 갱신 · 기존 <code>Ms Notion</code> 3곳 반영(허브·대시보드 복제 전까지 유지) · <b>23:30 마감 취합 PDF·드라이브 업로드</b>(밤 직접 보고 생략 → 익일 07:00 합산) · SNS 이미지·영상 제작·프렌다 총괄</span></li>
-          <li><span class="b">•</span><span><strong>12/30 19:17~19:24 추가 확정</strong> — <b>주나Market 익일 SNS·유튜브 원고 기획·제작(16:50) 서치 → 홈비 이관</b>(대표님 &quot;서치는 인수인계해&quot;, &quot;홈비가 집에서 제작하자&quot; · 12/31분 홈비 수령 완료 · 2027-01-01분부터 홈비 제작 · 시간표 11:00 · 16:00) · 대표님 원문 &quot;주나마켓이랑 업무용 홈비가 다 확인하고 골든이 올리는거야&quot; — <b>홈비가 주나Market(11:00·16:00)·업무용(07:00·12:00·17:00) 원고·수치·미디어 전건 최종 확인 후 골든 전달</b> · <b>자료 제작 2라인(파인 보험·부동산 / 서치 경제·정책·증시) 검증·검토 전담</b> · 파인·서치 06:15 10가지 핵심 피드백 1차 검증 후 위즈 07:00 합산</span></li>
-          <li><span class="b">•</span><span><strong>12/30 21:17 파인·서치 매일 3회 제작·홈비 검수</strong> — 아침 <b>06:30</b> 전 · 점심 <b>11:30</b> 전 · 저녁 <b>16:30</b> 전 파인(<a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a>) · 서치(<a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a>) <code>YYYY-MM-DD/</code> 업로드 자료를 <b>매 회차 수치·출처·규격·오타 검토·검수 전담</b>(문제 있는지 다시 한번 더 확인)</span></li>
-          <li><span class="b">•</span><span><strong>대기</strong> — MINI HOME Tailscale Funnel 개방 · rclone 자동 동기화 대기(신규 장애 없음)</span></li>
+          <li><span class="b">•</span><span><strong>06:00 아침 보고</strong> → 노션 ☀️ 아침 보고 게시</span></li>
+          <li><span class="b">•</span><span><strong>07:00 통합 아침 브리핑</strong> — 텔레그램(@my5team_bot) 발송 + 노션 반영</span></li>
+          <li><span class="b">•</span><span>1번/2번 라인 자료 검수 · 주나Market 원고 제작 · 23:30 마감 취합 PDF</span></li>
         </ul>
-        <div class="foot"><span><del>12/29 23:30 마감 취합 · 23:04 저녁 블로그 업로드 · 5인 정상</del> <del>12/30 06:00 노션 아침 보고 게시 · 1차 검증 완료 · 텔레그램 발송 대기</del> <del>12/30 23:30 마감 취합 · 23:36 레포트 작성 → 23:40 위즈 검수 완료 · 완료 30건 · 5인 정상</del> <ins>12/31 06:00 아침 보고 · 06:15 1차 검수 · 06:26 파인 아침 제작물 통과 · 5인 정상</ins></span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>2026-12-31 07:00 기준</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="golden" role="button" tabindex="0" aria-label="골든 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em"><svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg></span><b>골든</b></div>
-            <div class="role">보험 고객·청구·계약·만기 실무 · 2027 손해사정사 · 업무용·주나Market SNS 전체(12/31부터) · NotebookLM</div>
+            <div class="role">오늘부터 업무용·주나Market SNS 전담 · 보험 고객 실무 · 2027 손해사정사</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>12/31 05:15 아침 보고 최종본 · 골든 전담 첫 적용</strong> — 오늘부터 변경 시간표 골든 전담 첫 적용: <b>11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</b> · 스마트스토어 전체 방문 <b>3,736(+22)</b> · 오늘 2 · 판매중 75 / 품절 125 · 12/30 16:24 대한항공 <code>EIRUBC</code> 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내 · <del>12/30 11:00·17:00 인스타 2회차 4건 게시 완료(게시물 42 · 릴스 21)</del></span></li>
-          <li><span class="b">•</span><span><strong>12/30 11:00 · 17:00 주나Market 인스타 2회차 4건 게시 완료</strong> — <b>게시물 38 → 42 · 릴스 19 → 21 · 보안 경고·캡차 0건</b> — 11:00 <b>3-2-008 미끄래곤</b> 4컷 피드 <a href="https://www.instagram.com/p/Dhjj0NUn0vB/" target="_blank" rel="noopener">Dhjj0NUn0vB</a> · 9:16 단독 릴스 <a href="https://www.instagram.com/reel/DhjkZ9Eszbp/" target="_blank" rel="noopener">DhjkZ9Eszbp</a> · 17:00 <b>3-2-009 히스이 조로아크</b>(기술명 원념의원한 → 천추지한 수정본) 4컷 피드 <a href="https://www.instagram.com/p/DhkL8BsH3DB/" target="_blank" rel="noopener">DhkL8BsH3DB</a> · 9:16 단독 릴스 <a href="https://www.instagram.com/reel/DhkMT63pdLf/" target="_blank" rel="noopener">DhkMT63pdLf</a> · @junamarket24 스레드 읽기 전용 점검(원격 브라우저 @lifeon7776 단독 로그인·전환 메뉴 없음) → 로그인 방법 선택 카드 발송 · 확정 기준·공유 폴더 2종 <code>action.md</code>·<code>notes.md</code> 반영 · 스레드 4건 중복 방지 기록 · 05:15 아침 스캔 → 홈비 1차 검증 → 보완 3건 반영 후 05:26 위즈 전달 · 업무용 SNS(@lifeon7776) 12/31까지 중단 유지</span></li>
-          <li><span class="b">•</span><span><strong>12/30 05:15 아침 보고</strong> — 오늘·향후 7일 캘린더 0건(오늘 09:00 건강검진은 캘린더 미등록) · 보험 고객 만기·생일 0건 · 손해사정사 공고 <b>D-9</b>(1/8) · 인스TV 수강 신청 전 · <del>주나Market 방문 3,695(+18) · 판매중 75/품절 125 · 인스타 34·릴스 17 · 오늘 11:00 루카리오 재개 예정</del> <ins><b>주나Market 방문 3,714(+19) · 오늘 2 · 관심고객 0 · 판매중 75/품절 125</b>(원더픽 40종 품절) · 인스타 38 · 릴스 19 · <b>KT 보상센터 회신 0건(6일째)</b></ins> · 블로그 공개 52편(변동 0) · <del>lifeon7776 Gmail 신규 4스레드(Slack·Google Antigravity 보안 경고 2통 · Slack 새 기기 로그인 · 광고)</del> <ins>lifeon7776 신규 2스레드(네이버 인증번호·<b>본인확인 이메일 변경</b> · 미읽음 · 사람 발신 0) · 미읽음 51스레드 / 받은편지함 50(전일 49/48) · <b>msseo0077 드라이브 주나Market 폴더 개편 확인</b>(프렌다 1~5탄·태그스타 1~3탄 신설 · PNG 200장 수정 · 매핑표 CSV · 되돌리기 백업)</ins> · 홈비 1차 검증 통과</span></li>
-          <li><span class="b">•</span><span><strong>12/30 19:17 SNS 확정 시간표 — 12/31부터</strong> — 주나Market(@junamarket24) <b>매일 11:00 · 16:00</b>(17:00 → 16:00) · 업무용(@lifeon7776) <b>매일 07:00 · 12:00 · 17:00</b>(3회 체제 · 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용) · <b>홈비 최종 확인본 정시 게시·링크 회신만 전담</b> · 오늘 미게시 스레드 4건은 파인이 <b>18:44 예외 소급 게시 완료(오류 0건)</b> → 12/31부터 골든 전담</span></li>
-          <li><span class="b">•</span><span><strong>12/30 18:30 SNS 담당 최종 확정 — 12/31부터 단독</strong> — 업무용(@lifeon7776)·주나Market(@junamarket24) SNS <b>전체(인스타·스레드·X)</b>를 2026-12-31(목)부터 골든이 업무폰에서 단독 전담 · 오늘 미게시 스레드 4건은 파인 일회성 소급 게시 → <b>같은 건 중복 게시 금지</b>(중복 방지 안내 완료)</span></li>
-          <li><span class="b">•</span><span><strong>오늘 12/30 11:00 · 17:00 주나Market 인스타 예정</strong> — 11:00 <b>3-2-008 미끄래곤</b>(파인 수정본 스피드 4/5 포함 5종 + 공통 4컷 + 서치 최종 원고 확보 → 정시 게시 대기) · 17:00 <b>3-2-009 히스이 조로아크</b>(서치 원고 수령 · <b>미디어 파일 미수령</b>) · 업무용(@lifeon7776)·일일시황 블로그 12/31까지 중단 유지 · 스마트스토어 직접 로그인 보류</span></li>
-          <li><span class="b">•</span><span><strong>12/29 인스타 2회차 게시 · 23:00 텍스트 마감</strong> — 주나Market 인스타(@junamarket24) 파인 확정 규격(4컷 피드 + 9:16 단독 릴스, 앞면 커버) 2회차 게시 완료 — 11:00 3-2-006 루카리오(피드 11:26 · 릴스 11:47) · 17:00 3-2-007 한카리아스(피드 17:13 · 릴스 17:16 · 기술명 오기 드래곤다이브 → 역린 · 캡션 교정) → <b>게시물 34 → 38 · 릴스 탭 17 → 19 · 보안 경고·캡차 0건</b> · 10:49 정기 점검(Gmail 신규 0건 · 캘린더 0건) · 12/30 서치 원고 최종본 수령·검수 · 대표님 응대(갤럭시 워치·AI·키보드 · SKT 요금제 문자 2건)</span></li>
-          <li><span class="b">•</span><span><strong>12/27~28 보안·로그인 알림 7스레드</strong> — GitHub · msseo0077/lifeon7776 Google 보안 경고(Outlook 연동) · Meta 비밀번호·인증 코드 · Instagram 새 기기 · Notion 새 기기 3통 → 본인 작업 확인 대기</span></li>
-          <li><span class="b">•</span><span><strong>기준</strong> — 보험 고객·청구·계약·만기 실무 · 조회카드·계산기 · 공고 확인 D-9 · 인스TV 신청 전 · 결재 24일째 · 인스타 @junamarket24·스레드 @lifeon7776 세션 유지 <ins>· 2026-12-31부터 업무용·주나Market SNS 전체 단독</ins></span></li>
+          <li><span class="b">•</span><span><strong>오늘 게시</strong> — 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</span></li>
+          <li><span class="b">•</span><span>스마트스토어 방문 <strong>3,736(+22)</strong> · 오늘 2 · 판매중 75 / 품절 125</span></li>
+          <li><span class="b">•</span><span>보험 고객·청구·계약·만기 실무 · NotebookLM 웹 로그인 고객관리 · 23:00 텍스트 마감</span></li>
         </ul>
-        <div class="foot"><span><del>인스타 2회차 4건(38 · 릴스 19) · 보험 일정 0건 · 23:00 텍스트 마감</del> <del>방문 3,714(+19) · 인스타 38·릴스 19 · 11:00 미끄래곤 대기 · 히스이 미디어 미수령 · 파인 스레드 4건 18:44 소급 게시 완료(오류 0건)</del> <del>인스타 2회차 4건 게시 완료(게시물 42 · 릴스 21) · 방문 3,714(+19) · 스레드 4건 소급 완료 · 12/31부터 골든 단독</del> <ins>방문 3,736(+22) · 오늘 2 · 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X) · 골든 전담 첫 적용</ins></span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>2026-12-31 07:00 기준</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="seller" role="button" tabindex="0" aria-label="파인 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
-            <div class="agent-name"><span class="em"><span class="em-coin" aria-hidden="true">₩</span></span><b>파인</b></div>
-            <div class="role">보험 리서치 전담 · 고객·영업용 자료 제작 전담 · SNS 직접 게시 제외(12/31부터) · 채용(리쿠) 잡코리아 점검 06:00</div>
+            <div class="agent-name"><span class="em">💰</span><b>파인</b></div>
+            <div class="role">1번 라인 — 보험·부동산 제작 전담 · 06:25 / 11:25 / 16:25</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>12/31 06:15 보험 5 + 부동산 5(10건) · 아침 제작물 4건 홈비 검수 전건 통과</strong> — <code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code> · 06:30 마감 · 다음 회차 <b>11:25 · 16:25</b> · 잡코리아 중단 유지 · 1번 라인 보험·부동산 전담 · <del>12/30 잡코리아 마지막 점검 후 중단 · 스레드 4건 소급 게시 완료</del></span></li>
-          <li><span class="b">•</span><span><strong>12/30 06:08~06:17 잡코리아 마지막 일일 점검 → 중단</strong> — 공고·지원·제안·스크랩·면접·유료 0건 · 최근 본 인재 0명 14일째 · 관심인재 <b>1,551 → 1,549(-2)</b> · 여·51세↑ <b>55 → 54(-1)</b> · 키워드 보험 육아 <b>1,473 → 1,477(+4)</b> → 오늘부로 중단(<code>paused: true</code>) · <b>주나Market 콘텐츠 수정·골든 인계</b> — 3-2-009 뒷면 원념 → 천추지한 · 3-2-010 삼삼드래 흉포 → 난폭 포켓몬 · 3-1-001 뮤츠(메가X) 9:16 원본 영상까지 파동탄·격투 타입 수정 · <b>18:30~18:41 스레드 누락 4건 예외 소급 게시(오류·보안 경고 0건)</b> — 3-2-006 루카리오 · 3-2-007 한카리아스 · 3-2-008 미끄래곤 · 3-2-009 히스이 조로아크 각 1/2·2/2 · 확정 사항 반영 — SNS 전체 골든 전담 · 2라인 체제 · 잡코리아 중단 · 신규 정기 스케줄 2종 등록(06:15 아침 보험·부동산 10가지 · 06:25·11:25·16:25 1번 라인 제작) · 공유 폴더 02·01 반영</span></li>
-          <li><span class="b">•</span><span><strong>12/30 06:08~06:17 · 잡코리아 점검</strong> — 저장 세션 만료 → 저장 계정 재로그인(2단계 인증 없음) · 무료 열람·조회만(계정 변경 0건) · <del>관심인재 1,548 → 1,551명(+3 · 상위 20위 1번 신규 진입) · 여 51세 이상 54 → 55명 · 보험·육아 1,471 → 1,473명(+2) · 최근 본 인재 0명 13일째</del> <ins>우리기업 관심인재 <b>1,551 → 1,549명(-2)</b> · 여·51세↑ <b>55 → 54명(-1)</b> · 키워드 <b>보험 육아 1,473 → 1,477명(+4)</b> · <b>최근 본 인재 0명 14일째</b>(7일 창 이동 · 신규 열람 0) · 상위 20명·1페이지 #9 대조 인재 그대로 · 신규·갱신 후보 0명(PDF 미생성)</ins> · 공고 0/0/0/0 · 오늘 면접 0 · 지원·미열람 0 · 포지션 제안 0 · 스크랩 0 · 유료 0원·쿠폰 0장 · <code>no=15124</code> 시행 2일째 · <b>유료 결재 7건 24일째</b> · 홈비 1차 검증 통과</span></li>
-          <li><span class="b">•</span><span><strong>12/29 오후 · 3-2-008 미끄래곤 수정본</strong> — 스피드 3/5 → 4/5 수정본 3종(앞면 PNG 방어 91 보존 · 9:16 원본 영상 · 4:5 피드 영상 0.7833배)·4컷 완료 → 골든 재전달 · 3-2-007 한카리아스 4:5 피드 영상 재렌더·분리 캡션 전달, 기술명 오기(드래곤다이브 → 역린) 원본 문서 3곳 수정 · 잡코리아 무료 읽기 점검(여·51세↑ 55명 · 보험·육아 1,473명)</span></li>
-          <li><span class="b">•</span><span><strong>12/29 06:00 잡코리아 정상 점검(변경 후 첫 점검)</strong> — 관심인재 1,548 → 1,551명(+3 · 상위 20위 1번 신규 진입) · 최근 본 인재 0명 13일째 · 유료 결재 7건 23일째</span></li>
-          <li><span class="b">•</span><span><strong>12/30 18:44 · 스레드 4건 예외 소급 게시 완료</strong> — 오늘 미게시 <code>@junamarket24</code> 스레드 4건(<code>3-2-006</code> 루카리오 · <code>3-2-007</code> 한카리아스 · <code>3-2-008</code> 미끄래곤 · <code>3-2-009</code> 히스이 조로아크) <b>18:44 예외 소급 게시 완료(오류 0건)</b> → 2026-12-31부터 골든(@lifeon7776) 전담 전환</span></li>
-          <li><span class="b">•</span><span><strong>12/30 19:20~19:24 확정</strong> — <b>1번 라인: 보험·부동산 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML · 대표님 &quot;응 전달해 앞으로 파인이랑 서치는 자료를 제작 전담으로 갈꺼고 홈비가 그부분을 검증검토 할꺼야&quot;) · <b>잡코리아 점검 제외</b>(대표님 &quot;파인 잡코리아 빼&quot;) · <b>매일 06:15 보험·부동산 10가지 핵심 피드백</b>(보험 5 + 부동산 5 · 12/31(목) 아침부터 적용)</span></li>
-          <li><span class="b">•</span><span><strong>12/30 21:17 매일 3회 정기 제작·Drive 업로드</strong> — 아침 <b>06:30</b> 전 · 점심 <b>11:30</b> 전 · 저녁 <b>16:30</b> 전 1번 라인(보험·부동산) 자료(카드뉴스·1p 이미지·HTML) → <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a> <code>YYYY-MM-DD/</code> 업로드 → <b>홈비 매 회차 검수</b> (07:00·12:00·17:00 업무용 게시 30분 전 · 홈비 권장안)</span></li>
-          <li><span class="b">•</span><span><strong>역할 · 최종안</strong> — 보험 리서치·고객·영업용 자료 제작 전담 · <del>잡코리아 점검 시각 05:15 → 06:00 변경</del> <ins>잡코리아 점검 제외 · 1번 라인 보험·부동산 자료 제작 전담</ins> · <b>23:00대 텍스트 마감</b> · 노션 제외 · <del>인스타 접속 전면 중단(골든 전담) · 스레드 @junamarket24 복구 세션 유지</del> <ins>SNS 직접 게시 제외(골든 전담 · 2026-12-31부터, <code>@junamarket24</code> 스레드 포함) — 오늘(12/30) 미게시 스레드 4건은 18:44 예외 소급 게시 완료(오류 0건)</ins> · 스마트스토어 계속 보류</span></li>
-          <li><span class="b">•</span><span><strong>12/28 오후~저녁</strong> — 골든 인스타 인수인계 기준 파일 3종 + 3-2-006 루카리오 파일 5종·<code>frienda-store-cut4.png</code> 전달·검수 · 주나Market SNS 정기 작업 2건 일시정지 · 인스타 저장 계정 읽기 전용 확인 · 잡코리아 정기 실행 시각 06:00 변경</span></li>
-          <li><span class="b">•</span><span><strong>보류·대기</strong> — 유료 공고 88,000원/2일 결재 24일째 · 결정 대기 7건 · 사람인·알바몬 미연결 · 주나Market 스마트스토어 계속 보류</span></li>
+          <li><span class="b">•</span><span><strong>06:15 보험 5 + 부동산 5</strong> 핵심 피드백</span></li>
+          <li><span class="b">•</span><span>1번 라인 제작물 <strong>06:25 / 11:25 / 16:25</strong> → 홈비 검수</span></li>
+          <li><span class="b">•</span><span>SNS 직접 게시 제외 · 잡코리아 제외 · 23:00대 텍스트 마감</span></li>
         </ul>
-        <div class="foot"><span><del>파인(@find1) · 3-2-008 미끄래곤 수정본 4/5 · 잡코리아 1,551명 · 결재 23일째</del> <del>파인(@find1) · 잡코리아 1,549명(-2) · 최근 본 0명 14일째 · 결재 24일째</del> <del>파인(@find1) · 잡코리아 마지막 점검 후 중단(paused) · 스레드 4건 소급 게시 완료 · 1번 라인 보험·부동산 전담</del> <ins>파인(@find1) · 06:15 보험 5+부동산 5 · 제작물 4건 홈비 검수 통과 · 다음 11:25·16:25</ins></span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>2026-12-31 07:00 기준</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
       <article class="agent" data-open="search" role="button" tabindex="0" aria-label="서치 — 오늘 타임라인 보기">
         <div class="agent-top">
           <div>
             <div class="agent-name"><span class="em">🔍</span><b>서치</b></div>
-            <div class="role">증시·시황 · 일반 트렌드 · 정책 리서치 (보험·금융 개정·교육 제외) · 블로그·카드뉴스 원고 · <del>주나Market SNS 기획</del> <ins>2번 라인: 경제·정책·증시 자료 제작 전담(SNS 원고 기획 → 홈비 이관)</ins></div>
+            <div class="role">2번 라인 — 경제·정책·증시 제작 전담 · 06:15 / 11:00 / 16:00</div>
           </div>
           <span class="pill"><span class="d"></span>정상</span>
         </div>
         <ul>
-          <li><span class="b">•</span><span><strong>12/31 06:15 미국 4 + 한국 4 + 중국/거시 2(10건) 완료</strong> — <code>morning-feedback-2026-12-31.md</code> · 홈비 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) · 다음 회차 <b>11:00 · 16:00</b> · 12/30 확정치 수록 — 다우 49,955.88(-0.99%) · S&amp;P 500 7,324.69(-0.93%) · 나스닥 24,689.92(-0.99%) · 코스피 5,177.80(-1.16%) · 코스닥 779.11(+2.27%) · 원/달러 1,333.00원(+2.70원) · 상하이종합 3,583.57(+0.59%) · <del>12/30 오후 블로그 비공개 1/5회차 11분 38초 PASS 74/74 · 12/31 SNS 원고 전달</del></span></li>
-          <li><span class="b">•</span><span><strong>12/30 16:25~16:29 오후 블로그 비공개 테스트 1/5회차 원본 제작·전달</strong> — <b>16:25 시작 → 16:36:38 11분 38초 · PASS 74/74 · md5 9/9</b> · 한·일 최종 폐장일 지수(코스피 5,177.80(-1.16%) · 닛케이 61,060.46(+0.50%) 등) · 고유 출처 URL 20건 web_fetch 대조 · 카드뉴스 3장 · #11 반도체 약세 근거 보강 · 16:50~16:55 12/31 주나Market SNS 최종본(3-2-010 삼삼드래 · 3-1-001 뮤츠(메가X) · BARE_LEFT 0 · 금지어 0건) 홈비·골든 전달 · 11:40 3-2-009 기술명 오기 원념의원한 → 천추지한 5곳 전량 수정·잔존 0건 검증 · 06:15~06:18 아침 증시·리서치 보고 → 06:16 홈비 전달 · 19:17~21:18 2번 라인 전담·시간표·블로그 테스트 4회 취소·06:15 10가지 구성(미국 4·한국 4·중국/거시 2)·단일 폴더·하루 3회 스케줄 등록 · 21:10 저녁 증시 확인(<code>evening-notes.md</code>)</span></li>
-          <li><span class="b">•</span><span><strong>12/30 06:18 · 미·중 증시 10가지 피드백 아침 보고</strong> — 12/29 마감 확정치(미국·유럽·아시아·금리·환율·원자재 — 아래 증시 섹션) · 미국 5가지(① 구글 제미나이 코드 유출·사이버보안 강세 ② S&amp;P 500 데스크로스·2/9 AI 청문회 ③ 7년물 입찰 2.30배 부진·10년물 5.105% ④ 호르무즈·쿠바 속 유가 반락·SPR 1982년래 최저 ⑤ 케이스-실러 +2.4%·오늘밤 23:45 시카고 PMI·12/31 04:00 FOMC 의사록) · 중국·아시아 5가지(⑥ 본토 강보합·은행 보안 투자 ⑦ PBOC 순회수 속 위안화 6.6722 강세 ⑧ 미 국방부 CXMT 1260H 제외·마이크론 약세 ⑨ 1/1 대중 AI 칩 수출통제법 발효 D-2 ⑩ 항셍 상승폭 반납·오늘 한·일 최종 폐장일·12/31 10:30 중국 PMI)</span></li>
-          <li><span class="b">•</span><span><strong>오늘 예정</strong> — <del><b>16:50 12/31(목)자 주나Market SNS 원고 기획</b>·검증 → 홈비·골든 동시 전달(파인 기존 규격 4컷+QR · 3-2-009 이후 순차)</del> <ins>12/31(목)자 주나Market SNS 원고 인수인계 완료 → <b>2027-01-01분부터 홈비 제작</b>(16:50 기획·제작 이관 · 대표님 &quot;서치는 인수인계해&quot;, &quot;홈비가 집에서 제작하자&quot;)</ins> · 21:00 저녁 증시 현황 확인 · 23:15~23:25 텍스트 마감 보고 · <b>오후·저녁 블로그 제작은 12/30~31 중단 유지</b> · 드라이브 <code>needs_reauth</code> 지속</span></li>
-          <li><span class="b">•</span><span><strong>12/30 19:20~19:24 확정</strong> — <b>2번 라인: 경제·정책·증시 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML · 검증·검토는 홈비 전담) · <b>매일 06:15 아침 10가지 핵심 피드백 — 구성 미국 4 + 한국 4 + 중국·거시/정책 2</b>(파인 06:15 보험 5 + 부동산 5와 10건 대칭 구조 · 12/31(목) 아침부터 적용) · 남은 블로그 Pachat 비공개 테스트 4회 전부 취소·중단(대표님 &quot;블로그 비공개 빼&quot;)</span></li>
-          <li><span class="b">•</span><span><strong>12/30 21:17 매일 3회 정기 제작·Drive 업로드</strong> — 아침 <b>06:30</b> 전 · 점심 <b>11:30</b> 전 · 저녁 <b>16:30</b> 전 2번 라인(경제·정책·증시) 자료(카드뉴스·1p 이미지·HTML) → <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a> <code>YYYY-MM-DD/</code> 업로드 → <b>홈비 매 회차 검수</b> (07:00·12:00·17:00 업무용 게시 30분 전 · 홈비 권장안)</span></li>
-          <li><span class="b">•</span><span><strong>12/29 오후~21:01 (어제)</strong> — 오전·오후·저녁 블로그 1회 테스트 3편 원본 제작·전달(각 고유 URL 20건 web_fetch 대조 · 카드뉴스 PNG 3장씩 · 금지어 0건) → <del>오전·오후 위즈 최종 PASS · 저녁 20:23 전달 → 22:55 홈비 1차 통과 → 23:04 드라이브 업로드(위즈 판정 대기)</del> <ins><b>04:07 저녁 수정본 재검증 PASS → 3편 전부 최종 PASS</b></ins> · 16:50~16:53 12/30 SNS 원고 최종본(3-2-008 · 3-2-009) 작성·전달 · 21:01 저녁 증시 확인</span></li>
-          <li><span class="b">•</span><span><strong>블로그·일일시황 중단</strong> — 12/31(목)까지 중단 · 2027년 1월 재개 · 정기 작업 4건 일시정지 유지 · 기존 12/22·12/23 오전 리서치 자료 보존</span></li>
-          <li><span class="b">•</span><span><strong>역할 · 최종안</strong> — 증시·시황·일반 트렌드·정책 리서치(보험·금융 개정·교육 제외) · 블로그·카드뉴스 원고 · <del>주나Market SNS 기획</del> <ins>2번 라인 경제·정책·증시 자료 제작 전담 · SNS 원고 기획 → 홈비 이관</ins> · <b>23:20 텍스트 마감</b> · 노션 제외</span></li>
-          <li><span class="b">•</span><span><strong>증시 기준</strong> — <del>12/28 마감 확정치(코스피 5,139.09 -2.05% · 코스닥 737.70 +0.06% · 나스닥 25,090.63 -0.38% · SOX 9,825.07 +0.84% · VIX 15.43 +4.12% · 원/달러 1,335.8) · 오늘 12/29 배당락일</del> <ins>12/29 마감 확정치(코스피 5,238.44 +1.93% · 코스닥 761.80 +3.27% · 나스닥 24,936.23 -0.61% · S&amp;P 500 7,393.56 -0.34% · 다우 50,456.72 -0.05% · SOX 미확인 · VIX 15.55 +0.78% · 미 10년물 5.06% · 원/달러 1,330.3 -5.5원) · 오늘 12/30 한·일 최종 폐장일</ins></span></li>
-          <li><span class="b">•</span><span><strong>보류·대기</strong> — 유튜브 채널 3안 선택 대기 · @junamarket24 X 계정 생성 대기 · 신상품·소싱 기획 3건(8090 레트로 6종 · 원소 아머 6종 · 하무니기리) 대기 · lifeon7776 드라이브 재인증</span></li>
+          <li><span class="b">•</span><span><strong>06:15 미국 4 + 한국 4 + 중국/거시 2</strong> 핵심 피드백</span></li>
+          <li><span class="b">•</span><span>2번 라인 제작물 <strong>06:15 / 11:00 / 16:00</strong> → 홈비 검수</span></li>
+          <li><span class="b">•</span><span>일일시황 블로그 12/31까지 중단(2027년 1월 재개) · 23:20 텍스트 마감</span></li>
         </ul>
-        <div class="foot"><span><del>증시·시황·정책 리서치 · 블로그 3편 테스트 · 12/30 원고 16:50 · 23:20 마감</del> <del>증시·시황·정책 리서치 · 미·중 10가지 피드백 06:18 · 16:50 12/31 SNS 원고 · SNS 원고 홈비 이관 · 2번 라인 경제·정책·증시 자료 제작 · 23:20 마감</del> <del>증시·시황·정책 리서치 · 오후 블로그 비공개 1/5회차 11분 38초 PASS 74/74 · 12/31 SNS 원고 전달 · 2번 라인 경제·정책·증시 자료 제작</del> <ins>서치(@seochi1) · 06:15 10건(미국 4·한국 4·중국/거시 2) 완료 · 다음 11:00·16:00 · 2번 라인 전담</ins></span><span class="more">타임라인 보기 ↗</span></div>
+        <div class="foot"><span>2026-12-31 07:00 기준</span><span class="more">타임라인 보기 ↗</span></div>
       </article>
 
     </div>
   </section>
 
-  <!-- 결정 대기 · 진행 -->
-  <section aria-labelledby="decisions">
-    <div class="head">
-      <h2 id="decisions">결정 대기 · 보류</h2>
-      <span class="count"><del>19건 체크 · 결정 대기 19건</del> <ins>18건 체크 · 결정 대기 18건</ins></span>
-      <span class="hint"><del>12/30 07:00 통합 아침 브리핑 기준 · 결정 대기 19건 · 체크는 이 브라우저에만</del> <del>12/30 11:55 후속 기준 · 결정 대기 18건 · 체크는 이 브라우저에만</del> <del>12/30 23:30 마감 기준 · 결정 대기 18건 · 체크는 이 브라우저에만</del> <ins>12/31 07:00 통합 아침 브리핑 기준 · 결정 대기 18건 · 체크는 이 브라우저에만</ins></span>
-    </div>
-
-    <div class="notice">
-      <span class="n-tag">결정 대기</span>
-      <div><b><del>12/30 07:00 통합 아침 브리핑 기준</del> <del>12/30 11:55 후속 기준</del> <del>12/30 23:30 마감 · 23:40 위즈 검수 완료 기준</del> <ins>12/31 07:00 통합 아침 브리핑 기준</ins>, 결정 대기 <del>19건</del> <ins>18건</ins>입니다</b>(보류·결정 대기 18건만 유지 · Claude Pro $20 본인 구독 확인 완료로 d29 해제 · 이번 주는 검수·승인 요청 없음 · 보류·재개 시 확인) — ➀ <b>새 알림 · 본인 확인</b> <del>12/29 20:33 <b>Claude Pro $20.00 결제</b>(월간 · 기간 2026-12-29~2027-01-29 · 다음 결제 2027-01-29) → 21:58 Google 로그인으로 Claude 연결 · <b>Claude Duet on iPhone 신뢰 기기 등록</b>(서울) · </del><ins><b>Claude Pro $20.00 본인 구독 확인 완료</b>(구독 장부 반영 · Claude Duet on iPhone 본인 등록 확인) · </ins>12/29 11:40 <b>네이버 본인확인 이메일 변경</b>(life**** · 골든 22:49 확인 요청·답변 대기) · 12/29 08:27 올크레딧 신용조회 알림 · 12/28 키움예스저축은행 적합성적정성확인서 부본 · 12/27~28 Google·Slack·GitHub·Notion·Meta 보안 알림, ➁ <b>iPhone Air 512GB</b> KT 보상센터 서류 5종 12/24 11:19:48 발송 → <del>회신 0건(5일째 무응답)</del> <ins>회신 <del>0건(6일째 무응답)</del> <ins>0건(7일째 무응답)</ins>, ➂ <del><b>12/31(D-1)</b> 자동차세 211,290원 · 대한항공 308마일 소멸 · 치과 스케일링 · 오늘 <b>09:00 미래의료재단 건강검진</b>(캘린더 미등록 · 12/29 21:00 금식 시작)</del> <ins><b>12/31(오늘) 연말 당일 마감 4건</b> — 자동차세 211,290원 · 대한항공 308마일 소멸/아시아나 전환 · 18:00 LH 전세임대 접수 · 연금저축·IRP 납입 마감(600만/합산 900만원)</ins>, ➃ <del><b>3-2-009 히스이 조로아크</b> 오늘 17:00 게시 — <b>미디어 파일 미수령</b></del> <ins><b>오늘 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</b> — 골든 전담 첫 적용</ins>, ➄ <b>주나Market 상세페이지 5인 시안</b>(seq=258) · 두 글자 이름 5종(루민·클루·세이·노바·코어) 선택, ➅ <b>잡코리아</b> 개정 시행 2일째 · 결재 <del>23일째</del> <ins>24일째</ins> · 관심인재 <del>1,551명</del> <ins>1,549명(-2)</ins>, ➆ <b>블로그·일일시황</b> 12/31까지 중단 · 2027년 1월 재개 · 12/29 3편 테스트 최종 PASS(발행 없음), ➇ <b>비서진 업무 정리</b> 일시정지 스케줄 정리 · <code>Ms Notion</code> 복제, ➈ <b>주나Market 주문 1건·카카오톡 상담톡</b>(보류), ➉ <b>프렌다·태그스타 수납함</b> 4종 비교·구매 여부, ⑪ <b>2027 삿포로 여행</b> 호텔 최종 선택, ⑫ <b>MINI HOME·AGENTIC OS</b>, ⑬ <b>직원 공공임대 안내</b>, ⑭ <b>구조도·워터마크</b>, ⑮ <b>미니앱·M6·AGENTIC</b>(consult-integration-v1.1 실서버 적용 대기), ⑯ <b>채용 확장 결재</b>(7건 · 24일째), ⑰ <b>유튜브·SNS 확장</b>, ⑱ <b>맥미니 FileVault 끔·정전 후 자동 시동</b>, ⑲ <b>기타 결제·확인</b>(@my5team_bot 봇 토큰 교체 · SH 제52차 장기전세 1/14~19 · 파인 인스타 저장 계정 삭제 여부 · PC 피클 QR 승인 결과) <ins><b>12/31 07:00 신규</b> — 12/30 18:16~18:32 Google 보안·계정 알림 5스레드(6통: <code>msseo0077</code> OTP·패스키 · <code>msseo0077→lifeon7776</code> 복구 연락처 요청 만료 1/6 · <code>lifeon7776</code> Mac OS 신규 로그인) · 12/30 19:13 Threads(<code>1wife.2baby_ms</code>) Windows Chrome(서울) 신규 로그인 · 12/29·30 올크레딧 신용조회 이틀 연속 · KT(<code>jkb@mobins.co.kr</code>) 7일째 회신 0건 · 12/30 16:24 대한항공 <code>EIRUBC</code> 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내 · <b>연말 당일 마감 4건</b>(자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP 600만/합산 900만원)</ins>
-        <span class="tiny"><del>12/30 07:00 통합 아침 브리핑 기준 · 결정 대기 19건 · 다음 갱신 12/30(수) 23:00 일일 마감 → 12/31(목) 07:00 통합 아침 브리핑</del> <del>12/30 11:55 후속 기준 · 결정 대기 18건 · 다음 갱신 12/30(수) 23:00 일일 마감 → 12/31(목) 07:00 통합 아침 브리핑</del> <del>12/30 23:30 마감 · 23:40 위즈 검수 완료 기준 · 결정 대기 18건 · 다음 갱신 12/31(목) 07:00 통합 아침 브리핑</del> <ins>12/31 07:00 통합 아침 브리핑 기준 · 결정 대기 18건 · 다음 갱신 12/31(목) 23:00 일일 마감 → 2027-01-01(금) 07:00 통합 아침 브리핑</ins></span>
-      </div>
-    </div>
-
-    <div class="cols">
-
-      <div class="card" id="decList">
-        <label class="dec">
-          <input type="checkbox" data-key="d23">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">비서진 업무 정리 — 12/28 13:40 5인 역할 최종안 확정 · 드라이브 2폴더 개편 완료 · <ins>12/29 Pachat 오전판 06:38 비공개 발행 성공 · 기존 오전블로그 재검증 PASS</ins> · 남은 것: 일시정지 스케줄 정리(DOCX) · Ms Notion 복제 <span class="tag new">진행</span></span>
-            <span class="dec-sub"><b>12/28 13:40 최종 확정("이대로 진행 하고")</b> — <b>공통</b>: 매일 아침 보고 · 23:00대 마감 텍스트 보고(홈비 전달) · 호칭 대표님 · 사실·출처 검증 · 민감정보 외부 노출 금지 · 슬랙 전면 중단(추후 재구축 예정) · 노션(위즈+홈비+골든) + 구글 드라이브만 유지. <b>위즈</b>: 07:00 통합 아침 브리핑(취합·2차 최종 검증·PDF/드라이브·관제판·미니앱 최신화 후 <b>요약본 홈비 전달</b> — 대표님 위즈 채팅 직접 발송 중지) · 최종 검증(2차) → Pachat 공유 마지막 검증 · Pachat 연결·외부 작업 공유 전담 · 원더픽 40종 지니 전달 · 재무·알파·개인 일정 · 개인용 SNS · 노션 정본·이관 주도 · 노션 기록(복제 전 Ms Notion 병행). <b>홈비</b>: 자택·생활·집 PC/서버 · 06:00 아침 보고 초안 → 노션 ☀️ 아침 보고 게시(골든에서 이관) · 1차 검증 · 07:00 통합 아침 브리핑 텔레그램(@my5team_bot) 대표님 발송 + 노션 반영 · 23:30 마감 취합 PDF·드라이브 업로드 · SNS 이미지·영상·프렌다 총괄 · 노션 기록. <b>골든</b>: 보험 고객·청구·계약·만기 실무 · 조회카드·계산기 · 2027 손해사정사 시험 관리 · <del>업무용+주나Market SNS 전담(12/28 재개 11:00·17:00, 피드+릴스 2개 분리)</del> <ins>업무용+주나Market SNS 전체(인스타·스레드·X) 전담 — 2026-12-31부터 골든 단독(11:00·17:00, 피드+릴스 2개 분리)</ins> · 제미나이 노트북(NotebookLM) 웹 로그인 고객관리(민감정보 마스킹) · 23:00 텍스트 마감. <b>파인</b>: 보험 리서치·고객·영업용 자료 제작 전담 · <del>잡코리아 점검 05:15 → 06:00</del> <ins>잡코리아 제외 · 1번 라인 보험·부동산 자료 제작 전담 · 06:15 보험·부동산 10가지 핵심 피드백</ins> · 23:00대 텍스트 마감 · 노션 제외 · 스마트스토어 보류 · <del>인스타 접속 중단</del> <ins>SNS 직접 게시 제외(2026-12-31부터)</ins>. <b>서치</b>: 증시·시황·일반 트렌드·정책 리서치(보험·금융 개정·교육 제외) · 블로그·카드뉴스 원고 · <del>주나Market SNS 기획(16:50 작성 → 18:00 전 전달)</del> <ins>2번 라인 경제·정책·증시 자료 제작 전담 · SNS 원고 기획 홈비 이관(2027-01-01~) · 06:15 아침 10가지 핵심 피드백(미국 4 + 한국 4 + 중국·거시/정책 2)</ins> · 블로그·일일시황 12/31까지 중단(2027년 1월 재개) · 23:20 텍스트 마감 · 노션 제외 · <b>남은 것</b>: 일시정지 스케줄 일괄 정리(5인 업무정리 DOCX 수정본 회신) · 주나Market SNS 재개 첫 품목 · 대표님 <code>Ms Notion</code> 허브·대시보드 복제</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d24">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">주나Market 주문 1건 · 카카오톡 상담톡 개설·연동 — 스마트스토어 보류 유지 <span class="tag new">대기</span></span>
-            <span class="dec-sub">크리스마스 주문 1건 유입 보고 · 카카오톡 상담톡 개설·연동 검토 → <b>12/28 00:02 스마트스토어·주문 확인·카톡 상담톡 전면 보류</b> · 저장 로그인 7건 중 네이버·스마트스토어 계정 없음 / 카카오 계정 있음 · 주문 내용·개인정보는 싣지 않음</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d15">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">iPhone Air 512GB(eSIM) — KT 분실보상 서류 5종 발송 완료 · 보상센터 <del>회신 0건(5일째 무응답)</del> <del>회신 0건(6일째 무응답)</del> <ins>회신 0건(7일째 무응답)</ins> <span class="tag due">확인</span></span>
-            <span class="dec-sub">서류 5종 12/24 11:19:48 발송(첨부 5건 SHA-256 일치) → 보상센터(<code>jkb@mobins.co.kr</code>) 회신 0건 · <ins>12/31 7일째</ins> · 배우자 명의 카드 인정 여부·보상 심사 결과·KT 365 폰케어 가입 여부 대기 · KT 휴대폰 보험은 확정 전 결제하지 않음</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d25">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">프렌다·태그스타 수납함 — 국내 구매 가능 4종 비교 카드 · A4 분류 라벨 PDF 4쪽 제작 <span class="tag due">확인</span></span>
-            <span class="dec-sub">공식 규격 대조(태그스타 36×64×3.5mm · 프렌다 38.9×62.9×4.2mm) · 국내 구매 가능 4종(메이호 VS-3043NDDM 14,000원 · VS-3043NDD 14,500원 · 세신 SM-B6 7,590원~ · 다이소 1025459 2,000원) · A4 분류 라벨 PDF 4쪽(1,043,784 B · MD5 6268fde4…) 드라이브 백업 · 확인: 실제 구매 여부(4종 중 선택), 폴더 사본</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d9">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">주나Market SNS — <del>골든 전담 · 12/28 재개(11:00·17:00, 피드+릴스 2개 분리)</del> <del>골든 단독(2026-12-31부터 · 인스타·스레드·X 전체 · 11:00·17:00, 피드+릴스 2개 분리)</del> <ins>골든 단독(2026-12-31부터 · 인스타·스레드·X 전체 · 주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00)</ins> · <del><b>12/29 2회차 게시 완료 — 게시물 34 → 38 · 릴스 17 → 19</b> · 3-2-006 루카리오(피드 11:26 · 릴스 11:47) · 3-2-007 한카리아스(피드 17:13 · 릴스 17:16) · 보안 경고·캡차 0건 · 다음 12/30 11:00 3-2-008 미끄래곤 · 17:00 3-2-009 히스이 조로아크(미디어 미수령) · 방문 3,695(+18) · 판매중 75/품절 125</del> <ins><b>게시물 38 · 릴스 19</b> · <b>오늘 12/30 11:00 3-2-008 미끄래곤</b>(파인 수정본 스피드 4/5 포함 5종 + 공통 4컷 + 서치 최종 원고 확보 → 정시 게시 대기) · <b>17:00 3-2-009 히스이 조로아크</b>(서치 원고 수령 · <b>미디어 파일 미수령</b>) · 방문 3,714(+19) · 판매중 75/품절 125</ins> <span class="tag new">재개</span></span>
-            <span class="dec-sub"><b>12/28 13:40 최종안: 골든 업무용(@lifeon7776)+주나Market(@junamarket24) SNS 12/28 재개 — 11:00·17:00, 피드+릴스 2개 분리</b> <ins>· 12/30 18:30 최종 확정: 업무용·주나Market SNS 전체(인스타·스레드·X)를 2026-12-31부터 골든 단독 · 파인은 <code>@junamarket24</code> 스레드 포함 직접 게시 제외(오늘 미게시 스레드 4건만 파인 일회성 소급 게시)</ins> · <ins>12/30 19:17~19:24 확정: 시간표 주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00 · 파인 스레드 4건 18:44 소급 게시 완료(오류 0건) · 16:50 SNS 원고 홈비 이관 · 홈비 최종 확인 → 골든 정시 게시 · 자료 2라인 · 파인 잡코리아 제외 · 블로그 비공개 4회 취소</ins> · 12/28 원고 BT5 2-5-005 다크라이·2-5-006 메가니움 검수·보관 · <b>스마트스토어는 계속 보류</b> · <del>12/28 확정 규격 재게시(34·릴스 17) + 12/29 2회차 게시 완료(38·릴스 19) · 방문 3,695(+18) · 판매중 75/품절 125 · 12/29 2회차 — 3-2-006 루카리오(피드 11:26 · 릴스 11:47) · 3-2-007 한카리아스(피드 17:13 · 릴스 17:16 · 기술명 오기 드래곤다이브 → 역린) · 보안 경고·캡차 0건 · 다음 12/30 11:00 3-2-008 미끄래곤 · 17:00 3-2-009 히스이 조로아크(서치 원고 완료 · 미디어 파일 미수령)</del> <ins>12/29 2회차 게시 완료(38 · 릴스 19) · 보안 경고·캡차 0건 · 방문 3,714(+19) · 오늘 12/30 11:00 3-2-008 미끄래곤(준비 완료) · 17:00 3-2-009 히스이 조로아크(미디어 미수령) · 보류 유지 BT5 2-5-007 염무왕 · 2-5-008 장크로다일</ins></span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d17">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">잡코리아 — 개인정보처리방침 개정 <del>12/28 시행 후 1일째</del> <ins>12/28 시행 후 2일째</ins> · 유료 공고 결재 <del>23일째</del> <ins>24일째</ins> · 정상 점검 <del>(관심인재 1,551명 +3)</del> <ins>(관심인재 1,549명 -2 · 최근 본 0명 14일째)</ins> <span class="tag new">진행</span></span>
-            <span class="dec-sub"><b>12/30 06:08~06:17 정상 점검</b> — 저장 세션 만료 → 저장 계정 재로그인(2단계 인증 없음) · 무료 열람·조회만(계정 변경 0건) · 공고 0/0/0/0 · 오늘 면접 0 · 지원·미열람 0 · 포지션 제안 0 · 스크랩 0 · 유료 0원·쿠폰 0장 · <ins>우리기업 관심인재 <b>1,551 → 1,549명(-2)</b> · 여·51세↑ 55 → 54명(-1) · 키워드 보험 육아 1,473 → 1,477명(+4) · 최근 본 인재 0명 14일째 · 상위 20명 동일(신규 0) · 실행 시각 06:00 유지 · 결재 7건 24일째 · 시행 후 2일째 · 홈비 1차 검증 통과</ins> · <del>12/29 06:00 정상 점검(변경 후 첫 점검) — 관심인재 1,548 → 1,551명(+3 · 상위 20위 1번 신규) · 최근 본 인재 0명 13일째 · 여 51세 이상 55명 · 결재 7건 23일째 · 시행 후 1일째</del></span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d20">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">블로그 · 일일시황 — 12/31(목)까지 중단 · 2027년 1월 재개 <span class="tag due">중단</span></span>
-            <span class="dec-sub"><b>12/28 11:42 대표님 지시</b> — 일일시황 원고 제작·교차검수·발행 및 미발행분 재발행을 12/31까지 중단하고 기존 원본·글은 보존 · 2027년 1월 재개 · 블로그 연동 시황 SNS는 검증된 원고가 있을 때만 · 12/28 게시 0건 · 검수·승인 요청 0건 · 블로그 공개 52건 유지 · 5분 감시 스케줄 paused: true 유지 · <del><b>골든 업무용·주나Market SNS는 12/28 재개(11:00·17:00)</b></del> <del><b>골든 업무용·주나Market SNS 전체(인스타·스레드·X)는 2026-12-31부터 단독(11:00·17:00 · 파인 직접 게시 제외)</b></del> <ins><b>골든 업무용·주나Market SNS 전체(인스타·스레드·X)는 2026-12-31부터 단독 — 주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00 · 파인 직접 게시 제외(스레드 4건 18:44 소급 게시 완료)</b></ins> · <del>12/29 결과 — Pachat 오전판 긴글 06:38 · 짧은글 08:10 비공개 발행 완료 · 기존 블로그 자료 3편 1회 테스트: 오전 07:00 PASS · 오후 16:50 PASS · 저녁 20:23 원본 → 20:45 마감 경과 → 22:55 통과 → 23:04 Drive 업로드(위즈 2차 최종 검증 진행 중) · 실제 네이버 공개 발행 없음</del> <ins><b>12/30 04:03 저녁 블로그 수정본(06번 스튜디오드래곤 삭제) → 04:07 위즈 재검증 PASS — 12/29 3편 테스트 전부 최종 PASS</b> · Pachat 오전판 긴글 06:38·짧은글 08:10 비공개 발행 · 실제 네이버 공개 발행 없음 · <b>12/30~31 중단 유지(오늘 블로그 제작 없음)</b></ins></span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d19">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">MINI HOME — Tailscale Funnel 우선 개방 · 새 주소 공유 대기 <span class="tag new">확인</span></span>
-            <span class="dec-sub">ngrok 무료 월 1GB 한도 초과(ERR_NGROK_725) → Tailscale Funnel(테일스케일 도메인) 우선 개방 · rclone 자동 동기화 대기(신규 장애 없음) · 정식 도메인은 추후 구매 · OAuth 콜백 이전 · 새 주소 공유 대기</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d21">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">2027 오타루·삿포로 여행 — 호텔 최종 선택 대기 <span class="tag due">확인</span></span>
-            <span class="dec-sub">호텔 비교 A4 5쪽 PDF 전달 완료 · 선택 체크리스트 8항목(7박/8박/5박 · 주차 포함 여부 · 노하드 테스트 여부) · 12/28 새벽 확정과 별개로 대표님 선택 대기</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d26">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">직원 공공임대 안내 — 경기도민 기준 A4 4쪽 PDF 전달 · 거주 시·군 추가 확인 대기 <span class="tag due">확인</span></span>
-            <span class="dec-sub">다자녀·예비신혼부부 직원 2명 모두 경기도 거주 확인 · SH·LH·GH 공공임대 원문 검증 A4 4쪽 PDF(12/25 00:44) 전달 완료 · 추가 확인 대기</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d22">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">위즈 개인 메일 — 개인 Gmail·Drive 연동 · 791→343통 · 메일·드라이브 2,480개 전체 읽기 <span class="tag due">확인</span></span>
-            <span class="dec-sub">광고 448통 휴지통 정리 · 12/27 Disney+/ChatGPT Plus 갱신 · 12/30 09:00 미래의료재단 건강검진(<del>D-1</del> <ins>오늘 · 12/29 21:00 금식 시작</ins>) · 12/31 자동차세 211,290원·치과 스케일링·대한항공 308마일(<del>D-2</del> <ins>D-1</ins>) · <ins>12/28 msseo0077 신규 20스레드 — 대한항공 스카이패스-아시아나클럽 계정 통합 완료(마일리지 전환 별도 신청: 탑승 1:1·제휴 1:0.82) · 키움예스저축은행 적합성적정성확인서 부본 · SH 제52차 장기전세 1/14~19 · 청년 매입임대 700호 1/18~20 · 청년안심주택 1,609세대 1/25~27 · Slack Pro 30일 무료 평가판 1/25 종료</ins> <ins>12/29 — 08:27 올크레딧 신용조회 알림 · 11:40 네이버 본인확인 이메일 변경 확인 요청 · 맥미니 자동 로그인·잠금 화면 안 함(FileVault 끔 · 정전 후 자동 시동 확인 대기) · 두 글자 이름 5종(루민·클루·세이·노바·코어) 추천</ins> <ins><b>12/29 20:33~21:58 Claude Pro $20.00 신규 결제(월간 · 기간 2026-12-29~2027-01-29 · 다음 결제 2027-01-29) → 21:58 Google 로그인으로 Claude 연결 · Claude Duet on iPhone 신뢰 기기 등록(서울)</b> — 전부 미읽음 · 본인 여부 확인 대기 → 확인 시 구독 장부(<code>subscriptions.md</code>) 반영 예정</ins></span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d18">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">구조도 · 워터마크 — 항목 01~15 · 편집용 docx · v2 <span class="tag due">확인</span></span>
-            <span class="dec-sub">5인 비서팀 구조도 편집용 .docx(A4 4쪽·표 22개·이미지 0개) · 카드뉴스 워터마크 샘플 v2(13.3%) 확정·템플릿 반영 · 5인 업무정리 DOCX 수정본(5인-비서진-업무정리-수정본-2026-12-27.docx) 회신 대기</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d13">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">미니앱 · M6 · AGENTIC — 선택 · 진행 방향 <span class="tag due">확인</span></span>
-            <span class="dec-sub">나만의 미니앱 4지선다 · 회사 NucBox M6 램 중고 · AGENTIC OS 다음 단계 · 실손 자동작성기 윈도우 확인·배포 시점</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d14">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">유튜브 · SNS 확장 — 코드 · 채널 · 계정 <span class="tag due">확인</span></span>
-            <span class="dec-sub">유튜브 채널 3안 선택 대기 · 쇼츠 링크·신규 채널 · X @junamarket24 신규 계정 생성 전 보류 · @junamarket24 X 계정 · 마켓 이미지 · FB Ah Jun 삭제 예정 2027-01-17(D-20)</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d5">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">채용 확장 — 로그인 · 확장 · 보관 <span class="tag due">결재</span></span>
-            <span class="dec-sub">사람인·알바몬 기업회원 로그인 없음 · B그룹(50·60대·남성 영업 후보) 인재풀 확장·저장검색 조건 저장 · A·B그룹 스크랩 보관 · 잡코리아 관심인재 <del>1,551명(+3 · 12/29 · 최근 본 0명 13일째)</del> <ins>1,549명(-2 · 12/30 · 최근 본 0명 14일째)</ins> 열람 대기 · 유료 공고 88,000원/2일 결재 <del>23일째</del> <ins>24일째</ins></span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d16">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">기타 결제 · 확인 — 인스TV · 메일 · 링크 · 공유 <span class="tag due">확인</span></span>
-            <span class="dec-sub">인스TV 수강(결제 전 · 2027 신체손해사정사 · 공고 D-9) · 한화생명 스팸함 「보험계약내용안내」(11.9MB) 담당 고객 여부 · 미회신 고객 메일 2건 · 자동차보험 만기 경과 1건 · litt.ly/lifeon7776 3채널 연결 · 드라이브 공유 폴더 개인 계정 누락 3곳 · 과거 블로그 수정본 반영 · 신상품 기획 3건 후속 · 12/30 09:00 미래의료재단 건강검진(<del>D-1</del> <ins>오늘 · 캘린더 미등록</ins>) · <ins>@my5team_bot 봇 토큰 교체(/revoke 후 재발급) · 파인 인스타 저장 계정 삭제 여부 · consult-integration-v1.1 실서버 적용 시점</ins> · <ins>12/28 보안 알림(Slack·Antigravity Google 권한 경고 2통 · Slack 새 기기 로그인 IP 121.140.113.8) · 대한항공-아시아나 마일리지 전환 · 키움예스저축은행 적합성적정성확인서 부본 · SH 제52차 장기전세 1/14~19</ins> <ins>12/29 맥미니 FileVault 끔·정전 후 자동 시동 확인 · PC 피클 앱 QR 로그인 승인 결과 · iPhone Air 카톡 알림 미수신 점검 결과 · 3-2-009 미디어 미수령 · 주나Market 상세페이지 5인 시안(seq=258) · 두 글자 이름 5종</ins> <ins>12/29 20:33 Claude Pro $20·Claude Duet 본인 확인 · 12/29 11:40 네이버 본인확인 이메일 변경 · 12/30 16:50 12/31 SNS 원고 · 2027년 1월 블로그 재개 기준</ins> <ins><b>12/30 18:16~18:32 Google 보안·계정 알림 5스레드(6통: msseo0077 OTP·패스키 · msseo0077→lifeon7776 복구 연락처 요청 만료 1/6 · lifeon7776 Mac OS 신규 로그인) · 12/30 19:13 Threads(1wife.2baby_ms) Windows Chrome(서울) 신규 로그인 · 12/30 16:24 대한항공 EIRUBC 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내 · 12/29·30 올크레딧 이틀 연속 · KT 7일째 · 오늘 연말 마감 4건(자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP)</b></ins></span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d27">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">맥미니 자동 로그인·잠금 화면 — <ins>FileVault 끔 · 정전 후 자동으로 시동 확인 대기</ins> <span class="tag due">확인</span></span>
-            <span class="dec-sub">12/29 위즈 안내 — 자동 로그인 켬 · 잠금 화면 안 함 · FileVault 끔 · 정전 후 자동 시동 확인 대기 · 두 글자 이름 5종(루민·클루·세이·노바·코어) 추천 완료</span>
-          </span>
-        </label>
-        <label class="dec">
-          <input type="checkbox" data-key="d28">
-          <span class="box" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M1.8 6.3 4.6 9 10.2 3.2" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <span class="dec-body">
-            <span class="dec-title">주나Market 상세페이지 5인 시안(<code>seq=258</code>) · 두 글자 이름 5종 — <ins>선택 대기</ins> <span class="tag due">결정</span></span>
-            <span class="dec-sub">12/29 Pachat <code>마스터님의 그룹</code>에 루카리오Z 앞면 중심 상세페이지 5인 시안(<code>seq=258</code>) 공유 · 두 글자 똑똑한 이름 5종(루민 · 클루 · 세이 · 노바 · 코어) 추천 완료 → 대표님 선택</span>
-          </span>
-        </label>
-
-
-        <div class="dec-foot">
-          <span>기존 대기 안건 — 12/16 이관 고객 후속, 집 서버 HTTPS 원격 설정, 블로그 4열 앨범형 스킨 개편 · 결정 대기 <del>19건</del> <ins>18건</ins> · 체크는 이 브라우저에만</span>
-          <button class="reset" id="reset" type="button">초기화</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <ul class="sched">
-          <li><span class="when">12/29 화</span><span class="what"><b>12/29 23:30 마감 · 23:40 위즈 검수 완료</b> — 완료 30건(홈비 12 · 위즈 5 · 골든 6 · 파인 3 · 서치 4) · 진행·보류 14건 · 결정 대기 18건 · 인스타 게시 4건 · 일일 마무리 레포트 PDF 5쪽 → 「5인 비서 &gt; 2026-12-29」 보관 · 11:26 루카리오 피드·11:47 릴스 · 17:13 한카리아스 피드·17:16 릴스 · 블로그 1회 테스트 3편(오전 07:00 PASS · 오후 16:50 PASS · 저녁 23:04 → <b>12/30 04:07 최종 PASS</b>) · Pachat 오전판 긴글 06:38·짧은글 08:10 · SKT 유지 결론</span></li>
-          <li><span class="when">12/30 수</span><span class="what"><b>오늘 캘린더 0건(양 계정) · 12/30 07:00 통합 아침 브리핑 → 11:55 후속(Claude Pro 본인 구독 확인) → 18:30 SNS 담당 최종 확정(12/31부터 업무용·주나Market SNS 골든 전담) → 19:17~19:24 SNS 확정 시간표(주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00) · 파인 스레드 4건 18:44 소급 게시 완료 · 16:50 SNS 원고 홈비 이관 · 자료 2라인 · 파인 잡코리아 제외 · 블로그 비공개 4회 취소 · 상도동 -4℃ 맑음(체감 -5℃ · -5/4℃ · 강수 0% · 철산동 PM10 27·PM2.5 16) · 결정 대기 18건</b> · 05:15 골든 → 06:00 홈비 노션 ☀️ 아침 보고 게시 → 06:08~06:17 파인 잡코리아(1,549명 -2 · 재로그인) → 06:18 서치 미·중 10가지 피드백 → 07:00 위즈 취합·PDF·관제판·미니앱 → 홈비 텔레그램(@my5team_bot) 발송 대기 · <b>09:00 미래의료재단 건강검진</b>(캘린더 미등록 · 12/29 21:00 금식) · <b>한·일 증시 올해 최종 폐장일</b> · 11:00 3-2-008 미끄래곤 · 16:50 서치 12/31 SNS 원고 · 17:00 3-2-009 히스이 조로아크(미디어 미수령) · 23:00 마감 → 23:15~23:25 서치 → 23:30 홈비 PDF → 23:40 위즈 검수 · <ins><b>23:30 마감 · 23:40 위즈 검수 완료 — 완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(38→42 · 릴스 19→21) · 일일 마무리 레포트 PDF 5쪽 → 「5인 비서 &gt; 2026-12-30」 보관</b> · 07:18 텔레그램 <code>message_id: 6</code> · 16:36:38 오후 블로그 비공개 1/5회차 PASS 74/74(남은 4회 취소) · 드라이브 대정리(PDF 54건 이동 · PNG 150장 삭제)</ins></span></li>
-          <li><span class="when on">12/31 목</span><span class="what"><b>오늘(공휴일 섣달 그믐날 · 한·일 증시 휴장) · 양 계정 일정 0건</b> · 05:15 골든 아침 보고 → 06:00 홈비 ☀️ 아침 보고 → 06:15 파인(보험 5+부동산 5) · 서치(미국 4+한국 4+중국/거시 2) 10가지 피드백 → 홈비 1차 검수 → 07:00 위즈 통합 아침 브리핑 · <code>01_아침피드백_및_보고서/2026-12-31</code> 첫 적용 · 상도동 <b>-1℃ 흐림</b>(체감 0℃ · 습도 80% · 동풍 4km/h · 최고 3/최저 -9℃) · <b>14~16시 눈 44~53% · 일 64%</b> · 밤 급강하(23시 -8℃) · 1/1 <b>맑음 -6/-13℃</b> 강추위 · 관악구 PM10 36·PM2.5 23 보통 · <b>연말 당일 마감 4건 — 자동차세 211,290원 · 대한항공 308마일 소멸/아시아나 전환 · 18:00 LH 전세임대 접수 · 연금저축·IRP 납입 마감(600만/합산 900만원)</b> · 10:30 중국 12월 공식 PMI · <b>11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X) (골든 전담 첫 적용)</b> · 11:25·16:25 파인 / 11:00·16:00 서치 → 홈비 검수 · <b>신규 보안·계정 알림 5스레드(6통) 확인 대기</b> · 23:00 4인 마감 → 23:30 홈비 PDF → 23:40 위즈 검수·업로드(2026년 마지막 회차)</span></li>
-          <li><span class="when">27.01.01</span><span class="what"><b>새해 첫날(공휴일)</b> · <del>맑음 -13/-6℃ 한파(아침 -13℃ · 바람 19~21km/h · 밤 눈발 35%)</del> <ins><b>맑음 -6/-13℃ 강추위</b>(아침 -13℃ · 바람 19~21km/h)</ins> · 대중 AI 칩 수출통제법 발효 · 일일시황 블로그 재개 (D-1)</span></li>
-          <li><span class="when">27.01.04</span><span class="what">10:00 증시 새해 개장 · 09:00 건설 보통인부 노임 공표 자동 확인 <del>(D-5)</del> <ins>(D-4)</ins></span></li>
-          <li><span class="when">27.01.05</span><span class="what">자동차보험 만기 <del>(D-6)</del> <ins>(D-5)</ins></span></li>
-          <li><span class="when">27.01.08</span><span class="what">신체손해사정사 공고 확인 09:00 · <b>아빠생신💕</b> <del>(D-9)</del> <ins>(D-8)</ins></span></li>
-          <li><span class="when">27.01.17</span><span class="what">Facebook ‘Ah Jun’ 프로필 영구 삭제 예정 <del>(D-18)</del> <ins>(D-17)</ins></span></li>
-          <li><span class="when">27.01.23</span><span class="what">엄마 생신 <del>(D-24)</del> <ins>(D-23)</ins></span></li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
   <!-- 증시 · 환율 핵심 -->
-  <section aria-labelledby="market">
+  <section aria-labelledby="market" style="margin-top:20px">
     <div class="head">
-      <h2 id="market"><del>증시 · 환율 핵심 · 12/30 07:00 통합 아침 최신화 · 12/29 마감 확정치(미·유럽·아시아 · SOX 미확인) · 오늘 12/30(수) 한·일 올해 최종 폐장일</del> <ins>증시 · 환율 핵심 · 12/31 07:00 통합 아침 최신화 · 12/30 마감 확정치(미·한국·중국) · 오늘 12/31(목) 한·일 휴장 → 1/4(월) 10:00 개장</ins></h2>
-      <span class="hint">12/30 미·한국·중국 마감 확정치 · 12/31 06:15 서치 10가지 피드백 기준 · <b>Calwire 기준(미국) · Yahoo 16:04 ET 소폭 편차 안내</b> · 오늘 12/31 한·일 증시 휴장 · 10:30 중국 12월 공식 PMI 발표 예정 · 상승 빨강 / 하락 파랑</span>
+      <h2 id="market">증시 · 환율 핵심 · 12/30 마감 확정치</h2>
+      <span class="hint">12/31 06:15 서치 피드백 · 오늘 12/31(목) 한·일 휴장 → 1/4(월) 10:00 개장 · 10:30 중국 공식 PMI 예정 · 상승 빨강 / 하락 파랑</span>
     </div>
     <div class="market">
       <div class="mq">
-        <div class="q"><span class="n"><del>다우존스 · 12/29</del> <ins>다우존스 · 12/30</ins></span><span class="v"><del>50,456.72</del> <ins>49,955.88</ins></span><span class="c down">▼ <del>0.05% (-27.52pt) · 구글 제미나이 코드 유출·국채금리 상승</del> <ins>0.99% · 12/30 마감(Calwire)</ins></span></div>
-        <div class="q"><span class="n"><del>S&amp;P 500 · 12/29</del> <ins>S&amp;P 500 · 12/30</ins></span><span class="v"><del>7,393.56</del> <ins>7,324.69</ins></span><span class="c down">▼ <del>0.34% (-25.41pt) · 2거래일 연속 하락 · 50일선 200일선 하향 데스크로스</del> <ins>0.93% · 12/30 마감(Calwire)</ins></span></div>
-        <div class="q"><span class="n"><del>나스닥 · 12/29</del> <ins>나스닥 · 12/30</ins></span><span class="v"><del>24,936.23</del> <ins>24,689.92</ins></span><span class="c down">▼ <del>0.61% (-154.40pt) · 나스닥100 27,755.77(-0.60%) · 러셀2000 2,685.91(-0.23%)</del> <ins>0.99% · 12/30 마감(Calwire)</ins></span></div>
-        <div class="q"><span class="n"><del>WTI · 12/29</del> <ins>WTI · 12/30</ins></span><span class="v"><del>$78.93</del> <ins>$76.36</ins></span><span class="c down">▼ <del>1.20% (-$0.96) · 2월물</del> <ins>3.26% · 12/30 마감</ins></span></div>
-        <div class="q"><span class="n"><del>브렌트유 · 12/29</del> <ins>브렌트유 · 12/30</ins></span><span class="v"><del>$89.37</del> <ins>$87.03</ins></span><span class="c down">▼ <del>0.87%</del> <ins>2.62% · 12/30 마감</ins></span></div>
-        <div class="q"><span class="n"><del>코스피 · 12/29</del> <ins>코스피 · 12/30</ins></span><span class="v"><del>5,238.44</del> <ins>5,177.80</ins></span><span class="c down">▼ <del>1.93% · 결산 배당락일에도 반등</del> <ins>1.16% · 12/30 폐장 · <b>연간 +22.9%</b> · 오늘 12/31 휴장 → 1/4(월) 10:00 개장</ins></span></div>
-        <div class="q"><span class="n"><del>코스닥 · 12/29</del> <ins>코스닥 · 12/30</ins></span><span class="v"><del>761.80</del> <ins>779.11</ins></span><span class="c up">▲ <del>3.27%</del> <ins>2.27% · 12/30 폐장 · <b>연간 -15.8%</b></ins></span></div>
-        <div class="q"><span class="n"><del>상하이 종합 · 12/29</del> <ins>상하이 종합 · 12/30</ins></span><span class="v"><del>3,562.50</del> <ins>3,583.57</ins></span><span class="c up">▲ <del>0.25% · CSI 300 3,912.01(+0.31%)</del> <ins>0.59% · CSI 300 <b>+0.98%</b> · 10:30 중국 12월 공식 PMI 발표 예정</ins></span></div>
-        <div class="q"><span class="n"><del>항셍 · 12/29</del> <ins>항셍 · 12/30</ins></span><span class="v"><del>22,496.09</del> <ins>▲ +1.01%</ins></span><span class="c up">▲ <del>0.50% (+112.54pt)</del> <ins>12/30 마감 · 12/29 종가 22,496.09</ins></span></div>
-        <div class="q"><span class="n">국고채 · 3년 3.470% / 10년 3.627%</span><span class="v">12/28 마감</span><span class="c">12/29·12/30 국고채 확정치 미확인(12/28 값 유지) · 12/31 휴장</span></div>
-      </div>
-
-      <div class="fxbar">
-        <b>환율</b>
-        <span><del>원/달러 주간 종가 1,330.3원(12/29 15:30 주간 종가 · -5.5원) — 야간·NDF 최종 마감가 미확인 · 역내 위안화 6.6722위안(강세 약 +0.2%) · WTI $78.93 · 브렌트 $89.37 · VIX 15.55</del> <ins>원/달러 주간 종가 <b>1,333.00원(12/30 주간 종가 · +2.70원)</b> — 12/30 폐장 기준 · <b>PBOC 6.6998위안</b> · WTI <b>$76.36(-3.26%)</b> · 브렌트 <b>$87.03(-2.62%)</b> · 다우 49,955.88(-0.99%) · S&amp;P 500 7,324.69(-0.93%) · 나스닥 24,689.92(-0.99%)</ins></span>
-        <span class="src"><del>서울외환시장 12/29 주간 종가 · 12/29 현지 마감 확정치(12/30 06:18 서치 미·중 10가지 피드백)</del> <ins>서울외환시장 12/30 주간 종가 · 12/30 마감 확정치(12/31 06:15 서치 10가지 피드백 · Calwire 기준 · Yahoo 16:04 ET 소폭 편차 안내)</ins></span>
-      </div>
-      <div class="mq mqf">
-        <div class="q"><span class="n">원/달러 (USD)</span><span class="v"><del>1,330.3</del> <ins>1,333.00</ins></span><span class="c up">▲ <del>5.5원 · 12/29 주간 종가 (-)</del> <ins>2.70원 · 12/30 주간 종가 (+0.20%)</ins></span></div>
-        <div class="q"><span class="n">WTI · 브렌트유</span><span class="v"><del>$78.93 / $89.37</del> <ins>$76.36 / $87.03</ins></span><span class="c down">▼ <del>WTI -1.20% · 브렌트 -0.87%</del> <ins>WTI -3.26% · 브렌트 -2.62% (12/30)</ins></span></div>
-        <div class="q"><span class="n">코스피 · 코스닥</span><span class="v"><del>5,238.44 / 761.80</del> <ins>5,177.80 / 779.11</ins></span><span class="c">▼▲ <del>+1.93% / +3.27%</del> <ins>-1.16% / +2.27% · 연간 +22.9% / -15.8% · 12/31 휴장</ins></span></div>
-        <div class="q"><span class="n">상하이 · 항셍</span><span class="v"><del>3,562.50 / 22,496.09</del> <ins>3,583.57 / +1.01%</ins></span><span class="c up">▲ <del>+0.25% / +0.50%</del> <ins>+0.59% / +1.01% · CSI 300 +0.98%</ins></span></div>
-        <div class="q"><span class="n">달러인덱스 (DXY)</span><span class="v"><del>106.79</del> <ins>12/30 미확인</ins></span><span class="c">12/29 마감 106.79(+0.37%) 유지</span></div>
+        <div class="q"><span class="n">다우 · 12/30</span><span class="v">49,955.88</span><span class="c down">▼ 0.99%</span></div>
+        <div class="q"><span class="n">S&amp;P 500 · 12/30</span><span class="v">7,324.69</span><span class="c down">▼ 0.93%</span></div>
+        <div class="q"><span class="n">나스닥 · 12/30</span><span class="v">24,689.92</span><span class="c down">▼ 0.99%</span></div>
+        <div class="q"><span class="n">WTI · 12/30</span><span class="v">$76.36</span><span class="c down">▼ 3.26%</span></div>
+        <div class="q"><span class="n">브렌트유 · 12/30</span><span class="v">$87.03</span><span class="c down">▼ 2.62%</span></div>
+        <div class="q"><span class="n">코스피 · 12/30</span><span class="v">5,177.80</span><span class="c down">▼ 1.16% · 연간 +22.9%</span></div>
+        <div class="q"><span class="n">코스닥 · 12/30</span><span class="v">779.11</span><span class="c up">▲ 2.27% · 연간 -15.8%</span></div>
+        <div class="q"><span class="n">상하이 종합 · 12/30</span><span class="v">3,583.57</span><span class="c up">▲ 0.59% · CSI 300 +0.98%</span></div>
+        <div class="q"><span class="n">항셍 · 12/30</span><span class="v">+1.01%</span><span class="c up">▲ 12/30 마감</span></div>
+        <div class="q"><span class="n">원/달러 · 12/30</span><span class="v">1,333.00</span><span class="c up">▲ 2.70원 · PBOC 6.6998위안</span></div>
       </div>
       <div class="mk-foot">
-        <span>미국(12/30 마감 · Calwire · Yahoo 16:04 ET 소폭 편차) <b>다우 49,955.88(-0.99%)</b> · <b>S&amp;P 500 7,324.69(-0.93%)</b> · <b>나스닥 24,689.92(-0.99%)</b> · <b>WTI $76.36(-3.26%)</b> · <b>브렌트 $87.03(-2.62%)</b> — 12/31 06:15 서치 10가지 피드백 확정치</span>
-        <span>한국(12/30 폐장 · 오늘 12/31 휴장 → 1/4(월) 10:00 개장) <b>코스피 5,177.80(-1.16% · 연간 +22.9%)</b> · <b>코스닥 779.11(+2.27% · 연간 -15.8%)</b> · <b>원/달러 주간 1,333.00원(+2.70원)</b></span>
+        <span>미국(12/30 마감 · Calwire 기준 · Yahoo 16:04 ET 소폭 편차 가능) <b>다우 49,955.88(-0.99%)</b> · <b>S&amp;P 500 7,324.69(-0.93%)</b> · <b>나스닥 24,689.92(-0.99%)</b> · <b>WTI $76.36(-3.26%)</b> · <b>브렌트 $87.03(-2.62%)</b></span>
+        <span>한국(12/30 폐장 · 12/31 휴장 → 1/4(월) 10:00 개장) <b>코스피 5,177.80(-1.16% · 연간 +22.9%)</b> · <b>코스닥 779.11(+2.27% · 연간 -15.8%)</b> · <b>원/달러 주간 1,333.00원(+2.70원)</b></span>
         <span>중국(12/30) <b>상하이종합 3,583.57(+0.59%)</b> · <b>CSI 300 +0.98%</b> · <b>항셍 +1.01%</b> · <b>PBOC 6.6998위안</b> — 오늘 <b>10:30 중국 12월 공식 PMI</b> 발표 예정</span>
-        <span class="note">12/31 07:00 통합 아침 최신화 — 12/30 마감 확정치 반영 · <b>오늘 12/31(목) 한·일 증시 휴장</b>(1/4(월) 10:00 새해 개장) · 1/1(금) 새해첫날 · 1/8(금) D-8 · 다음 갱신 12/31(목) 23:00 일일 마감 → 2027-01-01(금) 07:00 통합 아침 브리핑</span>
+        <span class="note">닛케이·대만·SOX·국고채 12/30 확정치 미확인 · 시세는 현지 종가 기준 · 투자 권유가 아닌 사실 정리</span>
       </div>
     </div>
   </section>
 
   <footer>
-    <span><b>외부 웹 읽기 전용 관제판</b> — 실행·상세 제어는 추후 MINI HOME v2 연동</span>
-    <span>기준 <b><del>2026-12-30 07:00 KST 통합 아침 브리핑 (5인 정상 · 캘린더 0건 · 09:00 미래의료재단 건강검진 · 결정 대기 19건)</del> <del>2026-12-30 11:55 KST 후속</del> <del>2026-12-30 18:30 KST SNS 담당 최종 확정</del> <del>2026-12-30 19:17~19:24 KST SNS 확정 시간표</del> <del>2026-12-30 20:06 KST 공유 폴더 구조 개편</del> <del>2026-12-30 21:17 KST 파인·서치 매일 3회 제작·홈비 검수</del> <ins>2026-12-31 07:00 KST 통합 아침 브리핑 반영 (상도동 -1℃ 흐림 · 체감 0℃ · 습도 80% · 동풍 4km/h · 최고 3/최저 -9℃ · 오늘 14~16시 눈 44~53%·일 64% · 1/1 맑음 -6/-13℃ 강추위 · 관악구 PM10 36·PM2.5 23 보통 · 양 계정 일정 0건(공휴일 섣달 그믐날) · 차주 첫 일정 1/8(금) D-8 · 연말 당일 마감 4건 — 자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP 600만/합산 900만원 · 신규 보안·계정 알림 5스레드 6통 · Threads Windows Chrome 신규 로그인 · KT 7일째 · 대한항공 EIRUBC 4인 30,000마일 안내 · 5인 정상 · 결정 대기 18건 · 오늘 01_아침피드백_및_보고서/2026-12-31 첫 적용)</ins></b> (05:15 골든 · 06:00 홈비 노션 ☀️ 아침 보고 게시·1차 검증 · 06:08~06:17 파인 잡코리아 · 06:18 서치 미·중 10가지 피드백 · 07:00 위즈 취합·2차 최종 검증·PDF/드라이브·관제판·미니앱 최신화 → 요약본 홈비 전달 → 홈비 텔레그램 @my5team_bot 대표님 발송 + 노션 반영 · 대표님 위즈 채팅 직접 발송 중지) · <b>12/28 13:40 최종 확정</b>: 파인(@find1) · 홈비 06:00 아침 보고 초안 → 노션 ☀️ 아침 보고 게시 · 1차 검증 · 23:30 마감 취합 PDF · 골든 업무용·주나Market SNS 12/28 재개 → <del>2026-12-31부터 전체(인스타·스레드·X) 골든 단독(11:00·17:00, 피드+릴스 2개 분리)</del> <ins>2026-12-31부터 전체(인스타·스레드·X) 골든 단독(주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00, 피드+릴스 2개 분리) · 16:50 SNS 원고 홈비 이관 · 자료 제작 2라인</ins> · 제미나이 노트북(NotebookLM) 웹 로그인 고객관리 · 파인 보험 리서치·자료 제작 전담 · <del>잡코리아 06:00</del> <ins>잡코리아 제외 · 1번 라인 보험·부동산</ins> · <del>서치 16:50 작성 → 18:00 전 전달</del> <ins>서치 2번 라인 경제·정책·증시 · SNS 원고 홈비 이관</ins> · 블로그·일일시황 12/31까지 중단(2027년 1월 재개) · 슬랙 전면 중단(추후 재구축 예정) · 노션(위즈+홈비+골든) + 구글 드라이브만 유지 · 주나Market 스마트스토어 계속 보류) · 갱신 07:00 통합 아침 브리핑(위즈 취합·2차 최종 검증 → 요약본 홈비 전달 → 홈비 텔레그램 @my5team_bot 대표님 발송 + 노션 반영 · 대표님 위즈 채팅 직접 발송 중지) / 매일 23:00 일일 마감 시작(서치 23:20 · 홈비 23:30 취합 PDF) · <ins>2026-12-30 23:30 KST 일일 마감 · 23:40 위즈 검수 완료 반영 (완료 30건 — 홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5 · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(38→42 · 릴스 19→21) · 일일 마무리 레포트 PDF 5쪽 → 「5인 비서 &gt; 2026-12-30」 보관 · 오후 블로그 비공개 테스트 1/5회차 11분 38초 PASS 74/74 · 드라이브 대정리 PDF 54건 이동 · PNG 150장 삭제 · 12/31 첫 새 경로 01_아침피드백_및_보고서/2026-12-31)</ins></span>
-    <span><b>드라이브</b> · <a href="https://drive.google.com/file/d/1Db7DrUCkOnE9FYLaYvLn91uKTOLakuDU/view" target="_blank" rel="noopener">일일 마무리 레포트 PDF(12/30 · A4 5쪽 · 이미지 0장)</a> · <a href="https://drive.google.com/drive/folders/1bsgtnGDrPh7xvtBc7VXabTnsuV0b_cCR" target="_blank" rel="noopener">2026-12-30 폴더</a> · <b>새 공유 폴더(2026-12-31~)</b> <a href="https://drive.google.com/drive/folders/1jrKyNYnh_n4DV_4Tcv9JKzdWPFEaBHXu" target="_blank" rel="noopener">01_아침피드백_및_보고서</a> · <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a> · <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a> · <a href="https://drive.google.com/drive/folders/1-nBDs2DiRLAmT8Kpo6IzaNEgignxLZyV" target="_blank" rel="noopener">04_주나Market_SNS</a> · <a href="https://drive.google.com/file/d/19iv-GliSO_0n3L-NIXPKhU_Mj7ACChtv/view" target="_blank" rel="noopener">일일 마무리 레포트 PDF(12/29 · A4 5쪽 · 이미지 0장)</a> · <a href="https://drive.google.com/drive/folders/17uwpBeaaL1R_bDEKlYGabm3Yy8WP-I5U" target="_blank" rel="noopener">2026-12-29 폴더</a> · <a href="https://drive.google.com/drive/folders/14eKZXcAplgjHREv5ff_IWe8ZhuGCUZAk" target="_blank" rel="noopener">블로그관리 비서 2026-12-29</a> · <a href="https://drive.google.com/file/d/1pKzMvmipvv0-DAd4B5X_GL2KdALlKp8n/view" target="_blank" rel="noopener">통합 아침 브리핑 PDF(12/29 · A4 7쪽)</a> · <a href="https://drive.google.com/file/d/1HXpJymhAq0rxEI05WUTQrzlPJEFFarog/view" target="_blank" rel="noopener">일일 마무리 레포트 PDF(12/28 · A4 5쪽 · 이미지 0장)</a> · <a href="https://drive.google.com/drive/folders/1gxj4t--nYtGnzaR5os5JjBrunyYony62" target="_blank" rel="noopener">5인 비서 폴더</a> · <a href="https://drive.google.com/drive/folders/1kBHaawYe6U12-YfmxSCx4Sw32jaEqPtT" target="_blank" rel="noopener">2026-12-27 폴더</a> · <a href="https://blog.naver.com/lifeon7776/224527534400" target="_blank" rel="noopener">휴재 공지</a></span>
+    <span><b>외부 웹 읽기 전용 관제판</b> — 2026-12-31(목) 07:00 기준 · 담당 위즈 · 홈비 · 골든 · 파인 · 서치</span>
+    <span><b>드라이브</b> · <a href="https://drive.google.com/file/d/1JqdBBnAQh8UQ-Zc7aBQPr0PtDKHLhMQo/view?usp=drivesdk" target="_blank" rel="noopener">아침브리핑_2026-12-31.pdf</a> · <a href="https://drive.google.com/drive/folders/1jrKyNYnh_n4DV_4Tcv9JKzdWPFEaBHXu" target="_blank" rel="noopener">01_아침피드백_및_보고서</a> · <a href="https://drive.google.com/drive/folders/1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb" target="_blank" rel="noopener">02_파인_1번라인_보험부동산</a> · <a href="https://drive.google.com/drive/folders/1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk" target="_blank" rel="noopener">03_서치_2번라인_경제정책증시</a> · <a href="https://drive.google.com/drive/folders/1-nBDs2DiRLAmT8Kpo6IzaNEgignxLZyV" target="_blank" rel="noopener">04_주나Market_SNS</a></span>
     <span>고객 실명·연락처·계좌 정보는 이 페이지에 담지 않습니다(이관 고객·미회신 고객은 익명 표기)</span>
-    <span>날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">Apple Weather</a> · <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a> · 5인 비서 관제판 · 담당 위즈 · 홈비 · 골든 · 파인 · 서치</span>
+    <span>날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">Apple Weather</a> · <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea</a> · 5인 비서 관제판</span>
   </footer>
 
 </div>
@@ -1644,7 +1403,7 @@
     <div class="msub" id="mSub"></div>
     <ol class="mtl"></ol>
     <div class="mf">
-      <span><del>2026-12-29 23:40 일일 마감</del> <del>2026-12-30 07:00 통합 아침 브리핑</del> <del>2026-12-30 23:40 일일 마감</del> <ins>2026-12-31 07:00 통합 아침 브리핑</ins> · 실명·연락처 등 민감정보 제외</span>
+      <span>2026-12-31 07:00 기준 · 실명·연락처 등 민감정보 제외</span>
       <span class="right"><span class="esc"><span class="kbd">ESC</span> 또는 </span>배경 클릭으로 닫기</span>
     </div>
   </div>
@@ -1747,7 +1506,7 @@
       el.textContent = "이 관제판은 " + BASE.replace(/-/g, ".") + " 기준 스냅샷입니다 · " + days + "일 지났습니다. 최신 현황은 다음 통합 아침 브리핑(07:00) 반영 후 확인해 주세요.";
       el.classList.add("on");
     } else if (days === 0) {
-      el.textContent = "2026-12-31 07:00 통합 아침 브리핑 반영 · 상도동 -1℃ 흐림 · 오늘 14~16시 눈(64%) · 1/1 -13℃ 강추위 · 일정 0건 · 연말 마감 4건 · 결정 대기 18건 · 5인 정상 — 세부 내용은 아래 카드에서 확인하세요.";
+      el.textContent = "2026-12-31 07:00 기준 · 상도동 -1℃ 흐림 · 오늘 14~16시 눈(일 64%) · 1/1 -6/-13℃ 강추위 · 일정 0건 · 연말 마감 4건 · 결정 대기 18건 · 5인 정상";
       el.style.background = "var(--green-soft)";
       el.style.color = "var(--green)";
       el.style.borderColor = "color-mix(in srgb, var(--green) 30%, transparent)";
@@ -1774,97 +1533,62 @@
 (function(){
   "use strict";
 
-  /* ── 비서 데이터 (2026-12-31 07:00 통합 아침 브리핑) ── */
+  /* ── 비서 데이터 (2026-12-31 07:00 기준 · 오늘 할 일·대기만) ── */
   var AGENTS = {
     wiz:{
-      em:"🧠", name:"위즈", role:"제1 총괄 · 07:00 아침 브리핑 취합·검증→요약본 홈비 전달(직접 발송 중지) · 최종 검증(2차)·Pachat 공유 마지막 검증 · 재무·알파·개인 일정 · 개인용 SNS", color:"#3182f6", status:"ok", statusText:"정상",
-      bubbles:["07:00 통합 아침 브리핑 취합 · 관제판/미니앱 최신화 · 01_아침피드백_및_보고서/2026-12-31 첫 적용", "상도동 -1℃ 흐림 · 오늘 14~16시 눈(64%) · 1/1 맑음 -6/-13℃ 강추위 · 일정 0건", "연말 당일 마감 4건 — 자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP", "Pachat 테스트 1회차 비공개 2편 완료(224536886591 · 224536889026) · 신규 보안 알림 5스레드 · 5인 정상"],
+      em:"🧠", name:"위즈", role:"제1 총괄 · 통합 브리핑 · 총괄 검증 · 노션 정본·이관", color:"#3182f6", status:"ok", statusText:"정상",
+      bubbles:["07:00 통합 아침 브리핑 · 관제판·미니앱 최신화", "연말 당일 마감 4건 — 자동차세 211,290원 · 대한항공 308마일 · 18:00 LH 전세임대 · 연금저축·IRP", "블로그 최종 검증 — 정규 공개 12/31까지 중단, 2027-01-01 재개 예정", "오늘 14~16시 눈(일 64%) · 1/1 맑음 -6/-13℃ · 5인 정상"],
       items:[
-        {t:"07:00", x:"<b>12/31 통합 아침 브리핑</b> — 05:15 골든 아침 보고 최종본 → 06:00 홈비 노션 ☀️ 아침 보고 → 06:15 파인(보험 5+부동산 5) · 서치(미국 4+한국 4+중국/거시 2) 10가지 피드백 → 홈비 1차 검수·서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) → 06:26 파인 아침 제작물 4건 2중 검수 통과 → <b>07:00 위즈 통합 브리핑 취합 · 관제판/미니앱 최신화 · <code>01_아침피드백_및_보고서/2026-12-31</code> 첫 적용</b> · 5인 정상 · 양 계정 일정 0건(섣달 그믐날) · <b>12/30 오후 Pachat 테스트 1회차 비공개 발행 2편(<code>224536886591</code> · <code>224536889026</code>) 완료</b>(정규 공개 발행 12/31까지 중단과 구분 표기) · 신규 보안·계정 알림 5스레드(6통) 확인 대기", s:"done"},
-        {t:"23:40", x:"<b>12/30 일일 마감 검수 완료</b> — 23:36 홈비 일일 마무리 레포트 PDF 5쪽(이미지 0장 · 23:30 마감 기준 · <a href='https://drive.google.com/file/d/1Db7DrUCkOnE9FYLaYvLn91uKTOLakuDU/view' target='_blank' rel='noopener'>PDF</a>) 검수 → 「5인 비서 &gt; 2026-12-30」 보관 · <b>완료 30건(홈비 10 · 위즈 6 · 골든 5 · 파인 4 · 서치 5) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건(게시물 38→42 · 릴스 19→21)</b> · 16:58 pachat-check-in 5분 자동 확인 당일 174회 호출 원인 파악 → <code>needsYou &gt; 0</code> 조건 수정 후 일시정지 · 17:27 에이전트별 시간대 업무 보고서 A4 4쪽(141,559B · <code>1h4BY43RztNh2CYEOO0zIEkgaCfYo17U4</code>) 제작·공유 · 17:38 2027-12-18~25 삿포로 가족 4인 대한항공 발권 완료(<code>EIRUBC</code>) 메일 확인 · 16:48 지니 두 편 비공개 완료 · 남은 4회 취소 · 커밋 <code>ac5ac98 → 747a247 → d58fed6 → 9322506</code> 최신 HEAD 배포 · 미니앱 저장값 4개 보존 · <code>TEAM-PLAN.md</code> 반영", s:"done"},
-        {t:"21:17", x:"<b>12/30 21:17 파인·서치 매일 3회 제작·홈비 검수</b> — 대표님 원문(&quot;파인이랑 서치는 항상 매일 아침 점심 저녁에 위에서 말한 자료들을 만들고 그 자료들을 드라이브에 올리도록해 그리고 그자료들은 홈비가 검토 검수 하여서 문제 있는지 다시 한번 더 확인하고&quot;) · <b>파인(@find1) 1번 라인(보험·부동산) → 02_파인_1번라인_보험부동산 (1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb) YYYY-MM-DD/</b> · <b>서치(@seochi1) 2번 라인(경제·정책·증시) → 03_서치_2번라인_경제정책증시 (1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk) YYYY-MM-DD/</b> · <b>매일 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전</b>(홈비 권장안 · 07:00·12:00·17:00 업무용 게시 30분 전) 업로드 · <b>홈비(@homewith)가 매 회차 수치·출처·규격·오타 검토·검수</b> · 2026-12-30 21:17 확정 · 다음 회차 12/31(목) 아침 06:30 전부터 · <code>assistant-team/TEAM-PLAN.md</code>·관제판·미니앱 반영", s:"done"},
-        {t:"20:06", x:"<b>12/30 20:06 공유 폴더 구조 개편</b> — 대표님 승인으로 <b>Drive <code>00. AI 비서 팀 보고서</code> 하위 새 공유 폴더 4개 신설</b>(<code>01_아침피드백_및_보고서</code> 1jrKyNYnh_n4DV_4Tcv9JKzdWPFEaBHXu · <code>02_파인_1번라인_보험부동산</code> 1EY3t7qs3wMBKNtynQ16iQ5p_r08pc4Pb · <code>03_서치_2번라인_경제정책증시</code> 1lcEA3tAWNVb1AgGzZg-LhNHAUygUZLQk · <code>04_주나Market_SNS</code> 1-nBDs2DiRLAmT8Kpo6IzaNEgignxLZyV) · <b>2026-12-31부터 단일 폴더 저장 원칙(중복 업로드 금지)</b> · 기존 5인 비서·블로그관리 비서 보존 · <b>위즈 스케줄 업로드 경로 12/31 07:00 통합 아침 브리핑부터 <code>01_아침피드백_및_보고서/{YYYY-MM-DD}</code></b>(12/30 23:40 마감분은 기존 <code>5인 비서 &gt; 2026-12-30</code> 유지) · <code>assistant-team/TEAM-PLAN.md</code>·Scheduled action 2건·관제판·미니앱 반영", s:"done"},
-        {t:"19:17", x:"<b>12/30 19:17~19:24 추가 확정 반영</b> — SNS 확정 시간표(주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00) · 파인 스레드 4건 18:44 소급 게시 완료(오류 0건) · 16:50 SNS 원고 서치 → 홈비 이관 · 홈비 최종 확인 → 골든 정시 게시 · 자료 제작 2라인(파인 보험·부동산 / 서치 경제·정책·증시 → 홈비 검증) · 파인 잡코리아 제외 · 블로그 비공개 4회 취소 · 파인 06:15 보험·부동산 10가지 핵심 피드백 신설 · 웹 관제판·미니앱·<code>assistant-team/TEAM-PLAN.md</code> 동시 반영", s:"done"},
-        {t:"18:30", x:"<b>SNS 담당 최종 확정 반영</b> — 업무용·주나Market SNS <b>전체(인스타·스레드·X)</b> 2026-12-31(목)부터 골든(@lifeon7776) 전담 · 파인(@find1)은 <code>@junamarket24</code> 스레드 포함 SNS 직접 게시 제외 · 오늘(12/30) 미게시 스레드 4건은 파인 일회성 소급 게시 · 개인용(<code>@1wife.2baby_ms</code>)은 위즈 유지(변경 없음) · 웹 관제판·미니앱·<code>assistant-team/TEAM-PLAN.md</code> 동시 반영", s:"done"},
-        {t:"04:07", x:"<b>저녁 블로그 테스트 수정본 재검증 PASS</b> — 06번 스튜디오드래곤 삭제 수정본(12-30 04:03 드라이브 갱신 · <code>261229 저녁블로그-긴글-복붙용.html</code> 38,407B · <code>261229 저녁블로그-블로그뷰.pdf</code> 589,549B) → <b>재검증 PASS</b> · 12/29 오전·오후·저녁 3편 테스트 <b>전부 최종 PASS</b> · 실제 네이버 공개 발행 없음 · 12/30~31 블로그 정기 중단 유지", s:"done"},
-        {t:"새벽", x:"<b>Pachat <code>wake 1~5</code> <code>check.sh</code> SIGALRM 복구</b> · 23:56 관제판·미니앱 12/29 23:40 최신화 · <b>알파 재무: <code>msseo0077</code> Claude Pro $20.00 신규 청구 확인</b>(Anthropic 영수증 #2451-2533-9081 · 기간 2026-12-29~2027-01-29 · 월간 · 다음 결제 2027-01-29) → <b>12/30 11:55 대표님 확인 — 본인 구독 확정</b> · <code>subscriptions.md</code> 반영 완료 · 21:58 Google 계정 로그인으로 Claude 연결 · <b>Claude Duet on iPhone</b> 신뢰 기기 등록(서울)", s:"done"},
-        {t:"07:00", x:"<b>12/30 통합 아침 브리핑</b> — 05:15 골든 아침 보고 → 06:00 홈비 노션 ☀️ 아침 보고 게시·1차 검증 → 06:08~06:17 파인 잡코리아 → 06:18 서치 미·중 10가지 피드백 → 취합·2차 최종 검증 → PDF/드라이브·관제판·미니앱 최신화 → <b>요약본 홈비 전달</b>(대표님 위즈 채팅 직접 발송 중지) · 5인 정상 · 오늘 캘린더 0건 · 결정 대기 19 → 18건", s:"done"},
-        {t:"11:55", x:"<b>대표님 확인 — Claude Pro $20.00 본인 구독 확인 완료</b> · Claude Duet on iPhone 본인 등록 확인 → 구독 장부 <code>subscriptions.md</code> 반영 · 결정 대기 d29 해제(19 → 18건) · 관제판·미니앱 후속 최신화", s:"done"},
-        {t:"23:40 (12/29)", x:"<b>12/29 일일 마감 검수 완료</b> — 23:34 홈비 일일 마무리 레포트 PDF 5쪽 검수 → 「5인 비서 &gt; 2026-12-29」 보관 · 완료 30건(홈비 12 · 위즈 5 · 골든 6 · 파인 3 · 서치 4) · 진행·보류 14건 · 결정 대기 18건 · 인스타 게시 4건 · <a href='https://drive.google.com/file/d/19iv-GliSO_0n3L-NIXPKhU_Mj7ACChtv/view' target='_blank' rel='noopener'>PDF</a>", s:"done"},
-        {t:"12/29", x:"08:27 올크레딧 신용조회 알림 · 11:40 네이버 본인확인 이메일 변경 확인 요청 · 맥미니 자동 로그인·잠금 화면 안 함(FileVault 끔 · 정전 후 자동 시동 확인 대기) 안내 · 두 글자 이름 5종(루민·클루·세이·노바·코어) 추천 · Pachat <code>마스터님의 그룹</code> 주나Market 상세페이지 5인 시안(<code>seq=258</code>) 공유 · 개인용 SNS 신규 업로드 0건", s:"done"},
-        {t:"중단", x:"일일시황 블로그 12/31(목)까지 중단(12/28 11:42 대표님 지시 · 5분 감시 스케줄 paused: true 유지) · 2027년 1월 재개 · 주나Market 스마트스토어 계속 보류 · <b>업무용·주나Market SNS는 12/30 18:30 최종 확정으로 12/31부터 골든 단독</b>(11:00·17:00, 피드+릴스 2개 분리)", s:"wait"},
-        {t:"확인 대기", x:"12/29 20:33~21:58 <b>Claude Pro $20 결제 · Claude Duet on iPhone 신뢰 기기 등록</b> 본인 구독 확인 완료(해제) · 네이버 본인확인 이메일 변경(life****) 본인 여부(골든 22:49 확인 요청·답변 대기) · 12/27~28 보안·로그인 알림 7스레드 · KT 보상 회신 0건(6일째) · 3-2-009 히스이 조로아크 미디어 미수령", s:"check"},
-        {t:"결정 대기 18건", x:"네이버 이메일 변경 · 3-2-009 미디어 · 주나Market 상세페이지 5인 시안(seq=258) · 두 글자 이름 5종 · 12/31 자동차세 211,290원·308마일 소멸(D-1) · 오늘 09:00 건강검진 · KT 6일째 · consult-integration-v1.1 실서버 적용 · 잡코리아 결재 24일째 · 2027년 1월 블로그 재개 기준 등", s:"check"}
+        {t:"07:00", x:"<b>통합 아침 브리핑</b> — 취합·2차 최종 검증 → 요약본 홈비 전달 · 관제판·미니앱 최신화", s:"today"},
+        {t:"오늘", x:"<b>블로그 최종 검증</b> — 정규 공개 12/31까지 중단, <b>2027-01-01 재개 예정</b>", s:"wait"},
+        {t:"상시", x:"최종 검증(2차) → Pachat 공유 마지막 검증 · 개인용 SNS · 노션 정본·이관 주도", s:"today"},
+        {t:"확인", x:"신규 보안·계정 알림 5스레드 — Google 6통(복구 연락처 만료 1/6) · Threads 신규 로그인 · 올크레딧 이틀 연속 · 네이버 이메일 변경 · KT 7일째 미회신", s:"check"}
       ]
     },
     homebi:{
-      em:"🏠", name:"홈비", role:"제2 총괄 · 자택/생활·집 PC/서버 · 1차 검증 · 07:00 통합 아침 브리핑 텔레그램 발송 · SNS 이미지·영상·프렌다 · SNS 원고 기획·최종 확인 · 자료 2라인 검증·검토", color:"#12b3a2", status:"ok", statusText:"정상",
-      bubbles:["06:00 Ms Notion ☀️ 아침 보고 게시 · 06:15 파인·서치 피드백 1차 검수", "06:15 서치 파일 대행 업로드(1aULpAlTocv7h3i4NLL3UsetjP-kyywO-)", "06:26 파인 아침 제작물 4건 2중 검수 통과 · 06:30 마감", "2027-01-01분 주나Market 원고 제작 예정 · 5인 정상"],
+      em:"🏠", name:"홈비", role:"제2 총괄 · 자료 검수 · 주나Market 원고 제작 · 텔레그램/노션 발송", color:"#12b3a2", status:"ok", statusText:"정상",
+      bubbles:["06:00 아침 보고 → 노션 ☀️ 아침 보고", "1번·2번 라인 자료 검수 · 주나Market 원고 제작", "07:00 통합 아침 브리핑 텔레그램(@my5team_bot) 발송", "23:30 마감 취합 PDF"],
       items:[
-        {t:"06:00~06:26", x:"<b>12/31 06:00 아침 보고 · 06:15 1차 검수 · 06:26 파인 아침 제작물 2중 검수 통과</b> — <code>Ms Notion ☀️ 아침 보고</code> 게시 · 06:15 파인·서치 피드백 1차 검수 · 서치 파일 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) · 06:26 파인 아침 제작물 4건 2중 검수 통과(<code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code> · 06:30 마감) · 2027-01-01분 주나Market 원고 제작 예정", s:"done"},
-        {t:"23:30~23:40", x:"<b>12/30 23:30 마감 취합 · 23:36 레포트 작성 → 23:40 위즈 검수 통과</b> — 완료 30건(홈비 10건) · 진행·보류 15건 · 결정 대기 18건 · 인스타 게시 4건 · <b>드라이브 대정리</b>(20:06 공유 폴더 4개 생성·4인 공유 · 20:15 팀 보고서 PDF 54건 328.80MB → <code>01_아침피드백_및_보고서</code> 무손실 이동 · 21:10 승인 후 일마감 폴더 15개 PNG 150장 139.64MB 삭제 오류 0건 · 재조회 150/150 · 15/15) · 16:37 오후 블로그 비공개 테스트 대행 업로드(HTML 3종 · PDF 8쪽 · <code>official_metrics_table.md</code> · md5 9/9) · 11:36·17:18 인스타 게시 스크린샷 직접 검증(게시물 40→42 · 릴스 20→21) · 11:49 기술명 오기(원념의원한 → 천추지한) 발견·정정 전파 · 11:50 Claude Pro $20.00(카드 7478) 본인 구독 확인 반영 · 18:21 스레드 미게시 확인 후 파인 4건 소급 게시 조율 · 주나Market SNS 원고 제작 서치→홈비 인수인계 수령(2027-01-01분부터)", s:"done"},
-        {t:"21:17", x:"<b>파인·서치 매일 3회 제작·홈비 검수 루틴</b> — 대표님 원문(&quot;파인이랑 서치는 항상 매일 아침 점심 저녁에 위에서 말한 자료들을 만들고 그 자료들을 드라이브에 올리도록해 그리고 그자료들은 홈비가 검토 검수 하여서 문제 있는지 다시 한번 더 확인하고&quot;) · 파인 → <b>02_파인_1번라인_보험부동산/YYYY-MM-DD/</b> · 서치 → <b>03_서치_2번라인_경제정책증시/YYYY-MM-DD/</b>로 <b>매일 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전</b>(홈비 권장안) 업로드된 자료를 <b>매 회차 수치·출처·규격·오타 검토·검수</b> · 2026-12-30 21:17 확정 · <code>assistant-team/TEAM-PLAN.md</code>·관제판·미니앱 반영", s:"done"},
-        {t:"19:17~19:24", x:"<b>추가 확정 반영</b> — <b>주나Market 익일 SNS·유튜브 원고 기획·제작(16:50) 서치 → 홈비 이관</b>(대표님 &quot;서치는 인수인계해&quot;, &quot;홈비가 집에서 제작하자&quot; · 12/31분 홈비 수령 완료 · 2027-01-01분부터 홈비 제작 · 시간표 11:00 · 16:00) · 대표님 &quot;주나마켓이랑 업무용 홈비가 다 확인하고 골든이 올리는거야&quot; — <b>주나Market(11:00·16:00)·업무용(07:00·12:00·17:00) 원고·수치·미디어 전건 최종 확인 후 골든 전달</b> · <b>자료 제작 2라인 검증·검토 전담</b>(파인 보험·부동산 / 서치 경제·정책·증시) · 파인·서치 06:15 10가지 핵심 피드백 1차 검증 후 위즈 07:00 합산", s:"done"},
-        {t:"06:00~06:02", x:"<b>노션 <code>☀️ 아침 보고</code> 최상단 토글 게시</b>(기준 06:00) — 상도동 맑음 -4℃(최저 -5/최고 4℃ · 강수 0% · 철산동 PM10 25·PM2.5 14 좋음) · <b>오늘 09:00 미래의료재단 건강검진(캘린더 미등록 · 12/29 21:00 금식 시작)</b> · 12/31 비/눈 56%(-8~4℃ · 적설 1~5cm) · 1/1 아침 -13℃ 한파 · KT 보상센터 회신 0건(6일째) · 12/31 자동차세 211,290원·대한항공 308마일 D-1 · 슬랙 중단 유지 · <b>07:00 텔레그램(<code>@my5team_bot</code>) 발송·노션 3곳 갱신 대기</b>", s:"done"},
-        {t:"05:15~06:19", x:"<b>아침 보고 1차 검증 완료</b> — 골든 05:15 아침 보고(주나Market 3,714(+19) · 인스타 38·릴스 19 · KT 6일째) · 서치 06:18 미·중 10가지 피드백(12/29 마감 확정치) · 파인 06:08~06:17 잡코리아 점검(관심인재 1,549명 -2 · 최근 본 0명 14일째 · 결재 24일째) 통과(수정 0건)", s:"done"},
-        {t:"집 PC/서버", x:"Tailscale Funnel 외부 개방 유지 · consult-integration-v1.1 실서버 미적용 · <b>SKT 5GX 프라임플러스 + &lt;T 우주패스 with YouTube Premium&gt;(월 14,900원) 유지 확정</b> · 아이폰 카톡 알림 · PC 피클 QR 승인 · 맥미니 FileVault/정전 복구 답변 대기 · rclone 자동 동기화 신규 장애 없음", s:"wait"},
-        {t:"23:30~23:40 (12/29)", x:"<b>12/29 마감 취합</b> — 23:34 일일 마무리 레포트 PDF 5쪽(이미지 0장 · 23:30 마감 기준) → 23:40 위즈 검수 통과 → 「5인 비서 &gt; 2026-12-29」 보관 · 완료 30건(홈비 12건) · 진행·보류 14건 · 결정 대기 18건 · 인스타 게시 4건 · 저녁 블로그 20:23 원본 → 22:55 1차 검수 통과 → 23:04 HTML 3종·PDF 8쪽·Drive 2곳 업로드(md5 7/7) → <b>12/30 04:03 수정본 → 04:07 위즈 재검증 PASS</b>", s:"done"},
-        {t:"12/29", x:"11:46~11:49 네이버 영수증 캡차 2건 번역·정답 검산 · 11:51 SNS 순번 조정 · 16:53 12/30 SNS 원고 최종본 검수·보관 · 17:03~17:31 SKT 요금제 결론 · 17:49 정기 하트비트(12/30 09:00 건강검진 전날 21:00 금식) · 17:51~18:12 아이폰 카톡 알림 미수신 점검 안내 · 19:19~19:22 PC 피클 앱 QR 로그인 승인 안내 · 20:33 ego lite 재확인", s:"done"},
-        {t:"오늘", x:"07:00 위즈 요약본 수령 → 텔레그램(<code>@my5team_bot</code>) 대표님 발송 + 노션 3곳 갱신 · 기존 <code>Ms Notion</code> 3곳 반영(허브·대시보드 복제 전까지 유지) · <b>23:30 마감 취합 PDF·드라이브 업로드</b>(밤 직접 보고 생략 → 익일 07:00 합산) · SNS 이미지·영상 제작·프렌다 총괄", s:"wait"}
+        {t:"06:00", x:"<b>아침 보고</b> → 노션 ☀️ 아침 보고 게시 · 1차 검증", s:"today"},
+        {t:"07:00", x:"<b>통합 아침 브리핑</b> — 텔레그램(@my5team_bot) 대표님 발송 + 노션 반영(위즈 요약본)", s:"today"},
+        {t:"검수", x:"1번(파인)·2번(서치) 라인 제작물 검수 — 아침 06:30 전 · 점심 11:30 전 · 저녁 16:30 전", s:"today"},
+        {t:"제작", x:"주나Market 원고 제작 — 2027-01-01분부터 · 16:50 · 홈비 최종 확인 → 골든 정시 게시", s:"wait"},
+        {t:"23:30", x:"마감 취합 PDF → 드라이브 업로드", s:"wait"}
       ]
     },
     golden:{
-      em:'<svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg>', name:"골든", role:"보험 고객·청구·계약·만기 실무 · 2027 손해사정사 · 업무용·주나Market SNS 전체(2026-12-31부터 단독 · 홈비 최종 확인본 정시 게시·링크 회신) · NotebookLM", color:"#d9a300", status:"ok", statusText:"정상",
-      bubbles:["05:15 아침 보고 최종본 · 스마트스토어 전체 방문 3,736(+22) · 오늘 2", "오늘부터 변경 시간표 골든 전담 첫 적용 — 11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)", "12/30 16:24 대한항공 EIRUBC 4인(2027-12-18~25) · 18:05 각 30,000마일 사용 안내", "판매중 75/품절 125 · 스마트스토어 보류 · 5인 정상"],
+      em:'<svg class="em-shield" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#gold-shield"></use></svg>', name:"골든", role:"오늘부터 업무용·주나Market SNS 전담 · 보험 고객 실무 · 2027 손해사정사", color:"#d9a300", status:"ok", statusText:"정상",
+      bubbles:["11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)", "스마트스토어 방문 3,736(+22) · 오늘 2 · 판매중 75 / 품절 125", "업무용·주나Market SNS 전체 전담 — 오늘부터 골든 단독", "보험 고객 실무 · 23:00 텍스트 마감"],
       items:[
-        {t:"05:15", x:"<b>12/31 05:15 아침 보고 최종본 · 골든 전담 첫 적용</b> — 오늘부터 변경 시간표 골든 전담 첫 적용: <b>11:00 3-2-010 삼삼드래 · 16:00 3-1-001 뮤츠(메가X)</b> · 스마트스토어 전체 방문 <b>3,736(+22)</b> · 오늘 2 · 판매중 75 / 품절 125 · 12/30 16:24 대한항공 <code>EIRUBC</code> 4인(2027-12-18~25) + 18:05 각 30,000마일 사용 안내 · 양 계정 일정 0건(공휴일 섣달 그믐날)", s:"done"},
-        {t:"11:00·17:00", x:"<b>12/30 주나Market 인스타(@junamarket24) 2회차 4건 게시 완료 — 게시물 38 → 42 · 릴스 19 → 21 · 보안 경고·캡차 0건</b> — 11:00 <b>3-2-008 미끄래곤</b> 4컷 피드 <a href='https://www.instagram.com/p/Dhjj0NUn0vB/' target='_blank' rel='noopener'>Dhjj0NUn0vB</a> · 9:16 단독 릴스 <a href='https://www.instagram.com/reel/DhjkZ9Eszbp/' target='_blank' rel='noopener'>DhjkZ9Eszbp</a> · 17:00 <b>3-2-009 히스이 조로아크</b>(기술명 원념의원한 → 천추지한 수정본) 4컷 피드 <a href='https://www.instagram.com/p/DhkL8BsH3DB/' target='_blank' rel='noopener'>DhkL8BsH3DB</a> · 9:16 단독 릴스 <a href='https://www.instagram.com/reel/DhkMT63pdLf/' target='_blank' rel='noopener'>DhkMT63pdLf</a> · @junamarket24 스레드 읽기 전용 점검(원격 브라우저 @lifeon7776 단독 로그인·전환 메뉴 없음) → 로그인 방법 선택 카드 발송 · 확정 기준·공유 폴더 2종 <code>action.md</code>·<code>notes.md</code> 반영 · 스레드 4건 중복 방지 기록 · 05:15 아침 스캔 → 홈비 1차 검증 → 보완 3건 반영 후 05:26 위즈 전달 · 업무용 SNS(@lifeon7776) 12/31까지 중단 유지", s:"done"},
-        {t:"19:17", x:"<b>SNS 확정 시간표 — 12/31부터</b> — 주나Market(@junamarket24) <b>매일 11:00 · 16:00</b>(17:00 → 16:00) · 업무용(@lifeon7776) <b>매일 07:00 · 12:00 · 17:00</b>(3회 체제 · 12/31까지 시황 중단 유지 → 2027년 1월 블로그 재개 시 적용) · 대표님 &quot;주나마켓이랑 업무용 홈비가 다 확인하고 골든이 올리는거야&quot; — <b>홈비 최종 확인본 정시 게시·링크 회신만 전담</b> · 오늘 미게시 스레드 4건은 파인이 <b>18:44 예외 소급 게시 완료(오류 0건)</b> → 12/31부터 골든 전담", s:"done"},
-        {t:"18:30", x:"<b>SNS 담당 최종 확정</b> — 대표님 확정(&quot;앞으로 sns는 전체 골든이 담당 골든 핸드폰이 업무 주나마켓 다 관리가 되&quot;)으로 <b>업무용(@lifeon7776)·주나Market(@junamarket24) SNS 전체(인스타·스레드·X)</b>를 <b>2026-12-31(목)부터 골든이 업무폰에서 단독 전담</b> · 파인(@find1)은 <code>@junamarket24</code> 스레드 포함 SNS 직접 게시 제외 · <b>오늘 미게시 스레드 4건(3-2-006 루카리오 · 3-2-007 한카리아스 · 3-2-008 미끄래곤 · 3-2-009 히스이 조로아크)은 파인 일회성 소급 게시</b> → 같은 건 중복 게시 금지 · 개인용(<code>@1wife.2baby_ms</code>)은 위즈 유지", s:"done"},
-        {t:"05:15", x:"<b>12/30 골든 아침 보고</b> — 오늘·향후 7일 캘린더 0건(오늘 09:00 건강검진은 캘린더 미등록) · 손해사정사 공고 <b>D-9</b>(1/8) · 인스TV 수강 신청 전 · <b>주나Market 방문 3,714(+19) · 오늘 2 · 관심고객 0 · 판매중 75/품절 125</b>(원더픽 40종 품절) · 인스타 38 · 릴스 19 · 블로그 공개 52편(변동 0) · <b>KT 보상센터 회신 0건(6일째)</b> · lifeon7776 Gmail 신규 2스레드(네이버 인증번호 · <b>본인확인 이메일 변경</b> · 미읽음 · 사람 발신 0) · 미읽음 51스레드/받은편지함 50(전일 49/48) · 홈비 1차 검증 통과", s:"done"},
-        {t:"드라이브", x:"msseo0077 드라이브 주나Market 폴더 구조 개편(12-29 17:47~20:31) 확인 — 프렌다 1~5탄·태그스타 1~3탄 폴더 신설 · PNG 200장 일괄 수정(프렌다 170 · 태그스타 30) · <code>juna_thumbnail_map.csv</code>(상품번호 200건) · <code>revert_old_structure.json</code> 되돌리기 백업 · 배너 변경 전 화면 스크린샷 7장", s:"check"},
-        {t:"오늘 11:00·17:00", x:"<b>18:30 SNS 담당 최종 확정</b> — 2026-12-31부터 업무용·주나Market SNS 전체(인스타·스레드·X) 골든 단독, 오늘 미게시 스레드 4건은 파인 일회성 소급 게시(중복 게시 금지) · <b>주나Market 인스타(@junamarket24) 게시 예정</b> — 11:00 <b>3-2-008 미끄래곤</b>(파인 수정본 스피드 4/5 포함 5종 + 공통 4컷 + 서치 최종 원고 확보 → 정시 게시 대기) · 17:00 <b>3-2-009 히스이 조로아크</b>(서치 원고 수령 · <b>미디어 파일 미수령</b>) · 업무용(@lifeon7776)·일일시황 블로그 12/31까지 중단 유지 · 스마트스토어 직접 로그인 보류", s:"wait"},
-        {t:"12/29", x:"10:49 정기 점검(Gmail 신규 0건·캘린더 0건) · <b>인스타 2회차 게시 완료 — 3-2-006 루카리오(피드 11:26 · 릴스 11:47) · 3-2-007 한카리아스(피드 17:13 · 릴스 17:16 · 기술명 오기 드래곤다이브 → 역린 · 캡션 교정) → 게시물 34 → 38 · 릴스 17 → 19 · 보안 경고·캡차 0건</b> · 12/30 서치 원고 최종본 수령·검수 · 대표님 응대(갤럭시 워치·AI·키보드 · SKT 요금제 문자 2건) · 23:00 텍스트 마감", s:"done"},
-        {t:"12/27~28", x:"보안·로그인 알림 7스레드 — GitHub · Google 보안 경고(Outlook 연동) · Meta 비밀번호·인증 코드 · Instagram 새 기기 · Notion 새 기기 3통 → 본인 작업 확인 대기", s:"check"},
-        {t:"보류·대기", x:"미회신 고객 메일 2건 회신 승인 · 이관 고객 후속 · 인스TV 수강 결제 시점 · 리틀리 3채널 연결·소개글 정리 · 과거 블로그 수정본 7건 교체 여부(블로그 12/31까지 중단) · 한화생명 스팸함 메일 확인 · 인스타 저장 계정 정리", s:"check"}
+        {t:"11:00", x:"주나Market <b>3-2-010 삼삼드래</b> — 4컷 피드 + 9:16 릴스", s:"today"},
+        {t:"16:00", x:"주나Market <b>3-1-001 뮤츠(메가X)</b> — 4컷 피드 + 9:16 릴스", s:"today"},
+        {t:"SNS", x:"<b>업무용(@lifeon7776) · 주나Market(@junamarket24) SNS 전체</b> — 오늘부터 골든 단독 · 홈비 최종 확인본 정시 게시·링크 회신 · 주나Market 11:00·16:00 / 업무용 07:00·12:00·17:00", s:"today"},
+        {t:"가게", x:"스마트스토어 방문 <b>3,736(+22)</b> · 오늘 2 · 판매중 75 / 품절 125 · 스마트스토어는 계속 보류", s:"wait"},
+        {t:"실무", x:"보험 고객·청구·계약·만기 실무 · NotebookLM 웹 로그인 고객관리 · 2027 손해사정사 시험 관리 · 23:00 텍스트 마감", s:"today"}
       ]
     },
     seller:{
-      em:'<span class="em-coin" aria-hidden="true">₩</span>', name:"파인", role:"1번 라인 — 보험·부동산 자료 제작 전담(카드뉴스·1p 이미지·HTML) · SNS 직접 게시 제외(2026-12-31부터) · 잡코리아 제외 · 06:15 보험·부동산 10가지 핵심 피드백", color:"#f4517b", status:"ok", statusText:"정상",
-      bubbles:["06:15 보험 5 + 부동산 5(10건) · 아침 제작물 4건 홈비 검수 전건 통과", "02_파인_1번라인_보험부동산/2026-12-31/아침/ · 06:30 마감", "다음 회차 11:25 · 16:25 · 1번 라인 보험·부동산 전담", "잡코리아 중단 유지 · 5인 정상"],
+      em:'<span class="em-coin" aria-hidden="true">₩</span>', name:"파인", role:"1번 라인 — 보험·부동산 제작 전담 · 06:25 / 11:25 / 16:25 · SNS 직접 게시 제외", color:"#f4517b", status:"ok", statusText:"정상",
+      bubbles:["06:15 보험 5 + 부동산 5 핵심 피드백", "1번 라인 제작물 06:25 / 11:25 / 16:25 → 홈비 검수", "보험·부동산 제작 전담 · 잡코리아 제외", "SNS 직접 게시 제외 · 23:00대 텍스트 마감"],
       items:[
-        {t:"06:15", x:"<b>12/31 06:15 보험 5 + 부동산 5(10건) · 아침 제작물 4건 홈비 검수 전건 통과</b> — <code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code> · 06:30 마감 · 다음 회차 <b>11:25 · 16:25</b> · 잡코리아 중단 유지 · 1번 라인 보험·부동산 전담", s:"done"},
-        {t:"06:08~06:17", x:"<b>12/30 잡코리아 마지막 일일 점검 → 중단(paused: true)</b> — 공고·지원·제안·스크랩·면접·유료 0건 · 최근 본 인재 0명 14일째 · 관심인재 <b>1,551 → 1,549(-2)</b> · 여·51세↑ <b>55 → 54(-1)</b> · 키워드 보험 육아 <b>1,473 → 1,477(+4)</b> · <b>주나Market 콘텐츠 수정·골든 인계</b> — 3-2-009 뒷면 원념 → 천추지한 · 3-2-010 삼삼드래 흉포 → 난폭 포켓몬 · 3-1-001 뮤츠(메가X) 9:16 원본 영상까지 파동탄·격투 타입 수정 · <b>18:30~18:41 스레드 누락 4건 예외 소급 게시(오류·보안 경고 0건)</b> — 3-2-006 루카리오 · 3-2-007 한카리아스 · 3-2-008 미끄래곤 · 3-2-009 히스이 조로아크 각 1/2·2/2 · 확정 사항 반영 — SNS 전체 골든 전담 · 2라인 체제 · 잡코리아 중단 · 신규 정기 스케줄 2종 등록(06:15 아침 보험·부동산 10가지 · 06:25·11:25·16:25 1번 라인 제작) · 공유 폴더 02·01 반영", s:"done"},
-        {t:"21:17", x:"<b>매일 3회 정기 제작·Drive 업로드 (1번 라인 보험·부동산)</b> — 아침 <b>06:30</b> 전 · 점심 <b>11:30</b> 전 · 저녁 <b>16:30</b> 전 (07:00·12:00·17:00 업무용 게시 30분 전 · 홈비 권장안) → 카드뉴스·1p 이미지·HTML → <b>02_파인_1번라인_보험부동산/YYYY-MM-DD/</b> 업로드 → <b>홈비 매 회차 검토·검수</b> · 2026-12-30 21:17 확정", s:"done"},
-        {t:"19:20~19:24", x:"<b>1번 라인 · 보험·부동산 자료 제작 전담 / 잡코리아 제외 / 06:15 핵심 피드백 신설</b> — 대표님 &quot;응 전달해 앞으로 파인이랑 서치는 자료를 제작 전담으로 갈꺼고 홈비가 그부분을 검증검토 할꺼야&quot; → <b>1번 라인: 보험·부동산 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML · 홈비 검증·검토) · 대표님 &quot;파인 잡코리아 빼&quot; → <b>매일 06:00 잡코리아(리쿠·채용) 점검 제외</b>(홈비 측 중단 요청 완료) · 대표님 &quot;서치 하고 동일하게 10가지 핵심으로 하자&quot; → <b>매일 06:15 보험·부동산 10가지 핵심 피드백</b>(보험 5 + 부동산 5 · 공식 출처·활용 포인트 포함 → 홈비 1차 검증 후 위즈 07:00 통합 브리핑 합산 · 12/31(목) 아침부터 적용)", s:"done"},
-        {t:"18:44", x:"<b>스레드 4건 예외 소급 게시 완료(오류 0건)</b> — 오늘 미게시 <code>@junamarket24</code> 스레드 4건(<code>3-2-006</code> 루카리오 · <code>3-2-007</code> 한카리아스 · <code>3-2-008</code> 미끄래곤 · <code>3-2-009</code> 히스이 조로아크) → <b>2026-12-31부터 골든(@lifeon7776) 전담 전환</b>", s:"done"},
-        {t:"06:08~06:17", x:"<b>[리쿠·채용] 12/30 잡코리아 점검(재로그인)</b> — 저장 세션 만료 → 저장 계정 재로그인(2단계 인증 없음) · 무료 열람·조회만(계정 변경 0건) · 공고 0 · 오늘 면접 0 · 입사지원·미열람 0 · 포지션 제안 0 · 스크랩 0 · 유료 0원·쿠폰 0장 · <b>최근 본 인재 0명 14일째</b> · <b>우리기업 관심인재 1,551 → 1,549명(-2)</b>(상위 20명·1페이지 #9 대조 인재 그대로 · 신규 0) · 여·51세↑ 55 → 54명(-1) · 키워드 보험 육아 1,473 → 1,477명(+4) · 신규·갱신 후보 0명(PDF 미생성) · <code>no=15124</code> 시행 2일째 · <b>유료 결재 7건 24일째</b> · 홈비 1차 검증 통과", s:"done"},
-        {t:"12/29 오후", x:"<b>3-2-008 미끄래곤 수정본(스피드 3/5 → 4/5) 3종 · 4컷 완료 → 골든 재전달</b> — 앞면 PNG(방어 91 보존) · 9:16 원본 영상 · 4:5 피드 영상(0.7833배) · 3-2-007 한카리아스 4:5 피드 영상 재렌더·분리 캡션 전달, 기술명 오기(드래곤다이브 → 역린) 원본 문서 3곳 수정 · 잡코리아 무료 읽기 점검 · 유료 결재 7건(23일째)", s:"done"},
-        {t:"06:00 (12/29)", x:"[리쿠·채용] 12/29 잡코리아 정상 점검(변경 후 첫 점검) — 관심인재 1,548 → 1,551명(+3 · 상위 20위 1번 신규 진입) · 여 51세 이상 55명 · 결재 7건 23일째", s:"done"},
-        {t:"18:30", x:"<b>SNS 직접 게시 제외 확정</b> — 업무용·주나Market SNS 전체(인스타·스레드·X)는 <b>2026-12-31(목)부터 골든(@lifeon7776) 단독</b> · 파인은 <code>@junamarket24</code> 스레드 포함 직접 게시 제외 · <b>오늘(12/30) 미게시 스레드 4건(3-2-006 루카리오 · 3-2-007 한카리아스 · 3-2-008 미끄래곤 · 3-2-009 히스이 조로아크)만 일회성으로 마무리 소급 게시</b>(현재 세션 보유 · 골든 중복 방지 안내 완료)", s:"done"},
-        {t:"역할 · 최종안", x:"보험 리서치 전담 · 고객·영업용 자료 제작 전담 · 채용(리쿠) 잡코리아 점검 06:00 · 23:00대 텍스트 마감 · 노션 제외 · 스마트스토어 보류 · <del>인스타 접속 중단(스레드 @junamarket24 복구 세션만 유지)</del> <ins>SNS 직접 게시 제외(2026-12-31부터)</ins>", s:"done"},
-        {t:"보류·대기", x:"유료 공고 88,000원/2일 결재 24일째 · 결정 대기 7건 · 사람인·알바몬 미연결 · 주나Market 스마트스토어 계속 보류", s:"check"}
+        {t:"06:15", x:"<b>보험 5 + 부동산 5</b> 핵심 피드백", s:"today"},
+        {t:"06:25", x:"1번 라인 제작물 → <code>02_파인_1번라인_보험부동산/2026-12-31/아침/</code> → 홈비 검수", s:"today"},
+        {t:"11:25 · 16:25", x:"1번 라인 제작물 점심·저녁 회차 → 홈비 검수", s:"wait"},
+        {t:"역할", x:"보험·부동산 제작 전담 · SNS 직접 게시 제외 · 잡코리아 제외 · 23:00대 텍스트 마감 · 노션 제외", s:"today"}
       ]
     },
     search:{
-      em:"🔍", name:"서치", role:"증시·시황 · 일반 트렌드 · 정책 리서치 (보험·금융 개정·교육 제외) · 블로그·카드뉴스 원고 · 2번 라인: 경제·정책·증시 자료 제작 전담(SNS 원고 기획 → 홈비 이관)", color:"#8b5cf6", status:"ok", statusText:"정상",
-      bubbles:["06:15 미국 4 + 한국 4 + 중국/거시 2(10건) 완료 · 홈비 대행 업로드", "다우 49,955.88(-0.99%) · S&P 500 7,324.69(-0.93%) · 나스닥 24,689.92(-0.99%) · WTI $76.36(-3.26%)", "코스피 5,177.80(-1.16% · 연간 +22.9%) · 코스닥 779.11(+2.27%) · 원/달러 1,333.00원(+2.70원)", "상하이 3,583.57(+0.59%) · CSI 300 +0.98% · 항셍 +1.01% · PBOC 6.6998 · 10:30 중국 PMI"],
+      em:"🔍", name:"서치", role:"2번 라인 — 경제·정책·증시 제작 전담 · 06:15 / 11:00 / 16:00", color:"#8b5cf6", status:"ok", statusText:"정상",
+      bubbles:["06:15 미국 4 + 한국 4 + 중국/거시 2 핵심 피드백", "2번 라인 제작물 06:15 / 11:00 / 16:00 → 홈비 검수", "코스피 5,177.80(-1.16%) · 나스닥 24,689.92(-0.99%) · 원/달러 1,333.00원", "10:30 중국 12월 공식 PMI 예정 · 오늘 한·일 휴장"],
       items:[
-        {t:"06:15", x:"<b>12/31 06:15 미국 4 + 한국 4 + 중국/거시 2(10건) 완료</b> — <code>morning-feedback-2026-12-31.md</code> · 홈비 대행 업로드(<code>1aULpAlTocv7h3i4NLL3UsetjP-kyywO-</code>) · 다음 회차 <b>11:00 · 16:00</b> · 12/30 확정치 수록 — 다우 49,955.88(-0.99%) · S&amp;P 500 7,324.69(-0.93%) · 나스닥 24,689.92(-0.99%) · WTI $76.36(-3.26%) · 코스피 5,177.80(-1.16%) · 코스닥 779.11(+2.27%) · 원/달러 1,333.00원(+2.70원) · 상하이종합 3,583.57(+0.59%)", s:"done"},
-        {t:"16:25~16:29", x:"<b>12/30 오후 블로그 비공개 테스트 1/5회차 원본 제작·전달</b> — <b>16:25 시작 → 16:36:38 11분 38초 · PASS 74/74 · md5 9/9</b> · 한·일 최종 폐장일 지수(코스피 5,177.80(-1.16%) · 닛케이 61,060.46(+0.50%) 등) · 고유 출처 URL 20건 web_fetch 대조 · 카드뉴스 3장 · #11 반도체 약세 근거 보강 · 16:50~16:55 12/31 주나Market SNS 최종본(3-2-010 삼삼드래 · 3-1-001 뮤츠(메가X) · BARE_LEFT 0 · 금지어 0건) 홈비·골든 전달 · 11:40 3-2-009 기술명 오기 원념의원한 → 천추지한 5곳 전량 수정·잔존 0건 검증 · 06:15~06:18 아침 증시·리서치 보고 → 06:16 홈비 전달 · 19:17~21:18 2번 라인 전담·시간표·블로그 테스트 4회 취소·06:15 10가지 구성(미국 4·한국 4·중국/거시 2)·단일 폴더·하루 3회 스케줄 등록 · 21:10 저녁 증시 확인(<code>evening-notes.md</code>)", s:"done"},
-        {t:"21:17", x:"<b>매일 3회 정기 제작·Drive 업로드 (2번 라인 경제·정책·증시)</b> — 아침 <b>06:30</b> 전 · 점심 <b>11:30</b> 전 · 저녁 <b>16:30</b> 전 (07:00·12:00·17:00 업무용 게시 30분 전 · 홈비 권장안) → 카드뉴스·1p 이미지·HTML → <b>03_서치_2번라인_경제정책증시/YYYY-MM-DD/</b> 업로드 → <b>홈비 매 회차 검토·검수</b> · 2026-12-30 21:17 확정", s:"done"},
-        {t:"19:20~19:24", x:"<b>2번 라인 · 경제·정책·증시 자료 제작 전담 / 06:15 핵심 피드백 / 블로그 비공개 테스트 취소</b> — 대표님 &quot;응 전달해 앞으로 파인이랑 서치는 자료를 제작 전담으로 갈꺼고 홈비가 그부분을 검증검토 할꺼야&quot; → <b>2번 라인: 경제·정책·증시 자료 제작 전담</b>(카드뉴스·1p 이미지·HTML · 홈비 검증·검토) · 대표님 &quot;서치는 인수인계해&quot;, &quot;홈비가 집에서 제작하자&quot; → <b>16:50 주나Market SNS 원고 기획·제작 홈비 이관</b>(12/31분 홈비 수령 완료 · 2027-01-01분부터 홈비 제작) · <b>매일 06:15 아침 10가지 핵심 피드백 구성 = 미국 4 + 한국 4 + 중국·거시/정책 2</b>(12/31~ · 파인 보험 5 + 부동산 5와 대칭) · 대표님 &quot;블로그 비공개 빼&quot; → 남은 블로그 Pachat 비공개 테스트 4회 전부 취소·중단(12/30 20:20 · 12/31 06:15 · 16:25 · 20:20 해제 완료)", s:"done"},
-        {t:"06:18", x:"<b>12/30 미·중 증시 10가지 피드백 아침 보고</b> — 12/29 마감 확정치: S&amp;P 500 7,393.56(-0.34%) · 나스닥 24,936.23(-0.61%) · 다우 50,456.72(-0.05%) · VIX 15.55(+0.78%) · STOXX 600 662.02(+0.08% · 8거래일 연속) · 상하이 3,562.50(+0.25%) · 항셍 22,496.09(+0.50%) · 코스피 5,238.44(+1.93%) · 코스닥 761.80(+3.27%) · 닛케이225 60,755.81(+1.35%) · 대만 38,774.44(+2.39%) · 미 10년물 5.06%(+3bp · 장중 5.105%) · DXY 106.79(+0.37%) · 원/달러 1,330.3(-5.5원) · WTI $78.93(-1.20%) · 금 $3,554.90(-1.34%) · BTC $48,048(-1.87%) · SOX 확정 종가 미확인", s:"done"},
-        {t:"피드백", x:"미국 5가지 — ① 구글 제미나이 4 코드 유출·사이버보안 강세 ② S&amp;P 500 데스크로스·2/9 AI 청문회 ③ 7년물 입찰 2.30배 부진·10년물 5.105% ④ 호르무즈·쿠바에도 유가 반락·SPR 1982년래 최저 ⑤ 케이스-실러 +2.4%·오늘밤 23:45 시카고 PMI·12/31 04:00 FOMC 의사록 / 중국·아시아 5가지 — ⑥ 본토 강보합·은행 보안 투자 ⑦ PBOC 순회수 속 위안화 6.6722 강세 ⑧ 미 국방부 CXMT 1260H 제외·마이크론 약세 ⑨ 1/1 대중 AI 칩 수출통제법 발효 D-2 ⑩ 항셍 상승폭 반납·오늘 한·일 최종 폐장일·12/31 10:30 중국 PMI", s:"done"},
-        {t:"오늘", x:"<del>16:50 12/31(목)자 주나Market SNS 원고 기획·검증 → 홈비·골든 동시 전달(파인 기존 규격 4컷+QR · 3-2-009 이후 순차)</del> <ins>12/31(목)자 원고 인수인계 완료 → 2027-01-01분부터 홈비 제작 · 매일 06:15 미·중 증시 10가지 핵심 피드백(12/31~)</ins> · 21:00 저녁 증시 현황 확인(evening-notes.md) · 23:00 준비 → 23:15~23:25 텍스트 마감 보고 · 오후·저녁 블로그 제작은 12/30~31 중단 유지 · lifeon7776 드라이브 needs_reauth 지속", s:"wait"},
-        {t:"12/29", x:"오전·오후·저녁 블로그 1회 테스트 3편 원본 제작·전달(각 고유 URL 20건 web_fetch 대조 · 카드뉴스 PNG 3장씩 · 금지어 0건) → 오전·오후 위즈 PASS · 저녁 20:23 전달 → 22:55 홈비 1차 통과 → 23:04 드라이브 업로드 → <b>12/30 04:07 위즈 재검증 PASS(3편 전부 PASS)</b> · 16:50~16:53 12/30 SNS 원고 최종본(3-2-008 · 3-2-009) 작성·전달 · 21:01 저녁 증시 확인", s:"done"},
-        {t:"블로그 중단", x:"일일시황 블로그 12/31(목)까지 중단 — 시황 원고·카드뉴스·블로그 검수 중단 · 정기 작업 4건 일시정지 유지 · 2027년 1월 재개", s:"wait"},
-        {t:"증시 기준", x:"12/29 마감 확정치 — 코스피 5,238.44(+1.93%) · 코스닥 761.80(+3.27%) · 나스닥 24,936.23(-0.61%) · S&amp;P 500 7,393.56(-0.34%) · 다우 50,456.72(-0.05%) · VIX 15.55(+0.78%) · 미 10년물 5.06%(+3bp) · 원/달러 1,330.3(-5.5원) · 오늘 12/30 한·일 최종 폐장일", s:"check"},
-        {t:"보류·대기", x:"유튜브 채널 3안 선택 대기 · @junamarket24 X 계정 생성 대기 · 신상품·소싱 기획 3건(8090 레트로 6종 · 원소 아머 6종 · 하무니기리) 대기 · lifeon7776 드라이브 재인증", s:"check"}
+        {t:"06:15", x:"<b>미국 4 + 한국 4 + 중국/거시 2</b> 핵심 피드백 — 12/30 마감 확정치", s:"today"},
+        {t:"11:00 · 16:00", x:"2번 라인 제작물 → <code>03_서치_2번라인_경제정책증시/2026-12-31/</code> → 홈비 검수", s:"wait"},
+        {t:"시장", x:"코스피 5,177.80(-1.16% · 연간 +22.9%) · 코스닥 779.11(+2.27% · 연간 -15.8%) · 원/달러 1,333.00원(+2.70원) · 상하이 3,583.57(+0.59%) · 10:30 중국 공식 PMI", s:"today"},
+        {t:"중단", x:"일일시황 블로그 12/31까지 중단 → 2027년 1월 재개 · 23:20 텍스트 마감 · 노션 제외", s:"wait"}
       ]
     }
   };
-  var ST = { done:["완료","done"], check:["확인","check"], wait:["대기","wait"], soon:["예정","wait"], off:["휴무","wait"] };
+  var ST = { today:["오늘","today"], wait:["대기","wait"], check:["확인","check"] };
 
   var IDS = ["wiz","homebi","golden","seller","search"];
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -2002,15 +1726,12 @@
     pill.className = "pill" + (a.status === "warn" ? " warn" : "");
     pill.innerHTML = '<span class="d"></span>' + a.statusText;
 
-    var done = a.items.filter(function(it){ return it.s === "done"; }).length;
-    var rest = a.items.length - done;
     modal.querySelector(".msub").innerHTML =
-      '<span>오늘 <b>' + done + '건 완료</b></span><span class="sep"></span>'
-      + '<span>진행·대기 <b>' + rest + '건</b></span><span class="sep"></span>'
-      + '<span>2026-12-31 07:00 통합 아침 브리핑 · 상도동 -1℃ 흐림 · 오늘 14~16시 눈(64%) · 1/1 -13℃ 강추위 · 일정 0건 · 연말 마감 4건 · 결정 대기 18건 · 5인 정상</span>';
+      '<span>오늘·진행 <b>' + a.items.length + '건</b></span><span class="sep"></span>'
+      + '<span>2026-12-31 07:00 기준 · 상도동 -1℃ 흐림 · 오늘 14~16시 눈(64%) · 일정 0건 · 연말 마감 4건 · 결정 대기 18건 · 5인 정상</span>';
 
     modal.querySelector(".mtl").innerHTML = a.items.map(function(it, i){
-      var st = ST[it.s] || ST.done;
+      var st = ST[it.s] || ST.wait;
       return '<li class="' + st[1] + '" style="--i:' + i + '">'
         + '<span class="tt">' + it.t + '</span>'
         + '<span class="td" aria-hidden="true"></span>'
